@@ -5,13 +5,127 @@
 <title>Pálya-Tinder</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f1ea;color:#1b302c;font:1.08rem/1.5 "DM Sans",system-ui,sans-serif}main{max-width:44rem;margin:auto;padding:clamp(1rem,5vw,3rem)}header{font-weight:750;border-bottom:1px solid #a9b7ad;padding-bottom:.7rem}h1{font:600 clamp(1.8rem,5vw,2.75rem)/1.12 Georgia,serif;margin:.55em 0}article,section{background:#fffefa;padding:clamp(1rem,4vw,2rem);border:1px solid #cbcec3;border-radius:1rem;margin:1.2rem 0}button,input{font:inherit}input{display:block;width:100%;padding:.55rem;background:white;border:1px solid #8d9e97;border-radius:.45rem}button{cursor:pointer;padding:.7rem .95rem;border:1px solid #55776b;border-radius:.6rem;background:white;color:#153e33;min-height:46px}button.primary{background:#195c48;color:white}button:disabled{opacity:.5}button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #a55a14;outline-offset:2px}.actions{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1.1rem}.actions button{flex:1 1 auto}.scene{font-size:1.23rem}.context{border-left:3px solid #bd8a4d;padding-left:.8rem}.meta,small{color:#52675e}progress{width:100%;accent-color:#195c48}li{margin:.6rem 0}summary{cursor:pointer;font-weight:650}details{margin:.7rem 0}label{display:block}button.link{background:transparent;border:0;text-decoration:underline;padding:.3rem 0}p:empty{display:none}[hidden]{display:none!important}
+
+.landing-header,
+.landing-footer {
+  display: none;
+}
+
+body:has(#intro:not([hidden])) {
+  --landing-ink: #142a45;
+  --landing-accent: #38c9c3;
+  --landing-width: 58rem;
+  --landing-gutter: clamp(1rem, 4vw, 2.5rem);
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100svh;
+  background: #f3f6fa;
+  color: var(--landing-ink);
+}
+
+body:has(#intro:not([hidden])) main {
+  display: grid;
+  align-items: center;
+  width: 100%;
+  max-width: var(--landing-width);
+  margin: 0 auto;
+  padding: clamp(2rem, 7vw, 5rem) var(--landing-gutter);
+}
+
+body:has(#intro:not([hidden])) .game-header {
+  display: none;
+}
+
+body:has(#intro:not([hidden])) .landing-header {
+  display: block;
+  padding: 1rem max(var(--landing-gutter), calc((100% - var(--landing-width)) / 2 + var(--landing-gutter)));
+  border-bottom: 3px solid var(--landing-accent);
+  background: var(--landing-ink);
+  color: #fff;
+  font-size: 1.25rem;
+}
+
+#intro {
+  margin: 0;
+  padding: clamp(1.5rem, 6vw, 4rem);
+  background: #fff;
+  border-color: #dce5ee;
+  box-shadow: 0 12px 36px rgb(20 42 69 / 7%);
+}
+
+#intro h1 {
+  margin: 0;
+  font: 750 clamp(2rem, 5.5vw, 3.5rem)/1.12 system-ui, sans-serif;
+  letter-spacing: -.035em;
+}
+
+.lesson-subtitle {
+  margin: .6rem 0 0;
+  color: #36536c;
+  font-size: clamp(1.1rem, 2.8vw, 1.5rem);
+  font-weight: 600;
+}
+
+.lesson-question {
+  max-width: 44ch;
+  margin: clamp(1.5rem, 4vw, 2.5rem) 0 1.5rem;
+  font-size: clamp(1.1rem, 2.5vw, 1.3rem);
+}
+
+#intro #start {
+  padding-inline: 1.35rem;
+  border-color: var(--landing-ink);
+  background: var(--landing-ink);
+  font-weight: 650;
+}
+
+body:has(#intro:not([hidden])) .landing-footer {
+  display: block;
+  border-top: 1px solid #dce5ee;
+  color: #36536c;
+  font-size: .9rem;
+}
+
+.landing-footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: .5rem 1.5rem;
+  max-width: var(--landing-width);
+  margin: 0 auto;
+  padding: 1rem var(--landing-gutter);
+}
+
+.landing-release {
+  display: flex;
+  align-items: baseline;
+  gap: .75rem;
+}
+
+@media (max-width: 40rem) {
+  .landing-footer-inner {
+    flex-direction: column;
+  }
+}
 </style>
+<header class="landing-header">Interaktív Etika</header>
 <main>
-<header>Pálya-Tinder</header>
-<section id="intro"><h1>Beugranál egy napra?</h1><p>36 munkanapi helyzetben dönthetsz. Figyeld meg, mi vonz egy feladatban, és mi az, amit előbb megkérdeznél. A szakmákat a végén fedheted fel.</p><button id="start" class="primary" disabled>Kezdjük</button><p id="status" role="status">A szakmák betöltése…</p></section>
+<header class="game-header">Pálya-Tinder</header>
+<section id="intro" aria-labelledby="lesson-title">
+  <h1 id="lesson-title">Pályaválasztás és hivatás</h1>
+  <p class="lesson-subtitle">döntések, tehetség és felelősség</p>
+  <p class="lesson-question">Ha egy napra beállhatnál valaki mellé dolgozni, melyik feladatot próbálnád ki szívesen?</p>
+  <button id="start" class="primary" disabled>Kezdjük</button>
+  <p id="status" role="status">A szakmák betöltése…</p>
+</section>
 <article id="play" hidden><div id="count" class="meta"></div><progress id="progress" max="36" value="0" aria-label="Megválaszolt helyzetek"></progress><h1 id="phase" tabindex="-1"></h1><p id="scene" class="scene"></p><p id="previous"></p><p id="condition" class="context"></p><label>Mi dönt nálad? <small>(elhagyható)</small><input id="reason" list="reasons" maxlength="160" placeholder="Például: közös munka"></label><datalist id="reasons"></datalist><div class="actions" id="choices"><button data-choice="no">← Kihagynám</button><button data-choice="depends">Attól függ</button><button class="primary" data-choice="yes">Jöhet →</button></div><button class="link" id="back">Előző helyzet</button></article>
 <section id="result" hidden><h1 tabindex="-1" id="resultTitle">Melyik munkát próbálnád ki?</h1><p id="tally"></p><div id="patterns"></div><h2>A lapjaid mögötti szakmák</h2><p>Nyisd meg az érdekes szakmákat. Melyiknél kérdeznél rá egy igazi munkanapra?</p><div id="reveal"></div><button id="again">Új menet</button></section>
 </main>
+<footer class="landing-footer">
+  <div class="landing-footer-inner">
+    <span>Koncepció és fejlesztés: Tóbiás István Tamás</span>
+    <span class="landing-release"><span>v0.1</span><span>Fejlesztés alatt</span></span>
+  </div>
+</footer>
 <script type="module">
 const el = id => document.getElementById(id);
 const textNode = (tag, text) => {
