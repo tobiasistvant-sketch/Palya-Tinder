@@ -1,0 +1,229 @@
+.landing-header {
+  display: none;
+}
+
+body:has(#intro:not([hidden])) {
+  --landing-ink: #081d30;
+  --landing-navy: #06283a;
+  --landing-accent: #00c6bf;
+  min-height: 100svh;
+  background: #f7f6f1;
+  color: var(--landing-ink);
+}
+
+body:has(#intro:not([hidden])) main {
+  max-width: 90rem;
+  padding: clamp(.75rem, 1.65vw, 1.5rem);
+}
+
+body:has(#intro:not([hidden])) .game-header {
+  display: none;
+}
+
+body:has(#intro:not([hidden])) .landing-header {
+  display: block;
+  padding: 0;
+  border: 0;
+  background: var(--landing-navy);
+  color: #fff;
+  font-weight: 400;
+}
+
+.landing-header-inner {
+  display: flex;
+  align-items: center;
+  gap: .8rem clamp(1rem, 2vw, 2rem);
+  max-width: 90rem;
+  margin-inline: auto;
+  padding: .9rem clamp(1rem, 3vw, 2.5rem);
+}
+
+.landing-brand {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: .8rem;
+  padding-right: clamp(1rem, 2vw, 2rem);
+  border-right: 1px solid #9ab6bf;
+}
+
+.landing-compass {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 2.3rem;
+  height: 2.3rem;
+  color: #00e3db;
+  font-size: 2.6rem;
+  line-height: 1;
+}
+
+.landing-compass::before {
+  position: absolute;
+  inset: .22rem;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  content: "";
+}
+
+.landing-lesson {
+  flex: 1;
+  line-height: 1.25;
+}
+
+.landing-lesson strong {
+  display: block;
+  font-size: clamp(1.45rem, 3vw, 2.4rem);
+  line-height: 1.1;
+  margin-bottom: .25rem;
+}
+
+.landing-class {
+  padding: .35rem .9rem;
+  border: 1px solid #95efed;
+  border-radius: 2rem;
+  font-size: .95rem;
+}
+
+#intro {
+  margin: 0;
+  padding: clamp(1rem, 3.4vw, 3rem) clamp(1rem, 3.4vw, 3rem) 1rem;
+  border: 1px solid #e1e5e4;
+  border-top: clamp(.4rem, .85vw, .7rem) solid var(--landing-accent);
+  background: #fff;
+  box-shadow: 0 4px 14px rgb(8 29 48 / 12%);
+}
+
+.landing-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.25rem, 3vw, 3rem);
+}
+
+#intro h1 {
+  margin: 0;
+  font: 800 clamp(2.5rem, 6.8vw, 7rem)/1.06 system-ui, sans-serif;
+  letter-spacing: -.055em;
+}
+
+.landing-copy > p {
+  max-width: 33ch;
+  font-size: clamp(1.05rem, 2.05vw, 2rem);
+  line-height: 1.35;
+  margin: .9em 0;
+}
+
+.landing-copy > .lesson-subtitle {
+  margin: .4em 0 .7em;
+  color: #075c5e;
+  font-size: clamp(1.3rem, 2.9vw, 3rem);
+  font-weight: 750;
+  line-height: 1.2;
+}
+
+#intro #start {
+  padding: .65em 1em;
+  border-color: #0065ae;
+  border-radius: .7rem;
+  background: #0065ae;
+  font-size: clamp(1rem, 2vw, 1.9rem);
+  font-weight: 750;
+  line-height: 1.25;
+}
+
+#intro #start:hover:enabled {
+  background: #004f8a;
+}
+
+#intro #status {
+  font-size: 1rem;
+}
+
+.cover-deck {
+  position: relative;
+  isolation: isolate;
+  justify-self: center;
+  width: min(72%, 26rem);
+  margin: 1rem 12% 1.5rem 0;
+}
+
+.cover-deck img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  border-radius: 5%;
+  background: #f9f3e4;
+  box-shadow: 0 8px 16px rgb(8 29 48 / 26%);
+}
+
+.cover-deck .deck-front {
+  position: relative;
+  z-index: 2;
+  transform: rotate(-5deg);
+}
+
+.cover-deck .deck-middle,
+.cover-deck .deck-back {
+  position: absolute;
+  inset: 0;
+}
+
+.cover-deck .deck-middle {
+  z-index: 1;
+  transform: translate(13%, 2%) rotate(7deg);
+}
+
+.cover-deck .deck-back {
+  transform: translate(24%, 6%) rotate(14deg);
+}
+
+.landing-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: .35rem 1rem;
+  margin-top: clamp(1.5rem, 4vw, 4rem);
+  padding-top: .65rem;
+  border-top: 1px solid #a9b7c1;
+  font-size: .95rem;
+}
+
+@media (max-width: 58rem) {
+  .landing-header-inner {
+    flex-wrap: wrap;
+  }
+
+  .landing-class {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 44rem) {
+  .landing-header-inner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .landing-brand {
+    padding-right: 0;
+    border: 0;
+  }
+
+  .landing-class {
+    margin-left: 0;
+  }
+
+  .landing-content {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .cover-deck {
+    width: min(69%, 18rem);
+    margin-right: 14%;
+  }
+
+  .landing-footer {
+    flex-direction: column;
+  }
+}
