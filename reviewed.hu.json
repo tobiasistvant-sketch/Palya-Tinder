@@ -1,0 +1,2777 @@
+{
+  "jobs": {
+    "pt-001": {
+      "scene": "A kapu kereténél rés maradt két fémdarab között. Először egy mintadarabon próbálod ki az illesztést, csak utána látsz neki a kapunak.",
+      "routes": {
+        "A": "pt-123",
+        "B": "pt-008"
+      },
+      "name": "Hegesztő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Két fémdarab között rés maradt. Gyakorlás közben rájössz, mit változtat a varraton az anyag, az illesztés vagy akár a kezed egy apró mozdulata.",
+        "Milyen egy munkanap?": "A kapu kereténél rés maradt két fémdarab között. Először egy mintadarabon próbálod ki az illesztést, csak utána látsz neki a kapunak.",
+        "Ezt gondold végig": "Lenne türelmed még egy próbadarabhoz, ha a varrat kívülről már szépnek látszik?"
+      }
+    },
+    "pt-002": {
+      "scene": "Egy régi géphez már nem árulnak pótalkatrészt. A rajz alapján készítesz egyet, és ügyelsz rá, hogy pontosan illeszkedjen a házba.",
+      "routes": {
+        "A": "pt-092",
+        "B": "pt-004"
+      },
+      "name": "Esztergályos",
+      "recommendation": {
+        "Mit tanulnál meg?": "Egy rajzból kell kiolvasnod, mekkora legyen a darab. Két mérés között azt is megtanulod megítélni, mennyi fémet vehetsz még le róla.",
+        "Milyen egy munkanap?": "Egy régi géphez már nem árulnak pótalkatrészt. A rajz alapján készítesz egyet, és ügyelsz rá, hogy pontosan illeszkedjen a házba.",
+        "Ezt gondold végig": "Jó érzés lenne a saját kezeddel elkészíteni azt az alkatrészt, amelyik egy régi gépből hiányzik?"
+      }
+    },
+    "pt-003": {
+      "scene": "Hornyot marsz egy tenyérnyi fémlapba. Amikor elkészülsz, kipróbálod, hogyan csúszik a lap a sínben.",
+      "routes": {
+        "A": "pt-025",
+        "B": "pt-015"
+      },
+      "name": "Marós",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megtanulod úgy befogni a fémlapot, hogy a maró pontosan ott vágja ki a hornyot, ahol a rajzon látod.",
+        "Milyen egy munkanap?": "Hornyot marsz egy tenyérnyi fémlapba. Amikor elkészülsz, kipróbálod, hogyan csúszik a lap a sínben.",
+        "Ezt gondold végig": "Érdekelne, miért szorul egy alkatrész akkor is, ha szemre hibátlan?"
+      }
+    },
+    "pt-004": {
+      "scene": "Betöltöd a gépbe az új alkatrész gyártási programját. Megméred az első darabot, és a méretei alapján eldöntöd, indulhat-e a sorozat.",
+      "routes": {
+        "A": "pt-171",
+        "B": "pt-003"
+      },
+      "name": "CNC-gépkezelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "A program megadja, mit csináljon a gép. Az első kész darabot már te méred meg. Abból látod, indulhat-e a többi.",
+        "Milyen egy munkanap?": "Betöltöd a gépbe az új alkatrész gyártási programját. Megméred az első darabot, és a méretei alapján eldöntöd, indulhat-e a sorozat.",
+        "Ezt gondold végig": "Szívesen vállalnád az első darab ellenőrzését, amikor az egész sorozat arra vár?"
+      }
+    },
+    "pt-005": {
+      "scene": "Ezer egyforma fogantyút szeretnének gyártani. A te munkádon múlik a formájuk: te készíted hozzájuk a szerszámot.",
+      "routes": {
+        "A": "pt-201",
+        "B": "pt-002"
+      },
+      "name": "Szerszámkészítő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Ha egy fogantyúból ezer egyforma darab kell, előbb jó szerszámot kell készíteni hozzá. Ennek a formáját alakítod ki, és ha kopni kezd, meg is javítod.",
+        "Milyen egy munkanap?": "Ezer egyforma fogantyút szeretnének gyártani. A te munkádon múlik a formájuk: te készíted hozzájuk a szerszámot.",
+        "Ezt gondold végig": "Mi érdekelne jobban egy fogantyúban, a kész tárgy vagy a szerszám, amellyel újra meg újra előállítható?"
+      }
+    },
+    "pt-006": {
+      "scene": "Szorul a műhelyajtó fémretesze. Megkeresed, hol súrol, és addig igazítasz rajta, amíg egy kézzel is könnyen jár.",
+      "routes": {
+        "A": "pt-184",
+        "B": "pt-008"
+      },
+      "name": "Géplakatos",
+      "recommendation": {
+        "Mit tanulnál meg?": "Amikor szorul egy retesz, megkeresed, hol súrol. Azt gyakorolod, hogyan igazíts rajta éppen annyit, hogy könnyen járjon.",
+        "Milyen egy munkanap?": "Szorul a műhelyajtó fémretesze. Megkeresed, hol súrol, és addig igazítasz rajta, amíg egy kézzel is könnyen jár.",
+        "Ezt gondold végig": "Szeretnél addig foglalkozni egy alig észrevehető hibával, amíg kézzel is érzed a különbséget?"
+      }
+    },
+    "pt-007": {
+      "scene": "Egymás után érkeznek hozzád a dobozok a gyártósoron. Mindegyiken megnézed, a helyén van-e a záróelem.",
+      "routes": {
+        "A": "pt-198",
+        "B": "pt-010"
+      },
+      "name": "Gyártósori operátor",
+      "recommendation": {
+        "Mit tanulnál meg?": "Egy idő után hangról is ismered a sort. Azt tanulod meg, melyik zörej tartozik a rendes működéshez, és mikor kell szólni a kollégádnak.",
+        "Milyen egy munkanap?": "Egymás után érkeznek hozzád a dobozok a gyártósoron. Mindegyiken megnézed, a helyén van-e a záróelem.",
+        "Ezt gondold végig": "Egy ismétlődő műveletnél is érdekelne, mi változott az előző darab óta?"
+      }
+    },
+    "pt-008": {
+      "scene": "Nyolc alkatrész fekszik előtted az asztalon. A rajz szerint összerakod a görgős egységet, majd kézzel kipróbálod, hogyan mozog.",
+      "routes": {
+        "A": "pt-020",
+        "B": "pt-006"
+      },
+      "name": "Részegység-összeszerelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Rajzról rakod össze az alkatrészeket. Mielőtt továbbadod az elkészült egységet, ki is próbálod, rendesen mozog-e.",
+        "Milyen egy munkanap?": "Nyolc alkatrész fekszik előtted az asztalon. A rajz szerint összerakod a görgős egységet, majd kézzel kipróbálod, hogyan mozog.",
+        "Ezt gondold végig": "Jó érzés lenne egy nagyobb gépnek azt az egy részét ismerni igazán, amelyért te felelsz?"
+      }
+    },
+    "pt-009": {
+      "scene": "Néha megáll a csomagológép. A kollégáddal megnézitek, mit jelez ilyenkor a gép, és mit csinálnak közben a mozgó alkatrészek.",
+      "routes": {
+        "A": "pt-199",
+        "B": "pt-007"
+      },
+      "name": "Elektromechanikai technikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Mi történik egy gépben attól kezdve, hogy jelet kap, addig, hogy megmozdul? Ezt követed végig, különösen akkor, ha valahol elakad.",
+        "Milyen egy munkanap?": "Néha megáll a csomagológép. A kollégáddal megnézitek, mit jelez ilyenkor a gép, és mit csinálnak közben a mozgó alkatrészek.",
+        "Ezt gondold végig": "Szívesen keresnél ugyanazon a berendezésen villamos és mechanikai hibát is?"
+      }
+    },
+    "pt-010": {
+      "scene": "Már harmadszor csúszik félre ugyanaz a szállítószalag. Megkeresed az okát, hogy a következő műszakban folyamatosan menjen a munka.",
+      "routes": {
+        "A": "pt-056",
+        "B": "pt-007"
+      },
+      "name": "Ipari karbantartó mechanikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "A szokatlan zajból, rázkódásból vagy kopásból indulsz ki. Megtanulod megítélni, mit érdemes megbontani, és melyik alkatrész szorul cserére.",
+        "Milyen egy munkanap?": "Már harmadszor csúszik félre ugyanaz a szállítószalag. Megkeresed az okát, hogy a következő műszakban folyamatosan menjen a munka.",
+        "Ezt gondold végig": "Tetszene az a munka is, amelynek az az eredménye, hogy egész héten egyszer sem áll le a gép?"
+      }
+    },
+    "pt-011": {
+      "scene": "A frissen gyártott műanyag dobozokon behorpadt az egyik sarok. Végigfigyeled, hogyan készül a következő adag, és félreteszed a hibás darabokat.",
+      "routes": {
+        "A": "pt-132",
+        "B": "pt-005"
+      },
+      "name": "Műanyag-feldolgozó gépkezelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megfigyeled, mitől változik a műanyag darab alakja vagy felülete, amikor másképp állítod be a gépet.",
+        "Milyen egy munkanap?": "A frissen gyártott műanyag dobozokon behorpadt az egyik sarok. Végigfigyeled, hogyan készül a következő adag, és félreteszed a hibás darabokat.",
+        "Ezt gondold végig": "Érdekelne, mitől lett két egymás után készült darab mégis különböző?"
+      }
+    },
+    "pt-012": {
+      "scene": "A gépkar az egyik tálcáról a másikra rakja a kész darabokat. Műszakváltáskor elmondod a kollégádnak, mikor akadt meg a gépkar, és melyik mozdulatnál.",
+      "routes": {
+        "A": "pt-047",
+        "B": "pt-017"
+      },
+      "name": "Ipari robotkezelő technikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Ismerned kell a robot megszokott mozdulatait. Így veszed észre, ha kissé mellényúl, és pontosan el tudod mondani a hibát a kollégádnak.",
+        "Milyen egy munkanap?": "A gépkar az egyik tálcáról a másikra rakja a kész darabokat. Műszakváltáskor elmondod a kollégádnak, mikor akadt meg a gépkar, és melyik mozdulatnál.",
+        "Ezt gondold végig": "Szívesen figyelnél egy jól begyakorolt mozdulatot is, ha egy kis eltérés az egész sort megakaszthatja?"
+      }
+    },
+    "pt-013": {
+      "scene": "A szerszám alig fér be két csavar közé. A képernyőn átrajzolod a tartót, és két lehetséges megoldást mutatsz a műhelyben dolgozóknak.",
+      "routes": {
+        "A": "pt-203",
+        "B": "pt-008"
+      },
+      "name": "CAD-tervező technikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "A képernyőn térben építed fel az alkatrészt. Utána olyan rajzot készítesz róla, amelyről a műhelyben minden fontos méret leolvasható.",
+        "Milyen egy munkanap?": "A szerszám alig fér be két csavar közé. A képernyőn átrajzolod a tartót, és két lehetséges megoldást mutatsz a műhelyben dolgozóknak.",
+        "Ezt gondold végig": "Élveznéd, ha a képernyőn tervezett darabról a műhelyből kapnál visszajelzést?"
+      }
+    },
+    "pt-014": {
+      "scene": "A kézikocsi kereke mindig megakad a küszöbnél. Mielőtt elkészül a következő kocsi, összehasonlítasz két lehetséges kialakítást.",
+      "routes": {
+        "A": "pt-186",
+        "B": "pt-010"
+      },
+      "name": "Gépészmérnök",
+      "recommendation": {
+        "Mit tanulnál meg?": "Anyagot és szerkezetet választasz egy géphez. A próbán látod meg igazán, mi vált be abból, amit a tervezőasztalnál kigondoltál.",
+        "Milyen egy munkanap?": "A kézikocsi kereke mindig megakad a küszöbnél. Mielőtt elkészül a következő kocsi, összehasonlítasz két lehetséges kialakítást.",
+        "Ezt gondold végig": "Szívesen átterveznél valamit, ha a próba egy olyan gyengeséget mutat, amire papíron nem számítottál?"
+      }
+    },
+    "pt-015": {
+      "scene": "Harminc korongot kapsz egy dobozban. Ránézésre egyformák. Megméred őket, és félreteszed újabb ellenőrzésre azokat, amelyeknek a mérete eltér a rajzon megadottól.",
+      "routes": {
+        "A": "pt-127",
+        "B": "pt-003"
+      },
+      "name": "Minőségellenőr",
+      "recommendation": {
+        "Mit tanulnál meg?": "A mintához és a rajzhoz méred a kész darabot. Ha eltér tőlük, úgy írod le a hibát, hogy a kollégád is tudja, pontosan hol keresse.",
+        "Milyen egy munkanap?": "Harminc korongot kapsz egy dobozban. Ránézésre egyformák. Megméred őket, és félreteszed újabb ellenőrzésre azokat, amelyeknek a mérete eltér a rajzon megadottól.",
+        "Ezt gondold végig": "Tudnál szólni egy apró eltérés miatt akkor is, ha mindenki indulna a következő sorozattal?"
+      }
+    },
+    "pt-016": {
+      "scene": "Két műszerrel méred meg ugyanazt a darabot, és két kissé eltérő értéket kapsz. Egy ismert méretű mintán ellenőrzöd, melyik mérésben bízhatsz.",
+      "routes": {
+        "A": "pt-194",
+        "B": "pt-015"
+      },
+      "name": "Méréstechnikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Két mérés között néha alig van különbség. Megtanulod kiválasztani a megfelelő mérőeszközt, és utánajársz, honnan ered az eltérés.",
+        "Milyen egy munkanap?": "Két műszerrel méred meg ugyanazt a darabot, és két kissé eltérő értéket kapsz. Egy ismert méretű mintán ellenőrzöd, melyik mérésben bízhatsz.",
+        "Ezt gondold végig": "Vonz, hogy néha maga a mérés legyen a megoldandó feladat?"
+      }
+    },
+    "pt-017": {
+      "scene": "Néha kimarad egy üveg a töltősoron. Figyeled az üvegek sorrendjét és a vezérlés jelzéseit. Hol mutat mást a gép, mint amit a soron látsz?",
+      "routes": {
+        "A": "pt-132",
+        "B": "pt-004"
+      },
+      "name": "Automatizálási technikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Végigköveted, melyik érzékelő jelez, és arra mit kellene tennie a gépnek. Így találod meg azt a lépést, amelyik kimaradt.",
+        "Milyen egy munkanap?": "Néha kimarad egy üveg a töltősoron. Figyeled az üvegek sorrendjét és a vezérlés jelzéseit. Hol mutat mást a gép, mint amit a soron látsz?",
+        "Ezt gondold végig": "Szeretsz lépésenként végigkövetni egy folyamatot, amíg kiderül, hol tér el a várttól?"
+      }
+    },
+    "pt-018": {
+      "scene": "A bemutatógép megfogja a darabot, aztán túl korán elengedi. Megnézed, hogyan függ össze a fogó mozgása azzal, amit az érzékelő jelez és a vezérlés előír.",
+      "routes": {
+        "A": "pt-199",
+        "B": "pt-008"
+      },
+      "name": "Mechatronikai technikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Külön is kipróbálod a gép mozgó részeit, érzékelőit és vezérlését. Ebből derül ki, miért akad meg egy mozdulat.",
+        "Milyen egy munkanap?": "A bemutatógép megfogja a darabot, aztán túl korán elengedi. Megnézed, hogyan függ össze a fogó mozgása azzal, amit az érzékelő jelez és a vezérlés előír.",
+        "Ezt gondold végig": "Ha megakad egy gépkar, lenne kedved a szerkezetet, az érzékelőt és a beállítást is sorra venni?"
+      }
+    },
+    "pt-208": {
+      "scene": "A hangárban egy repülőgép karbantartási ellenőrzésén dolgozol. Megnézed a rád bízott egység állapotát, majd összeveted azzal, ami a csapat dokumentációjában szerepel.",
+      "routes": {
+        "A": "pt-045",
+        "B": "pt-209"
+      },
+      "name": "Repüléstechnikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "A karbantartási leírás alapján ellenőrzöd a repülőgép rád bízott részeit. Pontosan feljegyzed az elvégzett munkát, hogy a következő kolléga is tudja, hol tartotok.",
+        "Milyen egy munkanap?": "A hangárban egy repülőgép karbantartási ellenőrzésén dolgozol. Megnézed a rád bízott egység állapotát, majd összeveted azzal, ami a csapat dokumentációjában szerepel.",
+        "Ezt gondold végig": "A repülés világa akkor is vonz, ha a munkád nagy része a földön végzett módszeres ellenőrzés?"
+      }
+    },
+    "pt-209": {
+      "scene": "A csapatoddal feljegyzitek a fedélzeti kijelző cseréjét. Megnézitek, hogy a munkalapon ugyanazok az eredmények szerepelnek-e, mint a jóváhagyott ellenőrzésben.",
+      "routes": {
+        "A": "pt-068",
+        "B": "pt-208"
+      },
+      "name": "Fedélzetirendszer-technikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megismered a fedélzeti műszerek és elektronikus rendszerek jelzéseit. Egy szokatlan értéket az előírt ellenőrzések eredményével vetsz össze.",
+        "Milyen egy munkanap?": "A csapatoddal feljegyzitek a fedélzeti kijelző cseréjét. Megnézitek, hogy a munkalapon ugyanazok az eredmények szerepelnek-e, mint a jóváhagyott ellenőrzésben.",
+        "Ezt gondold végig": "Érdekelne egyetlen műszer szokatlan jelzésének utánajárni több rendszer adatain keresztül?"
+      }
+    },
+    "pt-210": {
+      "scene": "Előre gyártott elemek érkeznek az épülő hajótesthez. A műhelyben dolgozókkal a terven nézitek meg, hogyan illeszkednek egymáshoz az elemek.",
+      "routes": {
+        "A": "pt-020",
+        "B": "pt-036"
+      },
+      "name": "Hajóépítő technikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Hajótestek és szerkezeti elemek rajzait olvasod. A műhelyben ellenőrzöd, hogy a külön elkészült darabok valóban úgy találkoznak-e, ahogy a terven.",
+        "Milyen egy munkanap?": "Előre gyártott elemek érkeznek az épülő hajótesthez. A műhelyben dolgozókkal a terven nézitek meg, hogyan illeszkednek egymáshoz az elemek.",
+        "Ezt gondold végig": "Élveznéd egy nagy hajó tervét úgy olvasni, hogy közben egyetlen illesztés pontosságáért dolgozol?"
+      }
+    },
+    "pt-019": {
+      "scene": "A falban helyet kell hagynod egy ablaknak. Ahogy rakod a sorokat, a terv alapján ellenőrzöd, jó helyen van-e a nyílás.",
+      "routes": {
+        "A": "pt-008",
+        "B": "pt-037"
+      },
+      "name": "Kőműves",
+      "recommendation": {
+        "Mit tanulnál meg?": "Kitűzöd a fal helyét, megtanulod kötésben rakni a téglát, és soronként ellenőrzöd, egyenesen haladsz-e.",
+        "Milyen egy munkanap?": "A falban helyet kell hagynod egy ablaknak. Ahogy rakod a sorokat, a terv alapján ellenőrzöd, jó helyen van-e a nyílás.",
+        "Ezt gondold végig": "Jólesne úgy befejezni egy munkanapot, hogy látod, mennyit nőtt a fal a kezed alatt?"
+      }
+    },
+    "pt-020": {
+      "scene": "Egy fedett megálló favázán dolgozol a társaddal. A rajzból és a gerendákon lévő jelölésekből állapítjátok meg, melyik elem hová illik.",
+      "routes": {
+        "A": "pt-210",
+        "B": "pt-029"
+      },
+      "name": "Ács",
+      "recommendation": {
+        "Mit tanulnál meg?": "A rajzról feljelölöd a méreteket a fára. Olyan kötéseket készítesz, amelyek a helyükre emelve is pontosan találkoznak.",
+        "Milyen egy munkanap?": "Egy fedett megálló favázán dolgozol a társaddal. A rajzból és a gerendákon lévő jelölésekből állapítjátok meg, melyik elem hová illik.",
+        "Ezt gondold végig": "El tudod képzelni, hogy a földön kimért darabok illeszkedéséért a tetőn is te felelj?"
+      }
+    },
+    "pt-021": {
+      "scene": "Ma az acélváz egy részét állítod össze a terv alapján. Ha ráöntik a betont, már nem látszik majd a munkád.",
+      "routes": {
+        "A": "pt-008",
+        "B": "pt-036"
+      },
+      "name": "Betonvas-szerelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "A vasalási rajzról leolvasod, melyik acélrúd hová kerül. Még a betonozás előtt végignézed, hogy mindegyik a helyén van-e.",
+        "Milyen egy munkanap?": "Ma az acélváz egy részét állítod össze a terv alapján. Ha ráöntik a betont, már nem látszik majd a munkád.",
+        "Ezt gondold végig": "Büszke lennél egy pontosan elkészült munkára akkor is, ha másnap már eltakarja a beton?"
+      }
+    },
+    "pt-022": {
+      "scene": "Egy régi házon új cserepeket raktok fel. A csapattal azt a sort igazítjátok a helyére, ahol az új cserepek a régi tetőhöz csatlakoznak.",
+      "routes": {
+        "A": "pt-027",
+        "B": "pt-023"
+      },
+      "name": "Tetőfedő",
+      "recommendation": {
+        "Mit tanulnál meg?": "A tető formájához és lejtéséhez igazítod a fedést. Külön odafigyelsz azokra a helyekre, ahol két tetőfelület összeér.",
+        "Milyen egy munkanap?": "Egy régi házon új cserepeket raktok fel. A csapattal azt a sort igazítjátok a helyére, ahol az új cserepek a régi tetőhöz csatlakoznak.",
+        "Ezt gondold végig": "Érdekelne, merre fut le az eső a tetőről ott, ahol két tetősík találkozik?"
+      }
+    },
+    "pt-023": {
+      "scene": "Az épület egyik szárnyán végeztek a munkások. A csapatoddal most a következő homlokzatnál készítitek elő az állvány szintjeit.",
+      "routes": {
+        "A": "pt-064",
+        "B": "pt-037"
+      },
+      "name": "Állványozó",
+      "recommendation": {
+        "Mit tanulnál meg?": "Szakaszonként állítjátok össze az állványt. Megtanulod, mit kell ellenőriznetek, mielőtt a többi kolléga felmehet rá.",
+        "Milyen egy munkanap?": "Az épület egyik szárnyán végeztek a munkások. A csapatoddal most a következő homlokzatnál készítitek elő az állvány szintjeit.",
+        "Ezt gondold végig": "Fontos lenne számodra, hogy a többiek a te munkád miatt férjenek hozzá biztonságosan az épülethez?"
+      }
+    },
+    "pt-024": {
+      "scene": "Eső után tócsa maradt a felújított járdán. A csapatoddal azon a szakaszon dolgoztok, ahonnan a víznek a lefolyóba kellene jutnia.",
+      "routes": {
+        "A": "pt-032",
+        "B": "pt-040"
+      },
+      "name": "Útépítő munkás",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megismered, milyen rétegekből áll az út, és mitől lesz elég tömör. Közben azt is megtanulod, hogyan dolgozzatok össze a gépkezelőkkel.",
+        "Milyen egy munkanap?": "Eső után tócsa maradt a felújított járdán. A csapatoddal azon a szakaszon dolgoztok, ahonnan a víznek a lefolyóba kellene jutnia.",
+        "Ezt gondold végig": "Szívesen dolgoznál hosszabb szakaszokon a szabadban, a csapat és a gépek üteméhez igazodva?"
+      }
+    },
+    "pt-025": {
+      "scene": "A fürdőszobában éppen két csempe közé esik a cső. Kiméred, hol kell kivágnod a helyét, hogy a minta is összeilljen.",
+      "routes": {
+        "A": "pt-201",
+        "B": "pt-026"
+      },
+      "name": "Burkoló",
+      "recommendation": {
+        "Mit tanulnál meg?": "Még szárazon kiosztod a lapokat, hogy lásd, hol kell majd vágni. Egy ajtófélfánál vagy csőnél derül ki igazán, mennyit ér a pontos mérés.",
+        "Milyen egy munkanap?": "A fürdőszobában éppen két csempe közé esik a cső. Kiméred, hol kell kivágnod a helyét, hogy a minta is összeilljen.",
+        "Ezt gondold végig": "Élveznéd a tervezgetést az első lap lerakása előtt, amikor még több megoldás is szóba jöhet?"
+      }
+    },
+    "pt-026": {
+      "scene": "Ugyanaz a festék más színűnek tűnik a terem két falán. Kis felületen megmutatod, hogyan mutat nappali fényben, hogy a tulajdonos dönthessen.",
+      "routes": {
+        "A": "pt-054",
+        "B": "pt-028"
+      },
+      "name": "Szobafestő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Mielőtt festeni kezdesz, megnézed, mit kell javítani, csiszolni vagy alapozni. Ettől lesz végül egyenletes a fal színe.",
+        "Milyen egy munkanap?": "Ugyanaz a festék más színűnek tűnik a terem két falán. Kis felületen megmutatod, hogyan mutat nappali fényben, hogy a tulajdonos dönthessen.",
+        "Ezt gondold végig": "Akkor is tetszene a festés, ha a munkanap nagyobb része javítással és takarással telne?"
+      }
+    },
+    "pt-027": {
+      "scene": "A küszöbnél összeér a régi és az új fapadló. Úgy illeszted a helyükre az új elemeket, hogy a küszöbön túl is egyenesen folytatódjon a sor.",
+      "routes": {
+        "A": "pt-030",
+        "B": "pt-029"
+      },
+      "name": "Parkettázó",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megismered, hogyan viselkedik a fa a szobában. Úgy osztod ki a léceket, hogy a minta a küszöbnél is szépen folytatódjon.",
+        "Milyen egy munkanap?": "A küszöbnél összeér a régi és az új fapadló. Úgy illeszted a helyükre az új elemeket, hogy a küszöbön túl is egyenesen folytatódjon a sor.",
+        "Ezt gondold végig": "Lenne kedved egy szoba alakjához igazítani a parketta ritmusát, soronként haladva?"
+      }
+    },
+    "pt-028": {
+      "scene": "Kis öltözőt alakítanak ki a folyosó egy részéből. A terv alapján megépíted a válaszfal egyik szakaszát.",
+      "routes": {
+        "A": "pt-008",
+        "B": "pt-037"
+      },
+      "name": "Gipszkartonszerelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "A tervről kijelölöd a válaszfal és az ajtó helyét. Már a váz építésekor gondolsz arra, hol futnak majd a vezetékek.",
+        "Milyen egy munkanap?": "Kis öltözőt alakítanak ki a folyosó egy részéből. A terv alapján megépíted a válaszfal egyik szakaszát.",
+        "Ezt gondold végig": "Tetszene úgy alakítani egy üres teret, hogy néhány nap múlva szobák legyenek benne?"
+      }
+    },
+    "pt-029": {
+      "scene": "A ferde tető alá könyvespolcot kérnek. Kartonból mintát készítesz, és ennek alapján szabod ki a polc oldallapját.",
+      "routes": {
+        "A": "pt-201",
+        "B": "pt-027"
+      },
+      "name": "Bútorasztalos",
+      "recommendation": {
+        "Mit tanulnál meg?": "Felmérsz egy sarkot, kiválasztod a hozzá illő faanyagot, az elkészült bútoron pedig beállítod az ajtókat és a fiókokat.",
+        "Milyen egy munkanap?": "A ferde tető alá könyvespolcot kérnek. Kartonból mintát készítesz, és ennek alapján szabod ki a polc oldallapját.",
+        "Ezt gondold végig": "Szívesen visszamennél egy majdnem kész bútorhoz azért, hogy az utolsó fiók is szépen fusson?"
+      }
+    },
+    "pt-030": {
+      "scene": "Új huzatot húzol egy kopott fotelre. A karfánál gondosan összeilleszted a szövetdarabokat, hogy a csíkok ott is folytatódjanak.",
+      "routes": {
+        "A": "pt-200",
+        "B": "pt-184"
+      },
+      "name": "Kárpitos",
+      "recommendation": {
+        "Mit tanulnál meg?": "Bontáskor kiderül, mi menthető meg a régi tömésből. A huzatot úgy szabod és feszíted rá a fotelra, hogy az íveknél is szépen feküdjön.",
+        "Milyen egy munkanap?": "Új huzatot húzol egy kopott fotelre. A karfánál gondosan összeilleszted a szövetdarabokat, hogy a csíkok ott is folytatódjanak.",
+        "Ezt gondold végig": "Ha meglátsz egy kopott fotelt, kíváncsi vagy rá, mit lehetne megőrizni belőle?"
+      }
+    },
+    "pt-031": {
+      "scene": "A felújított terem egyik részében nem égnek a lámpák. A csapattal megkeresitek a hibás szakaszt, és feljegyzitek, hol találtátok.",
+      "routes": {
+        "A": "pt-083",
+        "B": "pt-043"
+      },
+      "name": "Épületvillamossági szerelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megtanulsz villamos tervet olvasni. A szerelés végén műszerrel is ellenőrzöd, hogy a hálózat úgy működik-e, ahogy kell.",
+        "Milyen egy munkanap?": "A felújított terem egyik részében nem égnek a lámpák. A csapattal megkeresitek a hibás szakaszt, és feljegyzitek, hol találtátok.",
+        "Ezt gondold végig": "Szívesen dolgoznál olyan rendszeren, amelynek nagy része a fal lezárása után láthatatlanná válik?"
+      }
+    },
+    "pt-032": {
+      "scene": "Megint vízcsepp jelenik meg a mosdó alatt. Megkeresed a szivárgó illesztést, és javítás után megnézed, száraz marad-e.",
+      "routes": {
+        "A": "pt-006",
+        "B": "pt-035"
+      },
+      "name": "Vízvezeték-szerelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megismered a csőkötéseket, és megtanulod leszűkíteni, honnan jön a víz, mielőtt bármit megbontanál.",
+        "Milyen egy munkanap?": "Megint vízcsepp jelenik meg a mosdó alatt. Megkeresed a szivárgó illesztést, és javítás után megnézed, száraz marad-e.",
+        "Ezt gondold végig": "Élveznéd a hibakeresést egy idegen lakásban is, ahol minden vezeték máshol fut?"
+      }
+    },
+    "pt-033": {
+      "scene": "Az épület egyik helyiségében hidegebb van, mint a többiben. Mielőtt alkatrészt rendelnél, utánajársz, mi okozza a különbséget.",
+      "routes": {
+        "A": "pt-041",
+        "B": "pt-042"
+      },
+      "name": "Fűtésszerelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Végigköveted a fűtővíz útját. Így jársz utána például annak, miért marad hideg egy radiátor, miközben a szomszéd szobában már meleg van.",
+        "Milyen egy munkanap?": "Az épület egyik helyiségében hidegebb van, mint a többiben. Mielőtt alkatrészt rendelnél, utánajársz, mi okozza a különbséget.",
+        "Ezt gondold végig": "Érdekelne az egész ház fűtése akkor is, ha a panasz egyetlen radiátorra vonatkozik?"
+      }
+    },
+    "pt-034": {
+      "scene": "A hűtőpulton reggel más értékeket olvasol le, mint a múlt héten. A kollégáddal megkeresitek, a rendszer melyik része működik gyengébben.",
+      "routes": {
+        "A": "pt-084",
+        "B": "pt-045"
+      },
+      "name": "Hűtéstechnikai szerelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "A mérésekből megérted, hogyan dolgozik a hűtőkör. Javítás után azt is ellenőrzöd, eléri-e a berendezés a kívánt hőmérsékletet.",
+        "Milyen egy munkanap?": "A hűtőpulton reggel más értékeket olvasol le, mint a múlt héten. A kollégáddal megkeresitek, a rendszer melyik része működik gyengébben.",
+        "Ezt gondold végig": "Tudnál időt hagyni a visszaellenőrzésre, amikor a berendezés látszólag már újra hűt?"
+      }
+    },
+    "pt-035": {
+      "scene": "Az új terem egyik sarkába alig jut friss levegő. Több helyen is mérsz, majd a terven megjelölöd, hol térnek el az értékek.",
+      "routes": {
+        "A": "pt-080",
+        "B": "pt-028"
+      },
+      "name": "Szellőzéstechnikai szerelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megnézed, merre jut el a levegő az egyes termekbe. Ha valahol fülledt marad a levegő, a helyszíni mérések segítenek megtalálni az okát.",
+        "Milyen egy munkanap?": "Az új terem egyik sarkába alig jut friss levegő. Több helyen is mérsz, majd a terven megjelölöd, hol térnek el az értékek.",
+        "Ezt gondold végig": "Vonzana, hogy egy épület használói a levegőn érezzék meg a munkád eredményét?"
+      }
+    },
+    "pt-036": {
+      "scene": "Rámpát terveztek az udvarra. Megnézed, mekkora szintkülönbséget kell áthidalni, mennyi helyetek van, és merre járnak az udvar használói.",
+      "routes": {
+        "A": "pt-119",
+        "B": "pt-019"
+      },
+      "name": "Építőmérnök",
+      "recommendation": {
+        "Mit tanulnál meg?": "Amit a rajzon és a számításokban látsz, összeveted azzal, amit az építkezésen mértek. A kérdéses részleteket a kivitelezőkkel beszéled meg.",
+        "Milyen egy munkanap?": "Rámpát terveztek az udvarra. Megnézed, mekkora szintkülönbséget kell áthidalni, mennyi helyetek van, és merre járnak az udvar használói.",
+        "Ezt gondold végig": "Érdekelne végigkísérni egy építkezést akkor is, amikor a tervet a helyszínen újra kell gondolni?"
+      }
+    },
+    "pt-037": {
+      "scene": "A tervrajzon látszik, hogy két nyitott ajtó összeérne. Pontosan berajzolod a tervezőnek, hol kell több helyet hagyni.",
+      "routes": {
+        "A": "pt-013",
+        "B": "pt-028"
+      },
+      "name": "Építőipari műszaki rajzoló",
+      "recommendation": {
+        "Mit tanulnál meg?": "Ugyanazt a részletet felülről és metszetben is megrajzolod. Mindkét nézetből világosan ki kell derülnie, hogyan lehet megépíteni.",
+        "Milyen egy munkanap?": "A tervrajzon látszik, hogy két nyitott ajtó összeérne. Pontosan berajzolod a tervezőnek, hol kell több helyet hagyni.",
+        "Ezt gondold végig": "Van kedved a rajz több nézetét is kijavítani egyetlen ajtó áthelyezése után?"
+      }
+    },
+    "pt-038": {
+      "scene": "A telken szeretnék megtartani az öreg körtefát. Úgy rajzolod be a terepvázlatba, hogy a következő csapat is pontosan lássa a helyét.",
+      "routes": {
+        "A": "pt-080",
+        "B": "pt-039"
+      },
+      "name": "Topográfus",
+      "recommendation": {
+        "Mit tanulnál meg?": "A terepen pontokat és magasságokat mérsz. Ezekből olyan térképet készítesz, amelyről más is le tudja olvasni, merre lejt a talaj.",
+        "Milyen egy munkanap?": "A telken szeretnék megtartani az öreg körtefát. Úgy rajzolod be a terepvázlatba, hogy a következő csapat is pontosan lássa a helyét.",
+        "Ezt gondold végig": "Szeretnéd a nap egyik részét kint méréssel, a másikat bent a mérési adatokkal tölteni?"
+      }
+    },
+    "pt-039": {
+      "scene": "Ugyanazt a pontot két régi térkép máshol jelöli. Kimész a helyszínre, és méréssel tisztázod, hová esik.",
+      "routes": {
+        "A": "pt-016",
+        "B": "pt-038"
+      },
+      "name": "Geodéziai mérnök",
+      "recommendation": {
+        "Mit tanulnál meg?": "Kiválasztod a helyhez illő mérési módszert, és ellenőrzöd, mennyire bízhatnak az építők a kitűzött pontokban.",
+        "Milyen egy munkanap?": "Ugyanazt a pontot két régi térkép máshol jelöli. Kimész a helyszínre, és méréssel tisztázod, hová esik.",
+        "Ezt gondold végig": "Érdekelne utánajárni két felmérés apró eltérésének, mielőtt bárki építeni kezd?"
+      }
+    },
+    "pt-040": {
+      "scene": "A patak hídja mellé kerékpárutat terveznek. A terepet és a lehetséges útvonalakat összevetve vizsgálod, merre vezethetne az út.",
+      "routes": {
+        "A": "pt-119",
+        "B": "pt-024"
+      },
+      "name": "Út- és hídépítő mérnök",
+      "recommendation": {
+        "Mit tanulnál meg?": "Egy út vagy híd tervezésekor együtt nézed a terepet, a várható forgalmat és azt, mekkora terhet kell elviselnie a szerkezetnek.",
+        "Milyen egy munkanap?": "A patak hídja mellé kerékpárutat terveznek. A terepet és a lehetséges útvonalakat összevetve vizsgálod, merre vezethetne az út.",
+        "Ezt gondold végig": "Szívesen gondolkodnál azon, hogyan használják majd ugyanazt az átkelőt évtizedeken át?"
+      }
+    },
+    "pt-041": {
+      "scene": "Az iskola villanyórája hétvégén is szokatlanul nagy fogyasztást mutat. A fogyasztási napló alapján döntöd el, hol érdemes először körülnézned.",
+      "routes": {
+        "A": "pt-077",
+        "B": "pt-043"
+      },
+      "name": "Energetikai technikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Összeveted a fogyasztásmérő adatait azzal, mire használták az épületet. Így keresed meg, hová tűnhetett a szokásosnál több energia.",
+        "Milyen egy munkanap?": "Az iskola villanyórája hétvégén is szokatlanul nagy fogyasztást mutat. A fogyasztási napló alapján döntöd el, hol érdemes először körülnézned.",
+        "Ezt gondold végig": "Érdekelne, mitől fogyaszt két hasonló terem mégis eltérő mennyiségű energiát?"
+      }
+    },
+    "pt-042": {
+      "scene": "Két terv közül kell választani a csarnok fűtésének felújításához. Megnézed, mennyi ideig használják a csarnokot, és mekkora veszteséggel számol a két terv.",
+      "routes": {
+        "A": "pt-147",
+        "B": "pt-033"
+      },
+      "name": "Energetikai mérnök",
+      "recommendation": {
+        "Mit tanulnál meg?": "Mérésből és számításból deríted ki, melyik átalakítással mennyi energiát lehetne megtakarítani, és mennyibe kerülne a munka.",
+        "Milyen egy munkanap?": "Két terv közül kell választani a csarnok fűtésének felújításához. Megnézed, mennyi ideig használják a csarnokot, és mekkora veszteséggel számol a két terv.",
+        "Ezt gondold végig": "Szívesen védenél meg egy javaslatot akkor is, ha az előnye csak több év alatt látszik meg?"
+      }
+    },
+    "pt-043": {
+      "scene": "Megérkeztek az épület napelemes rendszerének elemei. A kijelölt csapattal dolgozol, és a munka végén feljegyzed, melyik egységet hová szereltétek.",
+      "routes": {
+        "A": "pt-085",
+        "B": "pt-041"
+      },
+      "name": "Napelemszerelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megtanulod, hol van jó helye a paneleknek, hogyan rögzíti őket a csapat, és mit kell ellenőrizni az átadás előtt.",
+        "Milyen egy munkanap?": "Megérkeztek az épület napelemes rendszerének elemei. A kijelölt csapattal dolgozol, és a munka végén feljegyzed, melyik egységet hová szereltétek.",
+        "Ezt gondold végig": "A tetőn végzett szerelés és az azt követő ellenőrzés együtt is vonzó számodra?"
+      }
+    },
+    "pt-044": {
+      "scene": "Ugyanabból az utcából egyszerre többen jelzik, hogy elment az áram. A szolgálatban lévő csapattal azon dolgozol, hogy újra legyen áram a házakban.",
+      "routes": {
+        "A": "pt-162",
+        "B": "pt-045"
+      },
+      "name": "Villamos hálózati szerelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Hálózati rajz alapján készültök a szerelésre. Pontosan tudnod kell, melyik szakaszon dolgoztok, és mikor következik a te feladatod.",
+        "Milyen egy munkanap?": "Ugyanabból az utcából egyszerre többen jelzik, hogy elment az áram. A szolgálatban lévő csapattal azon dolgozol, hogy újra legyen áram a házakban.",
+        "Ezt gondold végig": "Szívesen dolgoznál terepen, ahol a csapat minden tagjának pontosan követnie kell az egyeztetett sorrendet?"
+      }
+    },
+    "pt-045": {
+      "scene": "Hamarosan átadnak egy új vezérlőszekrényt. A jegyzőkönyvben összeveted a mért értékeket a tervben megadottakkal.",
+      "routes": {
+        "A": "pt-209",
+        "B": "pt-044"
+      },
+      "name": "Elektrotechnikai technikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "A kapcsolási rajz segít eligazodni a berendezésben. A mérésekből deríted ki, mitől viselkedik másként, mint vártad.",
+        "Milyen egy munkanap?": "Hamarosan átadnak egy új vezérlőszekrényt. A jegyzőkönyvben összeveted a mért értékeket a tervben megadottakkal.",
+        "Ezt gondold végig": "Érdekelne eldönteni, hogy egy szokatlan érték hibára utal-e, vagy a terhelés változott?"
+      }
+    },
+    "pt-046": {
+      "scene": "Két medence vízszintjét figyeled, és közben követed a műszaknaplót. Jelzed, ha a víz a megszokottnál magasabbra emelkedik vagy alacsonyabbra süllyed.",
+      "routes": {
+        "A": "pt-165",
+        "B": "pt-048"
+      },
+      "name": "Víztisztítótelepi kezelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Végigköveted az ivóvíz útját a telepen. Megtanulod észrevenni az értékek változását még akkor, amikor van idő utánajárni.",
+        "Milyen egy munkanap?": "Két medence vízszintjét figyeled, és közben követed a műszaknaplót. Jelzed, ha a víz a megszokottnál magasabbra emelkedik vagy alacsonyabbra süllyed.",
+        "Ezt gondold végig": "Vállalnád a rendszeres ellenőrzést akkor is, amikor napok óta minden rendben működik?"
+      }
+    },
+    "pt-047": {
+      "scene": "Eső után több víz érkezik a telepre. Figyeled a berendezések kijelzőit, és műszakváltáskor elmondod, mi változott.",
+      "routes": {
+        "A": "pt-012",
+        "B": "pt-049"
+      },
+      "name": "Szennyvíztisztító-telepi kezelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megfigyeled, mi történik a vízzel az egyes tisztítási szakaszokban. Ha valamelyik mérés eltér a megszokottól, jelzed a műszakban dolgozó kollégáknak.",
+        "Milyen egy munkanap?": "Eső után több víz érkezik a telepre. Figyeled a berendezések kijelzőit, és műszakváltáskor elmondod, mi változott.",
+        "Ezt gondold végig": "El tudod képzelni a telepi környezetet, ha közben látod, milyen víz kerül vissza a természetbe?"
+      }
+    },
+    "pt-048": {
+      "scene": "A patak két szakaszáról hoztak vízmintát. Összehasonlítod a mintákat, és a helyszíni jegyzeteket is átnézed, mielőtt eldöntitek, hol mérjetek újra.",
+      "routes": {
+        "A": "pt-112",
+        "B": "pt-046"
+      },
+      "name": "Környezetvédelmi technikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Mintát veszel, és feljegyzed, pontosan hol, mikor és milyen körülmények között dolgoztál. Ettől lehet később értelmesen összevetni a méréseket.",
+        "Milyen egy munkanap?": "A patak két szakaszáról hoztak vízmintát. Összehasonlítod a mintákat, és a helyszíni jegyzeteket is átnézed, mielőtt eldöntitek, hol mérjetek újra.",
+        "Ezt gondold végig": "Szívesen térnél vissza ugyanahhoz a patakhoz más időben és más időjárásban is?"
+      }
+    },
+    "pt-049": {
+      "scene": "Az iskolaudvarról eső után az utcára folyik a víz. Helyet keresel egy zöldsávnak és egy vízgyűjtőnek úgy, hogy a gyerekeknek is maradjon elég helyük.",
+      "routes": {
+        "A": "pt-036",
+        "B": "pt-050"
+      },
+      "name": "Környezetmérnök",
+      "recommendation": {
+        "Mit tanulnál meg?": "Több megoldást keresel egy helyi környezeti gondra. A tervezéshez hozzátartozik az is, hogy ki és miből fogja később fenntartani, amit javasolsz.",
+        "Milyen egy munkanap?": "Az iskolaudvarról eső után az utcára folyik a víz. Helyet keresel egy zöldsávnak és egy vízgyűjtőnek úgy, hogy a gyerekeknek is maradjon elég helyük.",
+        "Ezt gondold végig": "Szívesen terveznél olyan megoldást, amelyet a helyiek évek múlva is fenn tudnak tartani?"
+      }
+    },
+    "pt-050": {
+      "scene": "Minden reggel ugyanott jegyzed fel a vízállást és a csapadék mennyiségét. Ha egy mérés kimarad, az okát is beírod a naplóba.",
+      "routes": {
+        "A": "pt-117",
+        "B": "pt-049"
+      },
+      "name": "Hidrometeorológiai technikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Vízállást és időjárási adatokat figyelsz, gondozod a mérőhelyet. Ha egy adat kilóg a sorból, utánanézel, mi változott.",
+        "Milyen egy munkanap?": "Minden reggel ugyanott jegyzed fel a vízállást és a csapadék mennyiségét. Ha egy mérés kimarad, az okát is beírod a naplóba.",
+        "Ezt gondold végig": "Élveznéd ugyanannak a helynek az apró változásait hónapokon át követni?"
+      }
+    },
+    "pt-051": {
+      "scene": "Az autó gazdája szerint csak akkor hallatszik a furcsa hang, amikor a motor már meleg. A műhelyben összeveted a tapasztalataidat azzal, amit elmondott.",
+      "routes": {
+        "A": "pt-188",
+        "B": "pt-053"
+      },
+      "name": "Autószerelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Az autós elmondja, mikor hallotta a zajt. Ebből indulsz ki, sorra ellenőrzöd a lehetséges okokat, majd kipróbálod az autót a javítás után.",
+        "Milyen egy munkanap?": "Az autó gazdája szerint csak akkor hallatszik a furcsa hang, amikor a motor már meleg. A műhelyben összeveted a tapasztalataidat azzal, amit elmondott.",
+        "Ezt gondold végig": "A hibakereséshez akkor is volna kedved, ha végül egyetlen kis alkatrészt kell cserélni?"
+      }
+    },
+    "pt-052": {
+      "scene": "Új akkumulátort kapott az autó, reggelre mégis megint lemerült. Mérésekkel keresed, melyik egységnél lehet a hiba.",
+      "routes": {
+        "A": "pt-083",
+        "B": "pt-054"
+      },
+      "name": "Autóvillamossági szerelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "A rajzon követed a vezetéket, az autón pedig mérsz. Így keresed meg azt a hibát is, amelyik éppen eltűnik, mire az autó a műhelybe ér.",
+        "Milyen egy munkanap?": "Új akkumulátort kapott az autó, reggelre mégis megint lemerült. Mérésekkel keresed, melyik egységnél lehet a hiba.",
+        "Ezt gondold végig": "Érdekelne egy lámpa hibája akkor is, ha épp világít, amikor az autó a műhelybe ér?"
+      }
+    },
+    "pt-053": {
+      "scene": "A behorpadt autóajtó még becsukódik, de a széle eláll a karosszériától. Úgy igazítod helyre a lemezt, hogy újra kövesse a karosszéria vonalát.",
+      "routes": {
+        "A": "pt-184",
+        "B": "pt-051"
+      },
+      "name": "Karosszérialakatos",
+      "recommendation": {
+        "Mit tanulnál meg?": "Felmérsz egy horpadást, helyreigazítod a lemezt, majd addig állítod az elemeket, amíg egyenletes rés marad közöttük.",
+        "Milyen egy munkanap?": "A behorpadt autóajtó még becsukódik, de a széle eláll a karosszériától. Úgy igazítod helyre a lemezt, hogy újra kövesse a karosszéria vonalát.",
+        "Ezt gondold végig": "Lenne türelmed többször felpróbálni egy ajtót, amíg szépen csukódik?"
+      }
+    },
+    "pt-054": {
+      "scene": "A sárvédőt már megjavították, most a kissé kifakult ajtó színéhez kell igazítanod. Próbalapon keresed a hozzá illő árnyalatot.",
+      "routes": {
+        "A": "pt-026",
+        "B": "pt-052"
+      },
+      "name": "Autófényező",
+      "recommendation": {
+        "Mit tanulnál meg?": "Előkészíted a felületet, kikevered a színt, majd többféle fényben megnézed, hogyan illik a javítás a régi fényezéshez.",
+        "Milyen egy munkanap?": "A sárvédőt már megjavították, most a kissé kifakult ajtó színéhez kell igazítanod. Próbalapon keresed a hozzá illő árnyalatot.",
+        "Ezt gondold végig": "Lenne türelmed kivinni a próbát a napra, ha bent a műhelyben már jónak tűnik a szín?"
+      }
+    },
+    "pt-055": {
+      "scene": "Kerékcsere óta rázkódást érez a sofőr. A műhelyben ellenőrzöd a kerék egyensúlyát, és megmutatod neki, mit mértél.",
+      "routes": {
+        "A": "pt-016",
+        "B": "pt-053"
+      },
+      "name": "Gumiabroncs-szerelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "A kopásból sokat megtudsz az abroncsról. Megtanulod kiegyensúlyozni a kereket, és szerelés után ellenőrzöd a munkádat.",
+        "Milyen egy munkanap?": "Kerékcsere óta rázkódást érez a sofőr. A műhelyben ellenőrzöd a kerék egyensúlyát, és megmutatod neki, mit mértél.",
+        "Ezt gondold végig": "Szezonban is tudnál minden kerékre külön figyelni, amikor már többen várnak?"
+      }
+    },
+    "pt-056": {
+      "scene": "A bicikli menet közben minden fordulatnál kattan egyet, ha terhelik. A próbaállványon azt keresed, melyik mozdulatnál hallatszik a kattanás.",
+      "routes": {
+        "A": "pt-188",
+        "B": "pt-057"
+      },
+      "name": "Kerékpárszerelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Beállítod a kereket, a féket és a váltót. Egy rövid próbakörön kiderül, hogyan működnek együtt menet közben.",
+        "Milyen egy munkanap?": "A bicikli menet közben minden fordulatnál kattan egyet, ha terhelik. A próbaállványon azt keresed, melyik mozdulatnál hallatszik a kattanás.",
+        "Ezt gondold végig": "Jó érzés lenne egy régi kerékpárt ismét olyan állapotban átadni, hogy öröm legyen tekerni?"
+      }
+    },
+    "pt-057": {
+      "scene": "Ma három helyre viszel árut. Átveszed a járművet és a szállítóleveleket, majd az útvonalhoz igazítod a megállókat.",
+      "routes": {
+        "A": "pt-062",
+        "B": "pt-060"
+      },
+      "name": "Tehergépkocsi-vezető",
+      "recommendation": {
+        "Mit tanulnál meg?": "Útvonalat és pihenőt tervezel, ellenőrzöd a fuvar papírjait, és egyeztetsz azzal, aki átveszi a rakományt.",
+        "Milyen egy munkanap?": "Ma három helyre viszel árut. Átveszed a járművet és a szállítóleveleket, majd az útvonalhoz igazítod a megállókat.",
+        "Ezt gondold végig": "A vezetés mellé a rakodásnál töltött várakozást és az otthontól távoli napokat is el tudod képzelni?"
+      }
+    },
+    "pt-058": {
+      "scene": "Piacnap van, sokan kosárral szállnak fel. Figyeled a menetrendet, és hagysz időt az utasoknak, hogy biztonságosan elhelyezkedjenek.",
+      "routes": {
+        "A": "pt-135",
+        "B": "pt-060"
+      },
+      "name": "Autóbuszvezető",
+      "recommendation": {
+        "Mit tanulnál meg?": "Vezetés közben a megállót, a forgalmat és az utasokat is figyeled. Azt is meg kell érezned, hogyan indulj el úgy, hogy a felszállók már biztosan álljanak.",
+        "Milyen egy munkanap?": "Piacnap van, sokan kosárral szállnak fel. Figyeled a menetrendet, és hagysz időt az utasoknak, hogy biztonságosan elhelyezkedjenek.",
+        "Ezt gondold végig": "Hogyan éreznéd magad, ha minden reggel ugyanazon az útvonalon más-más közlekedési helyzet várna?"
+      }
+    },
+    "pt-059": {
+      "scene": "Csúcsidőben is a kijelölt pályán haladsz. Minden megállóban figyeled a le- és felszállókat, majd az indulási jelzést.",
+      "routes": {
+        "A": "pt-113",
+        "B": "pt-061"
+      },
+      "name": "Villamosvezető",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megtanulsz előre figyelni a sínpályán, és úgy lassítani, hogy azok is biztonságban érkezzenek meg, akik végig álltak.",
+        "Milyen egy munkanap?": "Csúcsidőben is a kijelölt pályán haladsz. Minden megállóban figyeled a le- és felszállókat, majd az indulási jelzést.",
+        "Ezt gondold végig": "Vonz a városi közlekedés akkor is, ha egy akadály előtt csak megállni és várni lehet?"
+      }
+    },
+    "pt-060": {
+      "scene": "Egy kora reggeli szerelvényt veszel át. Menetrend szerint haladsz, és útközben végig figyeled a szolgálati jelzéseket.",
+      "routes": {
+        "A": "pt-065",
+        "B": "pt-061"
+      },
+      "name": "Mozdonyvezető",
+      "recommendation": {
+        "Mit tanulnál meg?": "A jelzéseket, a menetrendet és a szerelvény mozgását együtt figyeled. Hosszabb úton is pontosan kell tudnod, mi következik.",
+        "Milyen egy munkanap?": "Egy kora reggeli szerelvényt veszel át. Menetrend szerint haladsz, és útközben végig figyeled a szolgálati jelzéseket.",
+        "Ezt gondold végig": "Tudnál tartósan figyelni akkor is, amikor a pálya hosszú ideig alig változik?"
+      }
+    },
+    "pt-061": {
+      "scene": "Lezártak egy utcát, így két kisbusz eredeti útvonala is kiesik. A sofőrökkel megbeszélitek, milyen sorrendben érintsétek a négy címet.",
+      "routes": {
+        "A": "pt-095",
+        "B": "pt-062"
+      },
+      "name": "Fuvarszervező diszpécser",
+      "recommendation": {
+        "Mit tanulnál meg?": "Sofőrt, járművet és időpontot egyeztetsz. Ha egy fuvar késik, végiggondolod, kinek kell szólni, és mit lehet még átszervezni.",
+        "Milyen egy munkanap?": "Lezártak egy utcát, így két kisbusz eredeti útvonala is kiesik. A sofőrökkel megbeszélitek, milyen sorrendben érintsétek a négy címet.",
+        "Ezt gondold végig": "Tetszik az olyan munka, ahol egyetlen telefonhívás után az egész délutánt át kell rendezni?"
+      }
+    },
+    "pt-062": {
+      "scene": "A címzettnek csak rövid ideje van átvenni a csomagot. Úgy tervezed meg a napi útvonaladat, hogy akkor érj oda, amikor át tudja venni.",
+      "routes": {
+        "A": "pt-133",
+        "B": "pt-061"
+      },
+      "name": "Futár",
+      "recommendation": {
+        "Mit tanulnál meg?": "Sorba rakod a címeket, megkeresed a hátsó bejáratot is, ha oda kérik a csomagot, és gondoskodsz róla, hogy az átadásnak nyoma legyen.",
+        "Milyen egy munkanap?": "A címzettnek csak rövid ideje van átvenni a csomagot. Úgy tervezed meg a napi útvonaladat, hogy akkor érj oda, amikor át tudja venni.",
+        "Ezt gondold végig": "Akkor is szeretnél úton dolgozni, ha rossz az idő és az utolsó címzettet nehéz elérni?"
+      }
+    },
+    "pt-063": {
+      "scene": "Éppen a holnapi iskolai rendelést készíted össze, amikor új szállítmány érkezik. Úgy keresel neki helyet, hogy reggel mindent könnyen elérjetek.",
+      "routes": {
+        "A": "pt-134",
+        "B": "pt-065"
+      },
+      "name": "Raktáros",
+      "recommendation": {
+        "Mit tanulnál meg?": "Átveszed és nyilvántartásba veszed az árut. Olyan helyet keresel neki, ahol a következő műszakban a kollégád is rögtön megtalálja.",
+        "Milyen egy munkanap?": "Éppen a holnapi iskolai rendelést készíted össze, amikor új szállítmány érkezik. Úgy keresel neki helyet, hogy reggel mindent könnyen elérjetek.",
+        "Ezt gondold végig": "Jó érzés lenne, ha a kollégád az esti műszakban rögtön megtalálná, amit reggel te tettél el?"
+      }
+    },
+    "pt-064": {
+      "scene": "Különböző méretű dobozokat visztek az átvételi ponttól a kijelölt helyükre. A társaddal úgy rendezitek el őket, hogy a törékeny áru is épségben odaérjen.",
+      "routes": {
+        "A": "pt-066",
+        "B": "pt-068"
+      },
+      "name": "Árumozgató",
+      "recommendation": {
+        "Mit tanulnál meg?": "Mielőtt elmozdítasz egy terhet, felméred a súlyát, az alakját és a helyet, ahol el kell férnetek vele.",
+        "Milyen egy munkanap?": "Különböző méretű dobozokat visztek az átvételi ponttól a kijelölt helyükre. A társaddal úgy rendezitek el őket, hogy a törékeny áru is épségben odaérjen.",
+        "Ezt gondold végig": "El tudod képzelni, hogy a fizikai munka mellett folyton azt figyeld, merre járnak a többiek?"
+      }
+    },
+    "pt-065": {
+      "scene": "Egy raklapot kell levenned a magas polcról. Géppel viszed a kiadóhelyre, végig a kijelölt útvonalon.",
+      "routes": {
+        "A": "pt-113",
+        "B": "pt-067"
+      },
+      "name": "Targoncavezető",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megtanulod, hogyan változik a targonca mozgása a teherrel. Közben szemmel tartod a szűk fordulókat és a raktárban járó kollégákat.",
+        "Milyen egy munkanap?": "Egy raklapot kell levenned a magas polcról. Géppel viszed a kiadóhelyre, végig a kijelölt útvonalon.",
+        "Ezt gondold végig": "Szeretnél nagy terheket kis helyre pontosan letenni, akár sokadszor ugyanabban a műszakban?"
+      }
+    },
+    "pt-066": {
+      "scene": "Egy kerámiabögrét messzire küldenek. Úgy csomagolod be, hogy útközben ne lötyögjön, a címzett mégis könnyen ki tudja nyitni a dobozt.",
+      "routes": {
+        "A": "pt-201",
+        "B": "pt-065"
+      },
+      "name": "Kézi csomagoló",
+      "recommendation": {
+        "Mit tanulnál meg?": "A tárgy formájához választasz dobozt és védőanyagot. Úgy csomagolsz, hogy a tartalom az út végén is épen kerüljön elő.",
+        "Milyen egy munkanap?": "Egy kerámiabögrét messzire küldenek. Úgy csomagolod be, hogy útközben ne lötyögjön, a címzett mégis könnyen ki tudja nyitni a dobozt.",
+        "Ezt gondold végig": "Szívesen szánnál időt egy törékeny tárgy becsomagolására, hogy több száz kilométer után is egyben érkezzen meg?"
+      }
+    },
+    "pt-067": {
+      "scene": "Három osztály ugyanazt a füzetet rendelte, mindegyik más darabszámban. A listáik alapján külön csomagot állítasz össze mindháromnak.",
+      "routes": {
+        "A": "pt-134",
+        "B": "pt-065"
+      },
+      "name": "Rendelés-összekészítő",
+      "recommendation": {
+        "Mit tanulnál meg?": "A listáról ellenőrzöd a cikkszámot, a változatot és a darabszámot. Idővel azt is tudod, merre érdemes indulni a polcok között.",
+        "Milyen egy munkanap?": "Három osztály ugyanazt a füzetet rendelte, mindegyik más darabszámban. A listáik alapján külön csomagot állítasz össze mindháromnak.",
+        "Ezt gondold végig": "Szívesen lennél mozgásban úgy, hogy közben két szinte egyforma termék között is különbséget kell tenned?"
+      }
+    },
+    "pt-068": {
+      "scene": "Csak a szállítmány fele futott be. Összeveted a raktár adatait a szállítóéval, és időpontot kérsz a hiányzó áru kiszállítására.",
+      "routes": {
+        "A": "pt-143",
+        "B": "pt-064"
+      },
+      "name": "Logisztikai ügyintéző",
+      "recommendation": {
+        "Mit tanulnál meg?": "Összeveted a szállítólevelet azzal, amit a raktár átvett. Ha eltérést találsz, utánajársz, és a vevőnek is pontos választ adsz.",
+        "Milyen egy munkanap?": "Csak a szállítmány fele futott be. Összeveted a raktár adatait a szállítóéval, és időpontot kérsz a hiányzó áru kiszállítására.",
+        "Ezt gondold végig": "Érdekelne kinyomozni, hol tért el egymástól a rendszerben látható adat és a tényleges szállítás?"
+      }
+    },
+    "pt-069": {
+      "scene": "Egy vásárló két hasonló kabátot próbál, és nehezen választ. Megkérdezed, milyen útra készül, és elmondod, miben különbözik a kabátok anyaga.",
+      "routes": {
+        "A": "pt-211",
+        "B": "pt-070"
+      },
+      "name": "Bolti eladó",
+      "recommendation": {
+        "Mit tanulnál meg?": "Néhány jól megválasztott kérdéssel kideríted, mire kell a vevőnek a termék. Így el tudod mondani, két hasonló darab közül melyiket miért érdemes választania.",
+        "Milyen egy munkanap?": "Egy vásárló két hasonló kabátot próbál, és nehezen választ. Megkérdezed, milyen útra készül, és elmondod, miben különbözik a kabátok anyaga.",
+        "Ezt gondold végig": "Lenne kedved egy bizonytalan vásárlóval addig beszélgetni, amíg kiderül, mit keres?"
+      }
+    },
+    "pt-070": {
+      "scene": "Délre kiürült az akciós polc, a raktárban még van áru. Megszervezed a feltöltést, hogy az új árcímkék is időben a helyükre kerüljenek.",
+      "routes": {
+        "A": "pt-063",
+        "B": "pt-069"
+      },
+      "name": "Kereskedelmi dolgozó",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megismered az áru útját az átvételtől a polcig. Figyeled, miből fogyott sok, és hogy az ár a megfelelő termék alatt szerepel-e.",
+        "Milyen egy munkanap?": "Délre kiürült az akciós polc, a raktárban még van áru. Megszervezed a feltöltést, hogy az új árcímkék is időben a helyükre kerüljenek.",
+        "Ezt gondold végig": "Tetszene, ha egy műszakon belül hol vevőkkel találkoznál, hol hátul készítenéd elő az árut?"
+      }
+    },
+    "pt-071": {
+      "scene": "A vevő úgy emlékszik, más ár volt a polcon. Mielőtt beütnéd a tételt, kérsz egy árellenőrzést, majd elmondod neki, milyen összeg szerepel majd a nyugtán.",
+      "routes": {
+        "A": "pt-150",
+        "B": "pt-070"
+      },
+      "name": "Pénztáros",
+      "recommendation": {
+        "Mit tanulnál meg?": "Kezelni tanulod a különféle fizetéseket. Ha a kasszánál más ár jelenik meg, utánanézel, és közben elmondod a vevőnek, mi történik.",
+        "Milyen egy munkanap?": "A vevő úgy emlékszik, más ár volt a polcon. Mielőtt beütnéd a tételt, kérsz egy árellenőrzést, majd elmondod neki, milyen összeg szerepel majd a nyugtán.",
+        "Ezt gondold végig": "Tudnál nyugodtan utánanézni egy téves árnak, amikor mögötte már sor áll?"
+      }
+    },
+    "pt-072": {
+      "scene": "Hétfőre húsz dobozt rendelt a bolt, de csak tizenkettő érkezhet meg. Az üzletvezetővel megbeszélitek, melyik áru várhat szerdáig.",
+      "routes": {
+        "A": "pt-139",
+        "B": "pt-071"
+      },
+      "name": "Értékesítési képviselő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Beszélgetésből deríted ki, mire van szüksége a partnernek. Olyan ajánlatot teszel, amelynek az árát és a szállítási idejét a céged tartani tudja.",
+        "Milyen egy munkanap?": "Hétfőre húsz dobozt rendelt a bolt, de csak tizenkettő érkezhet meg. Az üzletvezetővel megbeszélitek, melyik áru várhat szerdáig.",
+        "Ezt gondold végig": "Egy elutasított ajánlat után is érdekelne, miért döntött másként a vevő?"
+      }
+    },
+    "pt-073": {
+      "scene": "Nagyobb tételben olcsóbban rendelhetnél, de ennyi áru egyszerre nem fér el a raktárban. Arról tárgyalsz, hogy két részletben hozzák ki.",
+      "routes": {
+        "A": "pt-142",
+        "B": "pt-067"
+      },
+      "name": "Beszerzési asszisztens",
+      "recommendation": {
+        "Mit tanulnál meg?": "Nemcsak a vételárat nézed. Összeveted a mennyiséget, a minőséget és a szállítás idejét is, majd követed, rendben megérkezett-e az áru.",
+        "Milyen egy munkanap?": "Nagyobb tételben olcsóbban rendelhetnél, de ennyi áru egyszerre nem fér el a raktárban. Arról tárgyalsz, hogy két részletben hozzák ki.",
+        "Ezt gondold végig": "Érdekelne eldönteni, mikor kerül valójában többe az olcsóbb ajánlat?"
+      }
+    },
+    "pt-074": {
+      "scene": "A csomag már készen áll, amikor a vevő másik szállítási címet ad meg. Ellenőrzöd, hogy a rendelésen, a címkén és a visszaigazoláson ugyanaz a cím szerepeljen.",
+      "routes": {
+        "A": "pt-149",
+        "B": "pt-066"
+      },
+      "name": "Webáruházi rendeléskezelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Egy rendelést a készlettől a kézbesítésig követsz. Ha elakad, megkeresed, kinél van a csomag, és mit mondhatsz a vevőnek.",
+        "Milyen egy munkanap?": "A csomag már készen áll, amikor a vevő másik szállítási címet ad meg. Ellenőrzöd, hogy a rendelésen, a címkén és a visszaigazoláson ugyanaz a cím szerepeljen.",
+        "Ezt gondold végig": "Szeretnél egy elakadt rendelést addig követni, amíg a vevő is tudja, mire számíthat?"
+      }
+    },
+    "pt-075": {
+      "scene": "Az iskolai program ugyanazt a termet két embernek is lefoglalja. Átdolgozod a foglalás menetét, hogy mindketten világos választ kapjanak a kérésükre.",
+      "routes": {
+        "A": "pt-153",
+        "B": "pt-076"
+      },
+      "name": "Szoftverfejlesztő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Egy felhasználó kéréséből működő programrészt készítesz. Lépésenként kipróbálod, majd később azt is megérted, mihez kell nyúlni, ha valami elromlik.",
+        "Milyen egy munkanap?": "Az iskolai program ugyanazt a termet két embernek is lefoglalja. Átdolgozod a foglalás menetét, hogy mindketten világos választ kapjanak a kérésükre.",
+        "Ezt gondold végig": "Az ötlet megvalósítása mellett a régebbi kód megértése és gondozása is érdekelne?"
+      }
+    },
+    "pt-076": {
+      "scene": "A próbarendelésed kétszer került a kosárba. Tesztadatokkal újra végigmész a rendelésen, és megkeresed, melyik lépésnél jelenik meg a második tétel.",
+      "routes": {
+        "A": "pt-056",
+        "B": "pt-075"
+      },
+      "name": "Szoftvertesztelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Olyan helyzeteket próbálsz ki, amelyekben a program váratlanul viselkedhet. A hibát úgy írod le, hogy a fejlesztő is elő tudja idézni.",
+        "Milyen egy munkanap?": "A próbarendelésed kétszer került a kosárba. Tesztadatokkal újra végigmész a rendelésen, és megkeresed, melyik lépésnél jelenik meg a második tétel.",
+        "Ezt gondold végig": "Élveznéd pontosan megfogalmazni, mi romlott el, ha a javítást már más végzi?"
+      }
+    },
+    "pt-077": {
+      "scene": "Keddenként feltűnően sok könyvet kölcsönöznek. Összeveted a kölcsönzések dátumát a csoportos látogatásokéval, hátha találsz összefüggést.",
+      "routes": {
+        "A": "pt-191",
+        "B": "pt-079"
+      },
+      "name": "Adatelemző",
+      "recommendation": {
+        "Mit tanulnál meg?": "Rendbe teszed az adatokat, összehasonlítod őket, és elmondod, mit mutatnak. Egy elírás néha éppolyan feltűnő, mint egy valódi változás.",
+        "Milyen egy munkanap?": "Keddenként feltűnően sok könyvet kölcsönöznek. Összeveted a kölcsönzések dátumát a csoportos látogatásokéval, hátha találsz összefüggést.",
+        "Ezt gondold végig": "Szívesen utánajárnál, hogy egy feltűnő eredményt valódi változás vagy egy elírás okozott?"
+      }
+    },
+    "pt-078": {
+      "scene": "Két részleg másként írja ugyanannak a településnek a nevét. Úgy tervezed meg a közös nyilvántartás mezőjét, hogy mindkét részlegen megtalálják a települést.",
+      "routes": {
+        "A": "pt-154",
+        "B": "pt-082"
+      },
+      "name": "Adatbázis-adminisztrátor",
+      "recommendation": {
+        "Mit tanulnál meg?": "Azt tanulod meg, hogyan érjék el a kollégák a rájuk tartozó adatokat, és hogyan lehessen visszaállítani azokat, ha valami elromlik.",
+        "Milyen egy munkanap?": "Két részleg másként írja ugyanannak a településnek a nevét. Úgy tervezed meg a közös nyilvántartás mezőjét, hogy mindkét részlegen megtalálják a települést.",
+        "Ezt gondold végig": "Érdekel az adatok csendes háttérmunkája akkor is, ha a kollégák többnyire csak a hibát vennék észre?"
+      }
+    },
+    "pt-079": {
+      "scene": "A műhelyvezető azt szeretné látni, mikor torlódik fel a munka. Nyolc oszlopnyi adatból készítesz hozzá egyetlen ábrát, érthető feliratokkal.",
+      "routes": {
+        "A": "pt-166",
+        "B": "pt-077"
+      },
+      "name": "Üzleti intelligencia-riportkészítő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Egy visszatérő kérdéshez készítesz kimutatást. Megnézed azt is, hogy aki használja, valóban hamar megtalálja-e rajta a választ.",
+        "Milyen egy munkanap?": "A műhelyvezető azt szeretné látni, mikor torlódik fel a munka. Nyolc oszlopnyi adatból készítesz hozzá egyetlen ábrát, érthető feliratokkal.",
+        "Ezt gondold végig": "Szívesen alakítanád át ugyanazt a kimutatást, miután kiderült, hogyan használják mások?"
+      }
+    },
+    "pt-080": {
+      "scene": "Térképen ábrázolod az iskola körüli gyalogutakat és a buszmegállókat. Megjelölöd, melyik környékről kell sokat gyalogolni.",
+      "routes": {
+        "A": "pt-038",
+        "B": "pt-077"
+      },
+      "name": "Térinformatikai elemző",
+      "recommendation": {
+        "Mit tanulnál meg?": "Több térképet illesztesz egymásra. Így ott is észreveszel egy összefüggést, ahol az adatok külön táblázatban keveset mondanának.",
+        "Milyen egy munkanap?": "Térképen ábrázolod az iskola körüli gyalogutakat és a buszmegállókat. Megjelölöd, melyik környékről kell sokat gyalogolni.",
+        "Ezt gondold végig": "Gondolkodtál már azon, milyen döntést könnyítene meg, ha két külön térképet együtt láthatnál?"
+      }
+    },
+    "pt-081": {
+      "scene": "Valaki először próbál csatlakozni egy videóhíváshoz. Telefonon megkéred, mondja el, mit lát a képernyőjén. Ebből tudod, hogyan segíts neki továbblépni.",
+      "routes": {
+        "A": "pt-104",
+        "B": "pt-082"
+      },
+      "name": "Informatikai ügyféltámogató",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megkérdezed a hívótól, mit lát a képernyőn és mit próbált eddig. Úgy vezeted végig a következő lépésen, hogy maga is boldoguljon.",
+        "Milyen egy munkanap?": "Valaki először próbál csatlakozni egy videóhíváshoz. Telefonon megkéred, mondja el, mit lát a képernyőjén. Ebből tudod, hogyan segíts neki továbblépni.",
+        "Ezt gondold végig": "A másik ember megnyugtatása is érdekel, amikor te már sejted a megoldást?"
+      }
+    },
+    "pt-082": {
+      "scene": "A műhelybe hozott számítógépen időnként eltűnik a kép. Egy másik monitorral is kipróbálod, hogy azon is jelentkezik-e a hiba.",
+      "routes": {
+        "A": "pt-016",
+        "B": "pt-081"
+      },
+      "name": "Számítógép-szerviztechnikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "A hibajelenségből indulsz ki, és sorra ellenőrzöd a gyanús alkatrészeket. A végén terhelés közben is kipróbálod az összerakott gépet.",
+        "Milyen egy munkanap?": "A műhelybe hozott számítógépen időnként eltűnik a kép. Egy másik monitorral is kipróbálod, hogy azon is jelentkezik-e a hiba.",
+        "Ezt gondold végig": "Szívesen derítenéd ki, miért áll le egy gép csak hosszabb használat után?"
+      }
+    },
+    "pt-083": {
+      "scene": "Az iskola egyik termében megszakad a hálózati kapcsolat, miközben máshol működik. A saját hálózat jelzéseiből keresed, melyik szakaszon lehet a hiba.",
+      "routes": {
+        "A": "pt-031",
+        "B": "pt-085"
+      },
+      "name": "Hálózati technikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Végigköveted a kapcsolat útját a számítógéptől a hálózatig. Ki kell derítened, hogy a kábel, az eszköz vagy egy beállítás okozza-e a gondot.",
+        "Milyen egy munkanap?": "Az iskola egyik termében megszakad a hálózati kapcsolat, miközben máshol működik. A saját hálózat jelzéseiből keresed, melyik szakaszon lehet a hiba.",
+        "Ezt gondold végig": "Érdekelne egy irodányi ember kapcsolata akkor is, ha csak egy asztalnál jelentkezett a panasz?"
+      }
+    },
+    "pt-084": {
+      "scene": "Két telephely új összeköttetését próbáljátok ki átadás előtt. Ingadozik a jel minősége, ezért összeveted a saját eredményeidet azzal, amit a másik telephelyen mértek.",
+      "routes": {
+        "A": "pt-016",
+        "B": "pt-085"
+      },
+      "name": "Távközlési technikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megismered a jelet továbbító berendezéseket. A saját méréseidet a távolabb dolgozó kollégádéval is összeveted, hogy megtaláljátok a hiba helyét.",
+        "Milyen egy munkanap?": "Két telephely új összeköttetését próbáljátok ki átadás előtt. Ingadozik a jel minősége, ezért összeveted a saját eredményeidet azzal, amit a másik telephelyen mértek.",
+        "Ezt gondold végig": "Szeretnél helyszíni méréseket egyeztetni egy távol dolgozó kollégával?"
+      }
+    },
+    "pt-085": {
+      "scene": "Az új épületbe optikai kábelt vezetnek. A csapatoddal kialakítjátok a kijelölt csatlakozási pontot, te pedig feljegyzed, melyik szál hová került.",
+      "routes": {
+        "A": "pt-043",
+        "B": "pt-083"
+      },
+      "name": "Optikaikábel-szerelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Optikai szálakat illesztesz össze, megóvod a kötést, majd méréssel ellenőrzöd, hogyan jut át rajta a jel.",
+        "Milyen egy munkanap?": "Az új épületbe optikai kábelt vezetnek. A csapatoddal kialakítjátok a kijelölt csatlakozási pontot, te pedig feljegyzed, melyik szál hová került.",
+        "Ezt gondold végig": "Élveznéd a finom kézimunkát terepen is, ahol egy sérülékeny szállal dolgozol?"
+      }
+    },
+    "pt-086": {
+      "scene": "Több kollégád is gyanús üzenetet kapott. Megnézed, ugyanarról jeleztek-e, aztán a munkahelyen erre kijelölt csatornán röviden szólsz a többieknek is.",
+      "routes": {
+        "A": "pt-174",
+        "B": "pt-082"
+      },
+      "name": "Junior kiberbiztonsági elemző",
+      "recommendation": {
+        "Mit tanulnál meg?": "Biztonsági jelzéseket vizsgálsz át. Feljegyzed, mit láttál, és a fontos részleteket továbbadod a kivizsgálást végző kollégának.",
+        "Milyen egy munkanap?": "Több kollégád is gyanús üzenetet kapott. Megnézed, ugyanarról jeleztek-e, aztán a munkahelyen erre kijelölt csatornán röviden szólsz a többieknek is.",
+        "Ezt gondold végig": "Lenne türelmed megvizsgálni a sok hétköznapi riasztást is, hogy észrevedd a szokatlant?"
+      }
+    },
+    "pt-087": {
+      "scene": "Egy beteg hazafelé készül, de kérdése van a tájékoztatóval kapcsolatban. Meghallgatod, hogyan értette az olvasottakat, és a kezelőcsapattal tisztázod, ami bizonytalan maradt.",
+      "routes": {
+        "A": "pt-158",
+        "B": "pt-090"
+      },
+      "name": "Általános ápoló",
+      "recommendation": {
+        "Mit tanulnál meg?": "Figyeled, hogyan van a beteg, elvégzed az ápolási feladatokat, és műszakváltáskor elmondod a kollégádnak, mi változott.",
+        "Milyen egy munkanap?": "Egy beteg hazafelé készül, de kérdése van a tájékoztatóval kapcsolatban. Meghallgatod, hogyan értette az olvasottakat, és a kezelőcsapattal tisztázod, ami bizonytalan maradt.",
+        "Ezt gondold végig": "A személyes gondoskodás mellett a pontos feljegyzéseket és a műszakos munkát is vállalnád?"
+      }
+    },
+    "pt-088": {
+      "scene": "A kórteremben az egyik beteg csak segítséggel éri el a holmiját. Megkérdezed, mi legyen kéznél, és vele együtt elrendezed a tárgyait az ágya mellett.",
+      "routes": {
+        "A": "pt-099",
+        "B": "pt-090"
+      },
+      "name": "Betegápolási kisegítő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Öltözésnél, étkezésnél vagy felállásnál segítesz. Megtanulod észrevenni, mennyi segítségre van szükség ahhoz, hogy a többit a beteg maga végezhesse.",
+        "Milyen egy munkanap?": "A kórteremben az egyik beteg csak segítséggel éri el a holmiját. Megkérdezed, mi legyen kéznél, és vele együtt elrendezed a tárgyait az ágya mellett.",
+        "Ezt gondold végig": "Tudnál türelmesen várni két mozdulat között, ha a másiknak ez az önállóságát jelenti?"
+      }
+    },
+    "pt-089": {
+      "scene": "A páciens arra készül, hogy otthon újra fel tudjon menni a lépcsőn. Te vezeted a megbeszélt gyakorlást, és feljegyzed, ő miben érez változást.",
+      "routes": {
+        "A": "pt-182",
+        "B": "pt-097"
+      },
+      "name": "Gyógytornász",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megfigyeled, melyik mozdulat megy már, és hol akad el a beteg. Ehhez igazítod a gyakorlást, akár az a közös célotok, hogy újra feljusson a lépcsőn.",
+        "Milyen egy munkanap?": "A páciens arra készül, hogy otthon újra fel tudjon menni a lépcsőn. Te vezeted a megbeszélt gyakorlást, és feljegyzed, ő miben érez változást.",
+        "Ezt gondold végig": "Érdekelne valakivel heteken át dolgozni egy olyan hétköznapi célért, mint hogy újra feljusson a lépcsőn?"
+      }
+    },
+    "pt-090": {
+      "scene": "Egyszerre több minta érkezik a laborba. A vizsgálat előtt megnézed a jelölésüket, hogy minden eredményt a hozzá tartozó vizsgálatkéréshez rögzítsetek.",
+      "routes": {
+        "A": "pt-151",
+        "B": "pt-091"
+      },
+      "name": "Orvosi laboratóriumi asszisztens",
+      "recommendation": {
+        "Mit tanulnál meg?": "Azonosítod a mintát, előkészíted a vizsgálatot, és pontosan rögzíted az eredményt. Később is vissza kell tudni keresni, melyik minta kihez tartozott.",
+        "Milyen egy munkanap?": "Egyszerre több minta érkezik a laborba. A vizsgálat előtt megnézed a jelölésüket, hogy minden eredményt a hozzá tartozó vizsgálatkéréshez rögzítsetek.",
+        "Ezt gondold végig": "A betegellátásnak az a része is vonzana, amelyet a beteg ritkán lát?"
+      }
+    },
+    "pt-091": {
+      "scene": "A páciens először jön képalkotó vizsgálatra. Elmondod, mi történik majd vele a vizsgálóban, és a csapattal előkészíted a vizsgálatot.",
+      "routes": {
+        "A": "pt-180",
+        "B": "pt-090"
+      },
+      "name": "Radiológiai asszisztens",
+      "recommendation": {
+        "Mit tanulnál meg?": "A berendezés kezelésén túl azt is megtanulod, hogyan magyarázd el egy izguló betegnek, mi fog történni a vizsgálaton.",
+        "Milyen egy munkanap?": "A páciens először jön képalkotó vizsgálatra. Elmondod, mi történik majd vele a vizsgálóban, és a csapattal előkészíted a vizsgálatot.",
+        "Ezt gondold végig": "Szívesen dolgoznál úgy műszerekkel, hogy közben mindvégig egy emberre is figyelned kell?"
+      }
+    },
+    "pt-092": {
+      "scene": "Egy minta alapján fogpótlást készítesz. Apránként alakítod a felületét, közben figyeled, hogyan illeszkedik a modellhez.",
+      "routes": {
+        "A": "pt-002",
+        "B": "pt-091"
+      },
+      "name": "Fogtechnikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "A fogorvostól kapott mintán alakítod ki a fogpótlást. Apránként igazítasz rajta, hogy pontosan illeszkedjen és természetesnek hasson.",
+        "Milyen egy munkanap?": "Egy minta alapján fogpótlást készítesz. Apránként alakítod a felületét, közben figyeled, hogyan illeszkedik a modellhez.",
+        "Ezt gondold végig": "Lenne türelmed egy apró íven többször is igazítani valakinek a kényelméért, akivel talán nem is találkozol?"
+      }
+    },
+    "pt-093": {
+      "scene": "Egy idős ember maga szeretne megteríteni. Hagysz neki időt, hogy a saját tempójában haladjon. Annál a polcnál segítesz, amelyiknél megkér rá.",
+      "routes": {
+        "A": "pt-099",
+        "B": "pt-095"
+      },
+      "name": "Házi idősgondozó",
+      "recommendation": {
+        "Mit tanulnál meg?": "Egy idős ember saját otthonában segítesz. Ki kell ismerned a szokásait, és együtt kell megtalálnotok, miben kér segítséget, mit szeretne továbbra is ő csinálni.",
+        "Milyen egy munkanap?": "Egy idős ember maga szeretne megteríteni. Hagysz neki időt, hogy a saját tempójában haladjon. Annál a polcnál segítesz, amelyiknél megkér rá.",
+        "Ezt gondold végig": "Ha valaki lassan, de szívesen készíti el maga a reggelijét, hagynál rá időt akkor is, ha te hamarabb végeznél?"
+      }
+    },
+    "pt-094": {
+      "scene": "Egy család három helyen is érdeklődött, most mégsem tudják, hol kezdjék. Közösen megnézitek, melyik segítséget tudják először igénybe venni.",
+      "routes": {
+        "A": "pt-104",
+        "B": "pt-097"
+      },
+      "name": "Szociális munkás",
+      "recommendation": {
+        "Mit tanulnál meg?": "Leülsz a családdal, meghallgatod, miben akadtak el, és együtt kerestek olyan segítséget, amelyet valóban el is tudnak érni.",
+        "Milyen egy munkanap?": "Egy család három helyen is érdeklődött, most mégsem tudják, hol kezdjék. Közösen megnézitek, melyik segítséget tudják először igénybe venni.",
+        "Ezt gondold végig": "Tudnál úgy segíteni, hogy a következő lépésről az érintett döntsön, akár lassabban is?"
+      }
+    },
+    "pt-095": {
+      "scene": "Két faluba szerveztek szűrőnapot. Egyezteted, kik tudnak eljönni a közös helyszínre, és kikhez kell nektek személyesen eljutnotok.",
+      "routes": {
+        "A": "pt-061",
+        "B": "pt-087"
+      },
+      "name": "Közösségi ápoló",
+      "recommendation": {
+        "Mit tanulnál meg?": "A családokkal és a rendelővel is kapcsolatot tartasz. Utánajársz például annak, hogyan juthat el vizsgálatra valaki, akinek nehéz megoldania az utazást.",
+        "Milyen egy munkanap?": "Két faluba szerveztek szűrőnapot. Egyezteted, kik tudnak eljönni a közös helyszínre, és kikhez kell nektek személyesen eljutnotok.",
+        "Ezt gondold végig": "Vonzana az is, hogy kimenj azokhoz, akik maguktól ritkán jutnak be a rendelőbe?"
+      }
+    },
+    "pt-096": {
+      "scene": "Hasonló nevű készítmények érkeznek, de az erősségük eltér. A felelős kollégáddal ellenőrzitek a feliratokat, mielőtt a dobozokat a helyükre rakod.",
+      "routes": {
+        "A": "pt-067",
+        "B": "pt-087"
+      },
+      "name": "Gyógyszertári asszisztens",
+      "recommendation": {
+        "Mit tanulnál meg?": "A gyógyszerésszel dolgozol. Megtanulod a készítményeket pontosan azonosítani, ellenőrizni és a megfelelő helyen tárolni.",
+        "Milyen egy munkanap?": "Hasonló nevű készítmények érkeznek, de az erősségük eltér. A felelős kollégáddal ellenőrzitek a feliratokat, mielőtt a dobozokat a helyükre rakod.",
+        "Ezt gondold végig": "Visszakérdeznél a gyógyszerésznél, ha két doboz neve majdnem ugyanaz, és már várnak mögötted?"
+      }
+    },
+    "pt-097": {
+      "scene": "A rendelőben két embernek ugyanaz a vezetékneve. Egyikük új időpontot kér. Megkeresed a nyilvántartásban az ő foglalását, és átírod az időpontot.",
+      "routes": {
+        "A": "pt-143",
+        "B": "pt-088"
+      },
+      "name": "Orvosi rendelői recepciós",
+      "recommendation": {
+        "Mit tanulnál meg?": "Időpontot és adatot egyeztetsz. A beteg néha csak annyit tud, hogy segítségre van szüksége. Neked kell kiderítened, melyik kollégához fordulhat.",
+        "Milyen egy munkanap?": "A rendelőben két embernek ugyanaz a vezetékneve. Egyikük új időpontot kér. Megkeresed a nyilvántartásban az ő foglalását, és átírod az időpontot.",
+        "Ezt gondold végig": "Szeretnél egyszerre rendet tartani az előjegyzésben és higgadtan fogadni az aggódó embereket?"
+      }
+    },
+    "pt-098": {
+      "scene": "Egy sulis ott akad el az összeadásban, ahol át kell lépni a tízet. Az első példát együtt rakjátok ki korongokkal. A következőnél már ő mutatja meg neked, hogyan számol.",
+      "routes": {
+        "A": "pt-103",
+        "B": "pt-099"
+      },
+      "name": "Tanító",
+      "recommendation": {
+        "Mit tanulnál meg?": "Hogyan lesz az első külön kibetűzött szóból egy egész mondat? Mit mutathatsz egy gyereknek, ha ötig könnyen számol, de a tízes átlépésnél elakad? Tanítóként megtanulod észrevenni, melyik lépés nehéz neki, és keresel egy példát, amivel onnan tovább tud menni.",
+        "Milyen egy munkanap?": "Az egyik gyerekkel még korongokkal rakjátok ki a példát. Közben a hátsó padban már készen vannak, és várják, mit csináljanak. Nekik is adsz feladatot. Óra után belenézel a füzetekbe. Abból, amit látsz, már tudod, másnap mit érdemes újra elővenni.",
+        "Ezt gondold végig": "El tudod képzelni magad egy egész osztály előtt, ahol az egyik gyerek már magyarázza a megoldást, a másiknak pedig még egyszer el kell mutatnod az első lépést?"
+      }
+    },
+    "pt-099": {
+      "scene": "Egy ovis a többiek mellett álldogál, egyelőre csak nézi a játékot. Keresel neki benne egy szerepet, aztán hagyod, hogy akkor álljon be, amikor kedve lesz.",
+      "routes": {
+        "A": "pt-093",
+        "B": "pt-098"
+      },
+      "name": "Óvodapedagógus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Meséltek, játszotok, közben észreveszed, melyik ovis mit csinálna már egyedül. Néha azzal segítesz neki a legtöbbet, ha hagyod egy kicsit próbálkozni.",
+        "Milyen egy munkanap?": "Egy ovis a többiek mellett álldogál, egyelőre csak nézi a játékot. Keresel neki benne egy szerepet, aztán hagyod, hogy akkor álljon be, amikor kedve lesz.",
+        "Ezt gondold végig": "Szívesen segítenél két ovisnak kibékülni, miközben arra is figyelsz, aki épp most merne beállni a játékba?"
+      }
+    },
+    "pt-100": {
+      "scene": "Két diák más úton jutott el a helyes megoldáshoz. A táblán mindkét gondolatmenetet megmutatod, hogy a többiek is végig tudják követni őket.",
+      "routes": {
+        "A": "pt-211",
+        "B": "pt-102"
+      },
+      "name": "Matematikatanár",
+      "recommendation": {
+        "Mit tanulnál meg?": "Egy rossz eredményből is kiolvashatod, hogyan gondolkodott a diák. Másik példát keresel ahhoz a lépéshez, ahol elvesztette a fonalat.",
+        "Milyen egy munkanap?": "Két diák más úton jutott el a helyes megoldáshoz. A táblán mindkét gondolatmenetet megmutatod, hogy a többiek is végig tudják követni őket.",
+        "Ezt gondold végig": "Szívesen keresnél egy másik példát, amikor látod, hogy a táblánál adott magyarázatod csak az osztály felének segített?"
+      }
+    },
+    "pt-101": {
+      "scene": "A tanulód ismeri a szavakat, a boltban mégsem mer megszólalni. Elpróbáltok egy rövid beszélgetést a pultnál, aztán szerepet cseréltek.",
+      "routes": {
+        "A": "pt-182",
+        "B": "pt-172"
+      },
+      "name": "Nyelvtanár",
+      "recommendation": {
+        "Mit tanulnál meg?": "Olyan helyzeteket találsz ki az órára, amelyekben a diák a már ismert szavakkal is el tud mondani valamit. Megtanulod, mikor segíts ki valakit, és mikor érdemes hagyni, hogy végigmondja a mondatát.",
+        "Milyen egy munkanap?": "A tanulód ismeri a szavakat, a boltban mégsem mer megszólalni. Elpróbáltok egy rövid beszélgetést a pultnál, aztán szerepet cseréltek.",
+        "Ezt gondold végig": "Élveznéd úgy vezetni a beszélgetést, hogy végül a diákok beszéljenek többet?"
+      }
+    },
+    "pt-102": {
+      "scene": "Két diák másképp látja ugyanazt a szereplőt egy bibliai történetben. Újra előveszitek a szöveget, és mindketten megmutathatják, mire alapozzák a véleményüket.",
+      "routes": {
+        "A": "pt-156",
+        "B": "pt-099"
+      },
+      "name": "Vallástanár",
+      "recommendation": {
+        "Mit tanulnál meg?": "Egy bibliai történethez olyan kérdéseket keresel, amelyekről az osztálynak is van mondanivalója. A beszélgetés közben együtt visszanézitek, mi áll a szövegben.",
+        "Milyen egy munkanap?": "Két diák másképp látja ugyanazt a szereplőt egy bibliai történetben. Újra előveszitek a szöveget, és mindketten megmutathatják, mire alapozzák a véleményüket.",
+        "Ezt gondold végig": "Szívesen készülnél fel egy történetből úgy, hogy az órán egy diák váratlan kérdése más irányba viheti a beszélgetést?"
+      }
+    },
+    "pt-103": {
+      "scene": "A melletted álló kezdő most fog először tolómérőt. Az első darabon megmutatod, hogyan olvassa le a méretet. A második darabot már ő méri meg.",
+      "routes": {
+        "A": "pt-098",
+        "B": "pt-016"
+      },
+      "name": "Szakoktató",
+      "recommendation": {
+        "Mit tanulnál meg?": "Egy műhelyfogást kisebb lépésekben mutatsz meg. Figyeled a tanuló kezét, és észreveszed, mikor próbálkozhat már egyedül.",
+        "Milyen egy munkanap?": "A melletted álló kezdő most fog először tolómérőt. Az első darabon megmutatod, hogyan olvassa le a méretet. A második darabot már ő méri meg.",
+        "Ezt gondold végig": "Lenne türelmed kivárni, amíg a tanuló keze is ráérez arra a mozdulatra, ami neked már könnyen megy?"
+      }
+    },
+    "pt-104": {
+      "scene": "Az olvasó három polcot is átnézett, de a keresett könyvet sehol sem találja. Együtt keresitek meg a katalógusban, hogy legközelebb már egyedül is boldoguljon.",
+      "routes": {
+        "A": "pt-081",
+        "B": "pt-159"
+      },
+      "name": "Könyvtáros",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megtanulsz eligazodni a könyvek és a katalógusok között. Néha abból kell kitalálnod, melyik könyvet keresi az olvasó, hogy egyetlen jelenetre emlékszik belőle.",
+        "Milyen egy munkanap?": "Az olvasó három polcot is átnézett, de a keresett könyvet sehol sem találja. Együtt keresitek meg a katalógusban, hogy legközelebb már egyedül is boldoguljon.",
+        "Ezt gondold végig": "A könyvek mellett a sokféle olvasó kérdése is érdekelne?"
+      }
+    },
+    "pt-105": {
+      "scene": "Egy gyerek a villanykörtét keresi a régi olajlámpában. Együtt megnézitek a lámpa részleteit, hogy rájöjjön, hogyan világítottak vele.",
+      "routes": {
+        "A": "pt-141",
+        "B": "pt-099"
+      },
+      "name": "Múzeumpedagógus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Egy kiállított tárgy köré úgy építesz foglalkozást, hogy a látogatók maguk is felfedezhessenek rajta valamit.",
+        "Milyen egy munkanap?": "Egy gyerek a villanykörtét keresi a régi olajlámpában. Együtt megnézitek a lámpa részleteit, hogy rájöjjön, hogyan világítottak vele.",
+        "Ezt gondold végig": "Szeretnéd ugyanazt a kiállítást egészen máshogy megmutatni egy osztálynak és egy családnak?"
+      }
+    },
+    "pt-106": {
+      "scene": "A fiatalok délutáni klubot szeretnének, de különböző időpontokban érnek rá. Leülsz velük, és közösen megszervezitek az első alkalmat.",
+      "routes": {
+        "A": "pt-153",
+        "B": "pt-108"
+      },
+      "name": "Ifjúsági munkás",
+      "recommendation": {
+        "Mit tanulnál meg?": "Fiatalokkal együtt találtok ki programokat. Arra is figyelsz, hogyan szólalhatna meg az, aki a többiek előtt ritkán meri elmondani az ötletét.",
+        "Milyen egy munkanap?": "A fiatalok délutáni klubot szeretnének, de különböző időpontokban érnek rá. Leülsz velük, és közösen megszervezitek az első alkalmat.",
+        "Ezt gondold végig": "Szívesen adnád át a kezdeményezést a csoportnak akkor is, ha te más programot választottál volna?"
+      }
+    },
+    "pt-107": {
+      "scene": "A kórus és a zenekar ugyanakkor szeretne próbálni. Két teremmel számolhatsz. Megnézed, melyik csoport mikor ér rá, és összeállítod a próbarendet.",
+      "routes": {
+        "A": "pt-061",
+        "B": "pt-105"
+      },
+      "name": "Közösségi programszervező",
+      "recommendation": {
+        "Mit tanulnál meg?": "Helyet kerítesz, időpontot egyeztetsz, felosztjátok a teendőket. Ha az utolsó pillanatban kiesik valaki, te segítesz újrarendezni a programot.",
+        "Milyen egy munkanap?": "A kórus és a zenekar ugyanakkor szeretne próbálni. Két teremmel számolhatsz. Megnézed, melyik csoport mikor ér rá, és összeállítod a próbarendet.",
+        "Ezt gondold végig": "Élveznéd egy esemény háttérmunkáját akkor is, ha magából a műsorból alig látsz valamit?"
+      }
+    },
+    "pt-108": {
+      "scene": "A kezdő játékos rendre későn indul a labdáért. Olyan gyakorlatot adsz neki, amelyben maga tapasztalja ki, mikor érdemes elindulnia.",
+      "routes": {
+        "A": "pt-089",
+        "B": "pt-106"
+      },
+      "name": "Sportoktató",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megmutatsz egy mozdulatot, majd mindenkinek olyan gyakorlatot adsz, amelyből tanulhat. Ugyanazon az edzésen lehet, hogy valaki még az alapokkal ismerkedik, más már tovább is lépne.",
+        "Milyen egy munkanap?": "A kezdő játékos rendre későn indul a labdáért. Olyan gyakorlatot adsz neki, amelyben maga tapasztalja ki, mikor érdemes elindulnia.",
+        "Ezt gondold végig": "Más fejlődése akkor is lelkesítene, ha sokszor kell visszatérnetek az alapokhoz?"
+      }
+    },
+    "pt-109": {
+      "scene": "Az udvar egyik fele árnyékos, a másik délutánra kiszárad. Mindkét helyre olyan növényeket választasz, amelyek ott jól érzik magukat.",
+      "routes": {
+        "A": "pt-119",
+        "B": "pt-110"
+      },
+      "name": "Kertész",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megismered a talajt, megfigyeled, mennyi fényt kap az ágyás. Ezek alapján választasz növényt, és ehhez igazítod a gondozását is.",
+        "Milyen egy munkanap?": "Az udvar egyik fele árnyékos, a másik délutánra kiszárad. Mindkét helyre olyan növényeket választasz, amelyek ott jól érzik magukat.",
+        "Ezt gondold végig": "Tetszene egy kertet a látványos ültetés után a kevésbé látványos hetekben is gondozni?"
+      }
+    },
+    "pt-110": {
+      "scene": "A paradicsom egyik sorában nedvesebb a föld, mint a másikban. Végigjárod az ágyásokat, és aszerint gondozod őket aznap, amit tapasztalsz.",
+      "routes": {
+        "A": "pt-046",
+        "B": "pt-109"
+      },
+      "name": "Zöldségtermesztő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Vetsz, palántázol, öntözöl. Közben azt tanulod meg észrevenni, mikor minek van itt az ideje, egészen a szedésig.",
+        "Milyen egy munkanap?": "A paradicsom egyik sorában nedvesebb a föld, mint a másikban. Végigjárod az ágyásokat, és aszerint gondozod őket aznap, amit tapasztalsz.",
+        "Ezt gondold végig": "Szívesen igazítanád a hetedet ahhoz, hogy mit kíván az állomány és mit enged az idő?"
+      }
+    },
+    "pt-111": {
+      "scene": "Három sor alma más-más ütemben érik. Összehasonlítod a három sorból vett almákat, majd javaslatot teszel rá, melyik sorral kezdjétek a szedést.",
+      "routes": {
+        "A": "pt-048",
+        "B": "pt-113"
+      },
+      "name": "Gyümölcstermesztő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Ugyanazokat a fákat több szezonon át gondozod. Így látod meg, hogyan hat a metszés és a termés ritkítása arra, amit szüretkor leszedtek.",
+        "Milyen egy munkanap?": "Három sor alma más-más ütemben érik. Összehasonlítod a három sorból vett almákat, majd javaslatot teszel rá, melyik sorral kezdjétek a szedést.",
+        "Ezt gondold végig": "Érdekelne egy olyan döntés, amelynek az eredményét csak a következő szezonban látod?"
+      }
+    },
+    "pt-112": {
+      "scene": "Ugyanarról a szőlőtőkéről veszel mintát, egyszer a napos, egyszer az árnyékos oldalról. Szüret előtt összehasonlítod a fürtöket.",
+      "routes": {
+        "A": "pt-193",
+        "B": "pt-113"
+      },
+      "name": "Szőlőtermesztő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Figyeled a hajtásokat és a fürtöket. Év közben többször végigjárod ugyanazokat a sorokat, de a tőkék minden alkalommal más munkát kívánnak.",
+        "Milyen egy munkanap?": "Ugyanarról a szőlőtőkéről veszel mintát, egyszer a napos, egyszer az árnyékos oldalról. Szüret előtt összehasonlítod a fürtöket.",
+        "Ezt gondold végig": "Szívesen járnád végig sokadszor ugyanazt a sort, hogy időben észrevegyél egy változást?"
+      }
+    },
+    "pt-113": {
+      "scene": "Egyenetlen földterületen dolgozol a géppel. Figyeled a sorvezetést és azt, meddig jutottál. A sor végén ráfordulsz a következő sávra.",
+      "routes": {
+        "A": "pt-065",
+        "B": "pt-114"
+      },
+      "name": "Mezőgazdaságigép-kezelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "A munkagépet a talajhoz és a feladathoz állítod be. Menet közben hátra is nézel, mert a gép mögött látszik, milyen munkát végeztél.",
+        "Milyen egy munkanap?": "Egyenetlen földterületen dolgozol a géppel. Figyeled a sorvezetést és azt, meddig jutottál. A sor végén ráfordulsz a következő sávra.",
+        "Ezt gondold végig": "Szeretnél géppel dolgozni úgy, hogy a munka ütemét sokszor az időjárás szabja meg?"
+      }
+    },
+    "pt-114": {
+      "scene": "Ugyanazt a növényt termesztik két táblán, mégsem egyformán fejlődik. A talaj adataiból és a gazdaság lehetőségeiből indulsz ki, amikor megtervezed a következő idényt.",
+      "routes": {
+        "A": "pt-042",
+        "B": "pt-110"
+      },
+      "name": "Agrármérnök",
+      "recommendation": {
+        "Mit tanulnál meg?": "A talaj, az időjárás és a növények állapota alapján döntesz a következő munkáról. Egy egész gazdaságban azt is mérlegeled, melyik tábla kerüljön sorra először.",
+        "Milyen egy munkanap?": "Ugyanazt a növényt termesztik két táblán, mégsem egyformán fejlődik. A talaj adataiból és a gazdaság lehetőségeiből indulsz ki, amikor megtervezed a következő idényt.",
+        "Ezt gondold végig": "Érdekel, hogyan lehet több tábla között megosztani a munkát, amikor egyszerre mindegyik sürgős?"
+      }
+    },
+    "pt-115": {
+      "scene": "Két állatcsoport fejlődését figyeled napról napra. Úgy írod le a változásokat, hogy a gondozást átvevő társad is tudja, mit tapasztaltál.",
+      "routes": {
+        "A": "pt-050",
+        "B": "pt-116"
+      },
+      "name": "Állattenyésztési technikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Naponta megfigyeled az állatokat, követed az etetést, és feljegyzed a változásokat annak a kollégának, aki utánad jön.",
+        "Milyen egy munkanap?": "Két állatcsoport fejlődését figyeled napról napra. Úgy írod le a változásokat, hogy a gondozást átvevő társad is tudja, mit tapasztaltál.",
+        "Ezt gondold végig": "A korán kezdődő, ismétlődő gondozási feladatok is hozzátartoznának ahhoz, amit az állatok mellett szeretsz?"
+      }
+    },
+    "pt-116": {
+      "scene": "A gazda aggódva várja, hogy az orvos megvizsgálja az állatát. Előkészíted a vizsgálat helyét, és pontosan elmondod az orvosnak, mit figyelt meg a gazda.",
+      "routes": {
+        "A": "pt-091",
+        "B": "pt-117"
+      },
+      "name": "Állategészségügyi technikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Előkészíted a vizsgálatot az állatorvosnak, segítesz megnyugtatni az állatot, és elmondod, mit vettél észre rajta.",
+        "Milyen egy munkanap?": "A gazda aggódva várja, hogy az orvos megvizsgálja az állatát. Előkészíted a vizsgálat helyét, és pontosan elmondod az orvosnak, mit figyelt meg a gazda.",
+        "Ezt gondold végig": "Egy nyugtalan állat és az érte aggódó gazda mellett is szívesen segítenél?"
+      }
+    },
+    "pt-117": {
+      "scene": "A kaptárak bejáratánál figyeled a méhek mozgását. Feljegyzed, melyik méhcsaládnál látsz változást tegnap óta.",
+      "routes": {
+        "A": "pt-050",
+        "B": "pt-116"
+      },
+      "name": "Méhész",
+      "recommendation": {
+        "Mit tanulnál meg?": "A méhcsalád állapotáról több apró jel árulkodik. Megtanulod olvasni ezeket, a munkádat pedig a virágzáshoz és az időjáráshoz igazítod.",
+        "Milyen egy munkanap?": "A kaptárak bejáratánál figyeled a méhek mozgását. Feljegyzed, melyik méhcsaládnál látsz változást tegnap óta.",
+        "Ezt gondold végig": "Vonz a kaptárak rendszeres gondozása a pergetés előtti hosszú időszakban is?"
+      }
+    },
+    "pt-118": {
+      "scene": "Két erdőrészben más-más arányban maradtak meg a facsemeték. A társaddal mindkettőt bejárjátok, és a térképre is berajzoljátok, mit láttatok.",
+      "routes": {
+        "A": "pt-038",
+        "B": "pt-119"
+      },
+      "name": "Erdészeti technikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Bejárod az erdőrészletet, mérsz, jelölsz, és feljegyzed a változásokat úgy, hogy a kollégád később ugyanott folytathassa a megfigyelést.",
+        "Milyen egy munkanap?": "Két erdőrészben más-más arányban maradtak meg a facsemeték. A társaddal mindkettőt bejárjátok, és a térképre is berajzoljátok, mit láttatok.",
+        "Ezt gondold végig": "Lenne kedved meredek vagy sáros terepen is pontos méréseket végezni?"
+      }
+    },
+    "pt-119": {
+      "scene": "Egy erdőrész megújítását tervezed több évre előre. Számolsz a fiatal fák helyével és azokkal az útvonalakkal is, amelyeken a látogatók járnak.",
+      "routes": {
+        "A": "pt-036",
+        "B": "pt-118"
+      },
+      "name": "Erdőmérnök",
+      "recommendation": {
+        "Mit tanulnál meg?": "Egy erdő sorsáról gyakran évtizedekre előre kell gondolkodnod. A tervezésnél együtt nézed, hogyan újul meg az állomány, hogyan használják és mit kell megóvni benne.",
+        "Milyen egy munkanap?": "Egy erdőrész megújítását tervezed több évre előre. Számolsz a fiatal fák helyével és azokkal az útvonalakkal is, amelyeken a látogatók járnak.",
+        "Ezt gondold végig": "Szívesen dolgoznál olyan döntéseken, amelyek teljes eredményét majd a következő nemzedék látja?"
+      }
+    },
+    "pt-120": {
+      "scene": "Az egyik tóban másképp viselkednek a halak, mint a másikban. Naponta figyeled őket, és a tapasztalataidat összeveted a vízről feljegyzett adatokkal.",
+      "routes": {
+        "A": "pt-189",
+        "B": "pt-116"
+      },
+      "name": "Haltenyésztő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Az etetés mellett a vizet és a halak viselkedését is figyeled. Ezekből veszed észre, ha valami változott a tóban.",
+        "Milyen egy munkanap?": "Az egyik tóban másképp viselkednek a halak, mint a másikban. Naponta figyeled őket, és a tapasztalataidat összeveted a vízről feljegyzett adatokkal.",
+        "Ezt gondold végig": "Akkor is érdekelne a halak gondozása, ha többnyire abból kell következtetned az állapotukra, amit a víz felszínén látsz?"
+      }
+    },
+    "pt-121": {
+      "scene": "Egy tepsin minden kiflinek egyszerre kell megsülnie. Addig gyakorlod a tészta adagolását és sodrását, amíg a kiflik egyszerre pirulnak meg.",
+      "routes": {
+        "A": "pt-198",
+        "B": "pt-123"
+      },
+      "name": "Pék",
+      "recommendation": {
+        "Mit tanulnál meg?": "Kézbe veszed a tésztát, figyeled, hogyan kel. Gyakorlással érzed meg, mikor jöhet a formázás, és mikor kerülhet a kenyér a kemencébe.",
+        "Milyen egy munkanap?": "Egy tepsin minden kiflinek egyszerre kell megsülnie. Addig gyakorlod a tészta adagolását és sodrását, amíg a kiflik egyszerre pirulnak meg.",
+        "Ezt gondold végig": "A friss kenyér öröme mellett a korai munkakezdést és a sok állómunkát is el tudod képzelni?"
+      }
+    },
+    "pt-122": {
+      "scene": "Olyan tortát kértek, amelynek a szeletén sakktáblaminta látszik. Először kis adaggal próbálod ki, milyen sorrendben rakd egymásra a színes csíkokat.",
+      "routes": {
+        "A": "pt-030",
+        "B": "pt-121"
+      },
+      "name": "Cukrász",
+      "recommendation": {
+        "Mit tanulnál meg?": "Ízeket és állagokat próbálsz össze. Egy jól sikerült süteménynél azt is ki kell tapasztalnod, hogyan készíts holnap még egy ugyanolyan adagot.",
+        "Milyen egy munkanap?": "Olyan tortát kértek, amelynek a szeletén sakktáblaminta látszik. Először kis adaggal próbálod ki, milyen sorrendben rakd egymásra a színes csíkokat.",
+        "Ezt gondold végig": "Élveznéd ugyanazt a süteményt megrendelésre újra elkészíteni a kísérletezés után is?"
+      }
+    },
+    "pt-123": {
+      "scene": "Sütés közben szétnyílik a töltött táska széle. Néhány próbadarabon kísérletezel a hajtással, hogy a töltelék a tésztában maradjon.",
+      "routes": {
+        "A": "pt-001",
+        "B": "pt-121"
+      },
+      "name": "Péksütemény-készítő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Egy nagy adag tésztát elosztasz, formázol, megtöltesz. Úgy kell haladnod, hogy az utolsó tepsin is egyenletesen süljenek a darabok.",
+        "Milyen egy munkanap?": "Sütés közben szétnyílik a töltött táska széle. Néhány próbadarabon kísérletezel a hajtással, hogy a töltelék a tésztában maradjon.",
+        "Ezt gondold végig": "Szívesen tökéletesítenél egyetlen kézmozdulatot annyira, hogy az utolsó kifli is úgy sikerüljön, mint az első?"
+      }
+    },
+    "pt-124": {
+      "scene": "Egy étterem egyforma méretű adagokat rendelt. Előkészíted a darabokat, leméred, majd a rendelés szerint különválogatod őket.",
+      "routes": {
+        "A": "pt-015",
+        "B": "pt-133"
+      },
+      "name": "Hentes",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megtanulod felismerni és felhasználás szerint szétválasztani a húsrészeket. A tisztaság mellett arra is ügyelsz, hogy minél kevesebb menjen veszendőbe.",
+        "Milyen egy munkanap?": "Egy étterem egyforma méretű adagokat rendelt. Előkészíted a darabokat, leméred, majd a rendelés szerint különválogatod őket.",
+        "Ezt gondold végig": "A kézügyességen túl maga a munkakörnyezet és a nyers hússal végzett napi munka is vállalható számodra?"
+      }
+    },
+    "pt-125": {
+      "scene": "A mai adag állaga eltér a tegnapiétól. Végigköveted a feldolgozás lépéseit, és feljegyzed az ehhez a tételhez tartozó adatokat.",
+      "routes": {
+        "A": "pt-199",
+        "B": "pt-124"
+      },
+      "name": "Tejfeldolgozó",
+      "recommendation": {
+        "Mit tanulnál meg?": "A tej átvételétől a késztermékig követed az egyes tételeket. Tudnod kell, mikor veszel mintát, és mit jegyzel fel róla.",
+        "Milyen egy munkanap?": "A mai adag állaga eltér a tegnapiétól. Végigköveted a feldolgozás lépéseit, és feljegyzed az ehhez a tételhez tartozó adatokat.",
+        "Ezt gondold végig": "Érdekelne, hogyan tud egy üzem napról napra egyenletes minőséget tartani egy változó alapanyagnál?"
+      }
+    },
+    "pt-126": {
+      "scene": "A reggel érkezett gabona útját követed a tárolótól az őrlésig. Leolvasod a kijelzőket, és az üzemben több helyen személyesen is ellenőrzöd a folyamatot.",
+      "routes": {
+        "A": "pt-046",
+        "B": "pt-121"
+      },
+      "name": "Malom- és silókezelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Átveszed és elkülöníted a gabonát. Végig követned kell az útját, hogy tudd, melyik tárolóból mi kerül őrlésre.",
+        "Milyen egy munkanap?": "A reggel érkezett gabona útját követed a tárolótól az őrlésig. Leolvasod a kijelzőket, és az üzemben több helyen személyesen is ellenőrzöd a folyamatot.",
+        "Ezt gondold végig": "Szívesen felügyelnél egyszerre nagy gépeket és olyan kis eltéréseket, mint a szemek nedvessége?"
+      }
+    },
+    "pt-127": {
+      "scene": "Az egyik tétel dobozain még a régi formában írták a dátumot. Megnézed, mely dobozokat érinti a hiba, és átadod a listát a javításhoz.",
+      "routes": {
+        "A": "pt-151",
+        "B": "pt-132"
+      },
+      "name": "Élelmiszeripari technikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Ha egy termék állaga eltér a megszokottól, előveszed a mintákat és a gyártás közben készült feljegyzéseket. Ezekből keresed meg, hol történt a változás.",
+        "Milyen egy munkanap?": "Az egyik tétel dobozain még a régi formában írták a dátumot. Megnézed, mely dobozokat érinti a hiba, és átadod a listát a javításhoz.",
+        "Ezt gondold végig": "Érdekelne kideríteni, melyik ponton változott meg egy étel állaga?"
+      }
+    },
+    "pt-128": {
+      "scene": "Az üzemi próbán más lett a gyümölcslé állaga, mint a kis mintáé. A csapattal megbeszélitek, mit mérjetek a következő próbagyártáskor.",
+      "routes": {
+        "A": "pt-194",
+        "B": "pt-133"
+      },
+      "name": "Élelmiszeripari mérnök",
+      "recommendation": {
+        "Mit tanulnál meg?": "Egy konyhában bevált recepttel nagyobb mennyiségben is próbát teszel. Megtanulod, hogyan készülhet el ugyanaz az étel üzemben is egyenletes minőségben és biztonságosan.",
+        "Milyen egy munkanap?": "Az üzemi próbán más lett a gyümölcslé állaga, mint a kis mintáé. A csapattal megbeszélitek, mit mérjetek a következő próbagyártáskor.",
+        "Ezt gondold végig": "Izgalmas lenne újragondolni egy bevált receptet, ha egy fazék helyett egész üzemmel kell számolni?"
+      }
+    },
+    "pt-129": {
+      "scene": "Két tisztítószer mintájához ugyanolyan mérési lapot kapsz. A labor szabályait követve felírod a mért értékeket és a köztük lévő különbséget.",
+      "routes": {
+        "A": "pt-016",
+        "B": "pt-131"
+      },
+      "name": "Vegyésztechnikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Előkészíted a mintát és a műszert, elvégzed az előírt mérést, majd úgy rögzíted az eredményt, hogy később is lehessen rá támaszkodni.",
+        "Milyen egy munkanap?": "Két tisztítószer mintájához ugyanolyan mérési lapot kapsz. A labor szabályait követve felírod a mért értékeket és a köztük lévő különbséget.",
+        "Ezt gondold végig": "A gondos előkészítés és az ismételt mérés is tetszene a látványos kísérleteken túl?"
+      }
+    },
+    "pt-130": {
+      "scene": "A két bevonatot ránézésre alig lehet megkülönböztetni. A vizsgálaton mégis másképp viselkednek. A mérésekben keresel magyarázatot a különbségre.",
+      "routes": {
+        "A": "pt-192",
+        "B": "pt-129"
+      },
+      "name": "Vegyész",
+      "recommendation": {
+        "Mit tanulnál meg?": "Egy anyagról van egy elképzelésed. Kísérletet tervezel hozzá, és a mérés után végiggondolod, mit igazolt az eredmény, mi maradt még kérdés.",
+        "Milyen egy munkanap?": "A két bevonatot ránézésre alig lehet megkülönböztetni. A vizsgálaton mégis másképp viselkednek. A mérésekben keresel magyarázatot a különbségre.",
+        "Ezt gondold végig": "Akkor is kíváncsi maradnál, ha egy eredmény miatt az eredeti magyarázatodat félre kell tenni?"
+      }
+    },
+    "pt-131": {
+      "scene": "Kis tartályban már jól működik a folyamat. A tervezőcsapattal kiszámítjátok, milyen feltételekre lesz szükség a nagyobb üzemi tartályban.",
+      "routes": {
+        "A": "pt-042",
+        "B": "pt-129"
+      },
+      "name": "Vegyészmérnök",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megnézed, hogyan lehetne egy laborban bevált eljárással nagyobb mennyiséget előállítani. A tervezésnél az anyag útját és az energiaigényt is számításba veszed.",
+        "Milyen egy munkanap?": "Kis tartályban már jól működik a folyamat. A tervezőcsapattal kiszámítjátok, milyen feltételekre lesz szükség a nagyobb üzemi tartályban.",
+        "Ezt gondold végig": "Szívesen foglalkoznál azzal, hogyan lesz egy laborban bevált eljárásból működő üzem?"
+      }
+    },
+    "pt-132": {
+      "scene": "A szállítmányokban hol kisebb, hol nagyobb barackok érkeznek. Figyeled, hogyan haladnak a feldolgozósoron, és jelzed, ha valahol elakadnak.",
+      "routes": {
+        "A": "pt-017",
+        "B": "pt-124"
+      },
+      "name": "Zöldség- és gyümölcsfeldolgozó gépkezelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Az érkező terméshez állítod a gépet. Ha a következő szállítmányban puhább a gyümölcs, újra megnézed, épen kerül-e ki a sor végén.",
+        "Milyen egy munkanap?": "A szállítmányokban hol kisebb, hol nagyobb barackok érkeznek. Figyeled, hogyan haladnak a feldolgozósoron, és jelzed, ha valahol elakadnak.",
+        "Ezt gondold végig": "Érdekelne változtatni a gép beállításán, amikor a következő szállítmány érettebb vagy apróbb?"
+      }
+    },
+    "pt-133": {
+      "scene": "A levesnek és a köretnek más a főzési ideje. Úgy osztod be a munkát, hogy egyszerre vihessék az asztalhoz az ebédet.",
+      "routes": {
+        "A": "pt-062",
+        "B": "pt-135"
+      },
+      "name": "Szakács",
+      "recommendation": {
+        "Mit tanulnál meg?": "Több ételen dolgozol egyszerre. Megtanulod, mit kell már most odatenni, és mi az, amivel várhatsz, hogy egy asztalnál mindenki egyszerre kapja meg az ebédjét.",
+        "Milyen egy munkanap?": "A levesnek és a köretnek más a főzési ideje. Úgy osztod be a munkát, hogy egyszerre vihessék az asztalhoz az ebédet.",
+        "Ezt gondold végig": "Akkor is szívesen főznél, ha három asztal vár, és az egyik vendég most változtat a rendelésén?"
+      }
+    },
+    "pt-134": {
+      "scene": "Hamarosan megérkezik a déli csoport. A szakács listájáról sorra előkészíted a hozzávalókat, és úgy rakod ki őket a pultra, hogy könnyű legyen eligazodni közöttük.",
+      "routes": {
+        "A": "pt-067",
+        "B": "pt-135"
+      },
+      "name": "Konyhai kisegítő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Előkészíted az alapanyagokat, kéznél tartod a tiszta eszközöket. Ahogy megismered a konyha ritmusát, egyre gyakrabban már akkor tudod, mi kell, mielőtt a szakács szólna.",
+        "Milyen egy munkanap?": "Hamarosan megérkezik a déli csoport. A szakács listájáról sorra előkészíted a hozzávalókat, és úgy rakod ki őket a pultra, hogy könnyű legyen eligazodni közöttük.",
+        "Ezt gondold végig": "Jó érzés lenne előre látni, mire lesz szüksége a csapatnak a következő tíz percben?"
+      }
+    },
+    "pt-135": {
+      "scene": "Egy vendég az étlapon olyan nevet olvas, amelyet még nem hallott. Elmondod, milyen ételt takar. Ha marad kérdése, utánajársz a konyhán.",
+      "routes": {
+        "A": "pt-069",
+        "B": "pt-133"
+      },
+      "name": "Felszolgáló",
+      "recommendation": {
+        "Mit tanulnál meg?": "Több asztalt tartasz fejben. Ha egy vendég változtat a rendelésén, gondoskodsz róla, hogy a konyhában is a javított kérést kapják meg.",
+        "Milyen egy munkanap?": "Egy vendég az étlapon olyan nevet olvas, amelyet még nem hallott. Elmondod, milyen ételt takar. Ha marad kérdése, utánajársz a konyhán.",
+        "Ezt gondold végig": "Teli teremben is szívesen figyelnéd, melyik asztalnál kérnének valamit, és hol várják már az ebédet?"
+      }
+    },
+    "pt-136": {
+      "scene": "A szünetben egyszerre hat rendelést kapsz a pultnál. Sorra készíted az italokat, és figyelsz rá, hogy mindenki a sajátját kapja.",
+      "routes": {
+        "A": "pt-067",
+        "B": "pt-137"
+      },
+      "name": "Pultos",
+      "recommendation": {
+        "Mit tanulnál meg?": "Italokat készítesz és szolgálsz ki. Közben azt is látod, miből kell mindjárt utánpótlás, és hogyan marad használható a pult a legnagyobb forgalomban is.",
+        "Milyen egy munkanap?": "A szünetben egyszerre hat rendelést kapsz a pultnál. Sorra készíted az italokat, és figyelsz rá, hogy mindenki a sajátját kapja.",
+        "Ezt gondold végig": "Szeretnél forgalmas helyen dolgozni, ahol rövid találkozásokból áll össze a műszak?"
+      }
+    },
+    "pt-137": {
+      "scene": "Két vendég ugyanabból a kávéból más-más ízt szeretne. Változtatsz az elkészítés módján, és megfigyeled, hogyan változik az ital íze.",
+      "routes": {
+        "A": "pt-054",
+        "B": "pt-136"
+      },
+      "name": "Kávékészítő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megkóstolod a kávét, figyeled, hogyan folyik le. Ebből tanulod meg, mikor kell állítani az őrlésen ahhoz, hogy a következő csésze is jól sikerüljön.",
+        "Milyen egy munkanap?": "Két vendég ugyanabból a kávéból más-más ízt szeretne. Változtatsz az elkészítés módján, és megfigyeled, hogyan változik az ital íze.",
+        "Ezt gondold végig": "Lenne kedved nyitáskor több próbát készíteni, hogy az első vendég is jó kávét kapjon?"
+      }
+    },
+    "pt-138": {
+      "scene": "A tészta közepe vékony legyen, a széle pedig levegős. Egy egész rendelésnyi tésztán gyakorlod a nyújtást és azt, mikor tedd be sülni.",
+      "routes": {
+        "A": "pt-198",
+        "B": "pt-135"
+      },
+      "name": "Pizzakészítő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megtanulod kézzel nyújtani a tésztát és időben előkészíteni a gombócokat. A kemencében egyszerre több pizzát is szemmel tartasz.",
+        "Milyen egy munkanap?": "A tészta közepe vékony legyen, a széle pedig levegős. Egy egész rendelésnyi tésztán gyakorlod a nyújtást és azt, mikor tedd be sülni.",
+        "Ezt gondold végig": "Élveznéd a kézi formázás ritmusát akkor is, ha közben folyamatosan érkeznek a rendelések?"
+      }
+    },
+    "pt-139": {
+      "scene": "Két család is megérkezett, az egyik szoba pedig még készül. Egyeztetsz a takarítókkal, hogy pontosan el tudd mondani a vendégeknek, mire számíthatnak.",
+      "routes": {
+        "A": "pt-072",
+        "B": "pt-140"
+      },
+      "name": "Szállodai recepciós",
+      "recommendation": {
+        "Mit tanulnál meg?": "Érkezést és szobát egyeztetsz. Ha csúszik az átadás, utánajársz, mikor költözhet be a vendég, és elmondod neki, mit tudsz addig felajánlani.",
+        "Milyen egy munkanap?": "Két család is megérkezett, az egyik szoba pedig még készül. Egyeztetsz a takarítókkal, hogy pontosan el tudd mondani a vendégeknek, mire számíthatnak.",
+        "Ezt gondold végig": "Egy hosszú műszak végén is szívesen lennél az, akihez egy idegen városba érkező ember először fordul?"
+      }
+    },
+    "pt-140": {
+      "scene": "A vendégek hamarosan átveszik a szobát. Átnézed a textíliákat és a berendezést, és jelzed azt az egy hibát, amelyet még ki kell javítani.",
+      "routes": {
+        "A": "pt-007",
+        "B": "pt-139"
+      },
+      "name": "Szállodai szobaasszony",
+      "recommendation": {
+        "Mit tanulnál meg?": "Kialakítasz egy jó sorrendet a szoba rendbetételéhez. Közben észreveszed azt is, ha a következő vendég érkezése előtt valamit pótolni vagy javítani kell.",
+        "Milyen egy munkanap?": "A vendégek hamarosan átveszik a szobát. Átnézed a textíliákat és a berendezést, és jelzed azt az egy hibát, amelyet még ki kell javítani.",
+        "Ezt gondold végig": "Fontos lenne számodra a gondos munka akkor is, ha a vendég már csak az eredményt látja?"
+      }
+    },
+    "pt-141": {
+      "scene": "Régi térképet adsz a csoportnak a városi sétához. Az első sarkon még te mutatod meg a nyomot. A következőn már ők keresik, merre húzódott a várfal.",
+      "routes": {
+        "A": "pt-105",
+        "B": "pt-142"
+      },
+      "name": "Idegenvezető",
+      "recommendation": {
+        "Mit tanulnál meg?": "A hely történeteiből útvonalat állítasz össze. Útközben a csoportra is figyelsz, hogy lásd, hol időznének még, és mikor indulnának tovább.",
+        "Milyen egy munkanap?": "Régi térképet adsz a csoportnak a városi sétához. Az első sarkon még te mutatod meg a nyomot. A következőn már ők keresik, merre húzódott a várfal.",
+        "Ezt gondold végig": "Szívesen mesélnél ugyanarról az utcáról sokadszor is, mindig az éppen ott álló embereknek?"
+      }
+    },
+    "pt-142": {
+      "scene": "Egy család vonatos útját tervezitek. Az egyik átszállásra túl kevés idő jutna, ezért keresel másik csatlakozást, és együtt átnézitek a lehetőségeket.",
+      "routes": {
+        "A": "pt-061",
+        "B": "pt-141"
+      },
+      "name": "Utazási irodai ügyintéző",
+      "recommendation": {
+        "Mit tanulnál meg?": "Azzal kezded, hová vágyik az utas és mennyit szán az útra. Aztán összeilleszted a járatokat, a szállást és az árat, hogy a terv a valóságban is működjön.",
+        "Milyen egy munkanap?": "Egy család vonatos útját tervezitek. Az egyik átszállásra túl kevés idő jutna, ezért keresel másik csatlakozást, és együtt átnézitek a lehetőségeket.",
+        "Ezt gondold végig": "Egy út megtervezésében azt a részt is szeretnéd, amikor utána kell nézni, elérhető-e az utolsó csatlakozás?"
+      }
+    },
+    "pt-143": {
+      "scene": "A csoport kétágyas szobákat kért, azóta viszont változott a létszám. A foglalási rendszerben összeveted az új szobabeosztást a visszaigazolással.",
+      "routes": {
+        "A": "pt-068",
+        "B": "pt-139"
+      },
+      "name": "Szállodai foglalási ügyintéző",
+      "recommendation": {
+        "Mit tanulnál meg?": "Összevezeted a több helyről érkező foglalásokat. Egy csoport létszámváltozásánál ellenőrzöd a szobákat és azt is, mit igazoltatok vissza.",
+        "Milyen egy munkanap?": "A csoport kétágyas szobákat kért, azóta viszont változott a létszám. A foglalási rendszerben összeveted az új szobabeosztást a visszaigazolással.",
+        "Ezt gondold végig": "Érdekelne egy csoport módosítását úgy végigvezetni, hogy a recepción mindenki pontos listát kapjon?"
+      }
+    },
+    "pt-144": {
+      "scene": "Az egyik bizonylat összege rossz oszlopban szerepel a havi összesítőben. Visszafelé haladsz a tételeken, amíg meg nem találod, hol csúszott be a hiba.",
+      "routes": {
+        "A": "pt-076",
+        "B": "pt-147"
+      },
+      "name": "Könyvelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Számlákat és más bizonylatokat rendezel, összegeket egyeztetsz. Úgy dolgozol, hogy hónapok múlva is meg lehessen mondani, honnan származik egy tétel.",
+        "Milyen egy munkanap?": "Az egyik bizonylat összege rossz oszlopban szerepel a havi összesítőben. Visszafelé haladsz a tételeken, amíg meg nem találod, hol csúszott be a hiba.",
+        "Ezt gondold végig": "Élveznéd megkeresni azt az egyetlen tételt, amely miatt a két összesítés eltér?"
+      }
+    },
+    "pt-145": {
+      "scene": "Kétféle díjszabást javasolnak ugyanarra a buszjáratra. Az utasszám és a költségek alapján bemutatod, melyik változat hogyan érintené az utasokat.",
+      "routes": {
+        "A": "pt-042",
+        "B": "pt-211"
+      },
+      "name": "Közgazdász",
+      "recommendation": {
+        "Mit tanulnál meg?": "Utánajársz például annak, kinek a döntését változtatná meg egy áremelés. Ehhez többféle magyarázatot is összevetsz az adatokkal.",
+        "Milyen egy munkanap?": "Kétféle díjszabást javasolnak ugyanarra a buszjáratra. Az utasszám és a költségek alapján bemutatod, melyik változat hogyan érintené az utasokat.",
+        "Ezt gondold végig": "Érdekel egy döntés következménye akkor is, ha több elfogadható magyarázat verseng egymással?"
+      }
+    },
+    "pt-146": {
+      "scene": "A kollégád többféle műszakban dolgozott a hónap során. A jelenléti adataiból úgy készíted el a havi elszámolását, hogy utólag is ellenőrizni lehessen.",
+      "routes": {
+        "A": "pt-068",
+        "B": "pt-155"
+      },
+      "name": "Bérszámfejtő",
+      "recommendation": {
+        "Mit tanulnál meg?": "A munkaidőből, a távollétekből és a különféle bérelemekből elkészíted a havi elszámolást. Ha egy kolléga rákérdez a fizetésére, megmutatod, miből jött ki az összeg.",
+        "Milyen egy munkanap?": "A kollégád többféle műszakban dolgozott a hónap során. A jelenléti adataiból úgy készíted el a havi elszámolását, hogy utólag is ellenőrizni lehessen.",
+        "Ezt gondold végig": "Vállalnád a havi határidőket, tudva, hogy a számításod mások fizetését érinti?"
+      }
+    },
+    "pt-147": {
+      "scene": "Egy üzlet két beruházás közül választana. Különböző feltételekkel számolsz, és megmutatod, melyik terv mikor fér bele a keretbe.",
+      "routes": {
+        "A": "pt-042",
+        "B": "pt-144"
+      },
+      "name": "Pénzügyi elemző",
+      "recommendation": {
+        "Mit tanulnál meg?": "Egy terv várható bevételeit és kiadásait számolod végig. Azt is megmutatod, mi történne, ha például a költségek magasabbak lennének a vártnál.",
+        "Milyen egy munkanap?": "Egy üzlet két beruházás közül választana. Különböző feltételekkel számolsz, és megmutatod, melyik terv mikor fér bele a keretbe.",
+        "Ezt gondold végig": "Szívesen megmutatnád, mennyit változik a végeredmény, ha egy fontos becslésed tévesnek bizonyul?"
+      }
+    },
+    "pt-148": {
+      "scene": "A felmérésre feltűnően kevesen válaszoltak faluról. Átnézed az adatokat, és mérlegeled, milyen következtetést lehet így levonni belőlük.",
+      "routes": {
+        "A": "pt-189",
+        "B": "pt-079"
+      },
+      "name": "Statisztikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megtanulod megválasztani, kitől és hogyan gyűjtesz adatot. Ez dönti el, milyen kérdésre adhatsz megbízható választ az eredményekből.",
+        "Milyen egy munkanap?": "A felmérésre feltűnően kevesen válaszoltak faluról. Átnézed az adatokat, és mérlegeled, milyen következtetést lehet így levonni belőlük.",
+        "Ezt gondold végig": "Érdekelne megkérdezni egy látványos százalék láttán, hogy valójában kiket kérdeztek meg?"
+      }
+    },
+    "pt-149": {
+      "scene": "Az ügyfél új címre költözött. Megnézed, mely szerződéseiben kell módosítani a lakcímet, és visszaigazolást küldesz neki.",
+      "routes": {
+        "A": "pt-074",
+        "B": "pt-212"
+      },
+      "name": "Biztosítási ügyintéző",
+      "recommendation": {
+        "Mit tanulnál meg?": "Egyezteted a szerződés adatait, átvezeted a változásokat. Ha valami hiányzik, pontosan elmondod az ügyfélnek, melyik iratot kell még elhoznia.",
+        "Milyen egy munkanap?": "Az ügyfél új címre költözött. Megnézed, mely szerződéseiben kell módosítani a lakcímet, és visszaigazolást küldesz neki.",
+        "Ezt gondold végig": "Szívesen segítenél egy ügyfélnek akkor is, ha egy apró dátumeltérést kell előbb tisztázni?"
+      }
+    },
+    "pt-150": {
+      "scene": "A vásárló már kétszer elmesélte, mi a gond. Megkeresed a korábbi bejegyzést, hogy meg tudd mondani neki, hol tart az ügye.",
+      "routes": {
+        "A": "pt-081",
+        "B": "pt-151"
+      },
+      "name": "Ügyfélszolgálati munkatárs",
+      "recommendation": {
+        "Mit tanulnál meg?": "Meghallgatod a panaszt, utánanézel, mit intéztek már a kollégák, és elmondod az ügyfélnek, mi lehet a következő lépés.",
+        "Milyen egy munkanap?": "A vásárló már kétszer elmesélte, mi a gond. Megkeresed a korábbi bejegyzést, hogy meg tudd mondani neki, hol tart az ügye.",
+        "Ezt gondold végig": "Egy indulatos hívás közben is érdekelne, mi az a konkrét gond, amelyet meg lehet oldani?"
+      }
+    },
+    "pt-151": {
+      "scene": "Két papíron beadott jelentkezésen ugyanaz a név szerepel, a csoportszám viszont eltér. A digitális listában megjelölöd, melyik adatot kell még tisztázni.",
+      "routes": {
+        "A": "pt-090",
+        "B": "pt-155"
+      },
+      "name": "Adatrögzítő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Adatokat viszel át egyik helyről a másikra. Megtanulod észrevenni az elírást és azt is, mikor kell inkább visszakérdezni a forrásnál.",
+        "Milyen egy munkanap?": "Két papíron beadott jelentkezésen ugyanaz a név szerepel, a csoportszám viszont eltér. A digitális listában megjelölöd, melyik adatot kell még tisztázni.",
+        "Ezt gondold végig": "Tartósan le tudna kötni a pontosság egy hasonló tételekből álló munkanapon?"
+      }
+    },
+    "pt-152": {
+      "scene": "Új kolléga kezd nálatok. Az első napjára készíted elő az iratokat és a belépési adatokat. Végigmész a listán, és szólsz, ha valami hiányzik.",
+      "routes": {
+        "A": "pt-134",
+        "B": "pt-155"
+      },
+      "name": "HR-ügyintéző",
+      "recommendation": {
+        "Mit tanulnál meg?": "Egy új kolléga belépésétől kezdve követed a munkaügyi papírjait. Ismerned kell a határidőket, és diszkréten kell bánnod a rád bízott adatokkal.",
+        "Milyen egy munkanap?": "Új kolléga kezd nálatok. Az első napjára készíted elő az iratokat és a belépési adatokat. Végigmész a listán, és szólsz, ha valami hiányzik.",
+        "Ezt gondold végig": "Érdekelne olyan ügyekkel foglalkozni, amelyekben a diszkréció ugyanolyan fontos, mint a pontos dátum?"
+      }
+    },
+    "pt-153": {
+      "scene": "Két megbeszélésre foglalták le ugyanazt a termet. Egyezteted az időpontokat, és minden résztvevőnek frissíted a meghívóját.",
+      "routes": {
+        "A": "pt-107",
+        "B": "pt-154"
+      },
+      "name": "Irodai asszisztens",
+      "recommendation": {
+        "Mit tanulnál meg?": "Egyezteted a találkozókat, előkészíted a leveleket és az anyagokat. Akkor dolgoztál jól, ha a kollégád a megbeszélés előtt megtalál mindent, amire szüksége lesz.",
+        "Milyen egy munkanap?": "Két megbeszélésre foglalták le ugyanazt a termet. Egyezteted az időpontokat, és minden résztvevőnek frissíted a meghívóját.",
+        "Ezt gondold végig": "Szeretnél egy nap többször is fontossági sorrendet váltani mások munkájához igazodva?"
+      }
+    },
+    "pt-154": {
+      "scene": "Ugyanazt az iskolai iratot kétféle címen keresik a kollégák. Mindkettőt bejegyzed a nyilvántartásba, hogy a következő ügyintéző is megtalálja.",
+      "routes": {
+        "A": "pt-078",
+        "B": "pt-158"
+      },
+      "name": "Iratkezelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Iktatod a beérkező iratot, követed, kihez került, és melyik a legutóbbi változata. Egy régebbi ügyet is elő kell tudnod keresni.",
+        "Milyen egy munkanap?": "Ugyanazt az iskolai iratot kétféle címen keresik a kollégák. Mindkettőt bejegyzed a nyilvántartásba, hogy a következő ügyintéző is megtalálja.",
+        "Ezt gondold végig": "Jó érzés lenne, ha a kollégád egy évekkel korábbi iratot is megtalálna abban a rendben, amit te alakítottál ki?"
+      }
+    },
+    "pt-155": {
+      "scene": "Négy jelentkezőt hívsz beszélgetésre. Mindegyiküknek a saját időpontja mellé írod, mit érdemes tudnia, hogy felkészülten érkezhessen.",
+      "routes": {
+        "A": "pt-095",
+        "B": "pt-152"
+      },
+      "name": "Toborzási asszisztens",
+      "recommendation": {
+        "Mit tanulnál meg?": "Átnézed a jelentkezéseket, időpontot keresel az interjúkra, és értesíted a pályázókat. Annak is pontos választ adsz, aki végül máshová kerül.",
+        "Milyen egy munkanap?": "Négy jelentkezőt hívsz beszélgetésre. Mindegyiküknek a saját időpontja mellé írod, mit érdemes tudnia, hogy felkészülten érkezhessen.",
+        "Ezt gondold végig": "Szívesen tartanád a kapcsolatot egyszerre sok jelentkezővel, azokkal is, akiknek kedvezőtlen hírt kell mondani?"
+      }
+    },
+    "pt-211": {
+      "scene": "Az ügyfél két számlacsomag között választana. Egy olyan példán magyarázod el neki az írásos feltételek közti különbséget, amelyet a saját hétköznapjaiból ismer.",
+      "routes": {
+        "A": "pt-069",
+        "B": "pt-147"
+      },
+      "name": "Banki ügyféltanácsadó",
+      "recommendation": {
+        "Mit tanulnál meg?": "Meghallgatod, mire készül az ügyfél, majd a saját példáján mutatod meg két banki ajánlat költségeit és feltételeit.",
+        "Milyen egy munkanap?": "Az ügyfél két számlacsomag között választana. Egy olyan példán magyarázod el neki az írásos feltételek közti különbséget, amelyet a saját hétköznapjaiból ismer.",
+        "Ezt gondold végig": "Szívesen magyaráznál el egy pénzügyi feltételt addig, amíg a másik a saját szavaival is meg tudja fogalmazni?"
+      }
+    },
+    "pt-212": {
+      "scene": "Egy kis műhely tulajdonosa több ajánlatot kapott. Arról kérdezed, mire van szüksége, hogy kiderüljön, melyik feltétel számít neki a legtöbbet.",
+      "routes": {
+        "A": "pt-178",
+        "B": "pt-213"
+      },
+      "name": "Biztosítási értékesítő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Kérdésekkel deríted ki, mit szeretne biztosítani az ügyfél. Elmondod, mennyi a díj, mire fizet a biztosító, és mely esetek maradnak ki a szerződésből.",
+        "Milyen egy munkanap?": "Egy kis műhely tulajdonosa több ajánlatot kapott. Arról kérdezed, mire van szüksége, hogy kiderüljön, melyik feltétel számít neki a legtöbbet.",
+        "Ezt gondold végig": "Kényelmesen beszélnél arról is, mikor nem fizet egy biztosítás, miközben az ajánlatodat mutatod be?"
+      }
+    },
+    "pt-213": {
+      "scene": "Egy beázásról fényképeket és javítási ajánlatot kaptál. Az ügy iratai között egymás mellé rendezed őket, és feljegyzed, melyik részletet kell még tisztázni.",
+      "routes": {
+        "A": "pt-157",
+        "B": "pt-212"
+      },
+      "name": "Kárrendezési ügyintéző",
+      "recommendation": {
+        "Mit tanulnál meg?": "Összerakod a bejelentésből, a fényképekből és az iratokból, mi történt. Ha valami hiányzik, érthetően elmondod a károsultnak, mire van még szükség.",
+        "Milyen egy munkanap?": "Egy beázásról fényképeket és javítási ajánlatot kaptál. Az ügy iratai között egymás mellé rendezed őket, és feljegyzed, melyik részletet kell még tisztázni.",
+        "Ezt gondold végig": "Tudnál türelmesen végighallgatni valakit egy káreset után, aztán vele együtt sorra venni, mit lehet igazolni?"
+      }
+    },
+    "pt-156": {
+      "scene": "Két szervező másként olvassa a szerződés egyik mondatát. Közérthetően elmagyarázod nekik, pontosan melyik részt értik másképp.",
+      "routes": {
+        "A": "pt-102",
+        "B": "pt-157"
+      },
+      "name": "Jogtanácsos",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megvizsgálod, mit jelent jogilag a kollégád kérdése. A válaszodat úgy fogalmazod meg, hogy abból azt is értse, miről kell most döntenie.",
+        "Milyen egy munkanap?": "Két szervező másként olvassa a szerződés egyik mondatát. Közérthetően elmagyarázod nekik, pontosan melyik részt értik másképp.",
+        "Ezt gondold végig": "Érdekelne egyetlen szerződéses mondat következményeit végiggondolni még az aláírás előtt?"
+      }
+    },
+    "pt-157": {
+      "scene": "Egy ügy irataiban többször is előkerül ugyanaz az esemény. Időrendbe rendezed a történteket annak a kollégának, aki a munkádat vezeti.",
+      "routes": {
+        "A": "pt-144",
+        "B": "pt-156"
+      },
+      "name": "Ügyvédjelölt",
+      "recommendation": {
+        "Mit tanulnál meg?": "Ügyvéd mellett iratokat olvasol, időrendbe rakod a történteket, és figyeled a határidőket. Megtanulod, mivel lehet alátámasztani egy beadvány állításait.",
+        "Milyen egy munkanap?": "Egy ügy irataiban többször is előkerül ugyanaz az esemény. Időrendbe rendezed a történteket annak a kollégának, aki a munkádat vezeti.",
+        "Ezt gondold végig": "A tárgyalás mellett a hosszú felkészülés és a szöveg többszöri javítása is érdekelne?"
+      }
+    },
+    "pt-158": {
+      "scene": "Valaki félig kitöltött űrlappal fordul hozzád. A kérdést, amelynél elakadt, hétköznapi szavakkal magyarázod el, hogy a saját válaszát írhassa be.",
+      "routes": {
+        "A": "pt-087",
+        "B": "pt-159"
+      },
+      "name": "Közigazgatási ügyintéző",
+      "recommendation": {
+        "Mit tanulnál meg?": "Átnézed a kérelmet, és elmagyarázod az ügyfélnek, mi van már rendben, mit kell még pótolnia, és hol intézheti el.",
+        "Milyen egy munkanap?": "Valaki félig kitöltött űrlappal fordul hozzád. A kérdést, amelynél elakadt, hétköznapi szavakkal magyarázod el, hogy a saját válaszát írhassa be.",
+        "Ezt gondold végig": "Lenne türelmed naponta új embernek elmagyarázni ugyanazt az eljárást?"
+      }
+    },
+    "pt-159": {
+      "scene": "Egy doboz régi iskolai levelet veszel nyilvántartásba. Mindegyiknél feljegyzed a feladót és az évszámot, hogy évek múlva is vissza lehessen keresni.",
+      "routes": {
+        "A": "pt-078",
+        "B": "pt-105"
+      },
+      "name": "Levéltáros",
+      "recommendation": {
+        "Mit tanulnál meg?": "Régi iratokat rendezel aszerint, hol és hogyan keletkeztek. Úgy írod le az anyagot, hogy a kutató akkor is rátaláljon, ha még nem ismeri pontosan a címét.",
+        "Milyen egy munkanap?": "Egy doboz régi iskolai levelet veszel nyilvántartásba. Mindegyiknél feljegyzed a feladót és az évszámot, hogy évek múlva is vissza lehessen keresni.",
+        "Ezt gondold végig": "Egy régi történet mellett az is érdekelne, hogyan találjon rá évekkel később valaki más?"
+      }
+    },
+    "pt-160": {
+      "scene": "Egy meghallgatáson figyeled, ki mit mond. Pontosan feljegyzed a lényeges kijelentéseket és azt, milyen sorrendben haladt az eljárás.",
+      "routes": {
+        "A": "pt-163",
+        "B": "pt-156"
+      },
+      "name": "Bírósági jegyzőkönyvvezető",
+      "recommendation": {
+        "Mit tanulnál meg?": "Figyelsz a tárgyalás menetére, és pontosan rögzíted az eljárás fontos mozzanatait. Akkor is követned kell az elhangzottakat, ha feszültté válik a beszélgetés.",
+        "Milyen egy munkanap?": "Egy meghallgatáson figyeled, ki mit mond. Pontosan feljegyzed a lényeges kijelentéseket és azt, milyen sorrendben haladt az eljárás.",
+        "Ezt gondold végig": "Tudnál a pontos szövegre figyelni akkor is, ha maga az ügy érzelmileg megérint?"
+      }
+    },
+    "pt-161": {
+      "scene": "Zárás előtt egy látogató nem találja a kijáratot. Megmutatod neki az utat, majd beírod a szolgálati naplóba, melyik tábla tévesztette meg.",
+      "routes": {
+        "A": "pt-104",
+        "B": "pt-165"
+      },
+      "name": "Biztonsági őr",
+      "recommendation": {
+        "Mit tanulnál meg?": "Ellenőrzöd, ki léphet be, jelzed a rendkívüli eseményeket, és nyugodtan eligazítod azt is, aki vitatja a belépés szabályait.",
+        "Milyen egy munkanap?": "Zárás előtt egy látogató nem találja a kijáratot. Megmutatod neki az utat, majd beírod a szolgálati naplóba, melyik tábla tévesztette meg.",
+        "Ezt gondold végig": "A hosszabb csendes időszakok alatt is figyelmes tudnál maradni?"
+      }
+    },
+    "pt-162": {
+      "scene": "Vihar után egy lakóház előtt dolgoztok az egységeddel. A te feladatod figyelni a csapat jelzéseit és követni, hogyan adják át egymásnak az eszközöket.",
+      "routes": {
+        "A": "pt-023",
+        "B": "pt-163"
+      },
+      "name": "Tűzoltó",
+      "recommendation": {
+        "Mit tanulnál meg?": "Gyakorlatokon tanuljátok meg, kinek mi a dolga mentés közben. A felszerelés ellenőrzése is a munkád része, hogy riasztáskor számíthassatok egymásra.",
+        "Milyen egy munkanap?": "Vihar után egy lakóház előtt dolgoztok az egységeddel. A te feladatod figyelni a csapat jelzéseit és követni, hogyan adják át egymásnak az eszközöket.",
+        "Ezt gondold végig": "A segítségnyújtás mellett a sok gyakorlást és a kiszámíthatatlan riasztásokat is vállalnád?"
+      }
+    },
+    "pt-163": {
+      "scene": "Egy koccanás szemtanúi másként emlékeznek a történtek sorrendjére. Külön-külön feljegyzed, ki mit látott onnan, ahol állt.",
+      "routes": {
+        "A": "pt-174",
+        "B": "pt-162"
+      },
+      "name": "Rendőrügynök",
+      "recommendation": {
+        "Mit tanulnál meg?": "Meghallgatod a különböző beszámolókat, és külön rögzíted, ki mit látott. Az intézkedést az érintetteknek is érthetően el kell magyaráznod.",
+        "Milyen egy munkanap?": "Egy koccanás szemtanúi másként emlékeznek a történtek sorrendjére. Külön-külön feljegyzed, ki mit látott onnan, ahol állt.",
+        "Ezt gondold végig": "Tudnál mindkét félre figyelni egy vitában, ha mindketten azonnali igazat várnak tőled?"
+      }
+    },
+    "pt-164": {
+      "scene": "Az átkelőnél észreveszed, hogy egy utas adatait másképp írták a nyilvántartásban. A szolgálati előírásokat követve tisztázod az eltérést.",
+      "routes": {
+        "A": "pt-151",
+        "B": "pt-161"
+      },
+      "name": "Határrendész",
+      "recommendation": {
+        "Mit tanulnál meg?": "Okmányokat ellenőrzöl és kérdezel, ha valami tisztázásra szorul. A várakozó utasokat akkor is higgadtan tájékoztatod, ha feltorlódik a sor.",
+        "Milyen egy munkanap?": "Az átkelőnél észreveszed, hogy egy utas adatait másképp írták a nyilvántartásban. A szolgálati előírásokat követve tisztázod az eltérést.",
+        "Ezt gondold végig": "Tetszene egy olyan szolgálat, ahol a sok ismétlődő ellenőrzés között is észre kell venni az eltérést?"
+      }
+    },
+    "pt-165": {
+      "scene": "A strandon azt a részt figyeled, ahol a sekély víz mélyülni kezd. Műszakváltáskor elmondod a társadnak, hol lettek többen vagy kevesebben a fürdőzők.",
+      "routes": {
+        "A": "pt-046",
+        "B": "pt-162"
+      },
+      "name": "Vízimentő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megtanulod, mit kell figyelni a vízen, miből ismersz fel egy veszélyes helyzetet, és hogyan dolgozol össze a többiekkel mentéskor.",
+        "Milyen egy munkanap?": "A strandon azt a részt figyeled, ahol a sekély víz mélyülni kezd. Műszakváltáskor elmondod a társadnak, hol lettek többen vagy kevesebben a fürdőzők.",
+        "Ezt gondold végig": "Vonz ez a munka akkor is, ha a legtöbb nap hosszú figyelésből és megelőzésből áll?"
+      }
+    },
+    "pt-166": {
+      "scene": "A koncertplakátnak távolról is olvashatónak kell lennie. Kétféle betűmérettel készíted el, és megnézed, mi tűnik fel először a járókelőknek.",
+      "routes": {
+        "A": "pt-203",
+        "B": "pt-171"
+      },
+      "name": "Grafikai tervező",
+      "recommendation": {
+        "Mit tanulnál meg?": "Betűvel, színnel és elrendezéssel irányítod a tekintetet. Egy plakátnál például rajtad is múlik, mit vesz észre valaki már az utca túloldaláról.",
+        "Milyen egy munkanap?": "A koncertplakátnak távolról is olvashatónak kell lennie. Kétféle betűmérettel készíted el, és megnézed, mi tűnik fel először a járókelőknek.",
+        "Ezt gondold végig": "Szívesen alakítanál át egy neked tetsző tervet, ha a közönség mást olvas ki belőle?"
+      }
+    },
+    "pt-167": {
+      "scene": "Az évkönyvben három képed lesz ugyanarról a műhelyről. Megválasztod a fényt és a nézőpontot, hogy a fotókon látszódjon, hogyan dolgoznak ott az emberek.",
+      "routes": {
+        "A": "pt-170",
+        "B": "pt-174"
+      },
+      "name": "Fotós",
+      "recommendation": {
+        "Mit tanulnál meg?": "Fényt és nézőpontot keresel, majd kivárod a pillanatot. A munka a fotózás után is folytatódik a képek válogatásával és feldolgozásával.",
+        "Milyen egy munkanap?": "Az évkönyvben három képed lesz ugyanarról a műhelyről. Megválasztod a fényt és a nézőpontot, hogy a fotókon látszódjon, hogyan dolgoznak ott az emberek.",
+        "Ezt gondold végig": "A fotózás után is szívesen ülnél a képek fölött, hogy megtaláld a legerősebbet?"
+      }
+    },
+    "pt-168": {
+      "scene": "Húszpercnyi interjúból két percet használhatsz fel. Úgy válogatod össze a részleteket, hogy a néző végig tudja követni, mit szeretett volna elmondani az interjúalany.",
+      "routes": {
+        "A": "pt-175",
+        "B": "pt-177"
+      },
+      "name": "Videóvágó",
+      "recommendation": {
+        "Mit tanulnál meg?": "A felvételekből te rakod össze a történetet. Kipróbálod, mit változtat rajta egy korábbi vágás, egy rövid csend vagy két kép sorrendje.",
+        "Milyen egy munkanap?": "Húszpercnyi interjúból két percet használhatsz fel. Úgy válogatod össze a részleteket, hogy a néző végig tudja követni, mit szeretett volna elmondani az interjúalany.",
+        "Ezt gondold végig": "Kivágnál egy önmagában szép jelenetet, ha nélküle érthetőbb lesz az egész?"
+      }
+    },
+    "pt-169": {
+      "scene": "A próbán tisztán szól a zene, de az egyik beszélőt alig hallani. Végighallgatod az egyes jelutakat, hogy kiderítsd, hol vész el a hangja.",
+      "routes": {
+        "A": "pt-188",
+        "B": "pt-170"
+      },
+      "name": "Hangtechnikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Beállítod a hangot, majd előadás közben is követed, hogyan szólnak a hangszerek, és érthető-e a beszéd a nézőtéren.",
+        "Milyen egy munkanap?": "A próbán tisztán szól a zene, de az egyik beszélőt alig hallani. Végighallgatod az egyes jelutakat, hogy kiderítsd, hol vész el a hangja.",
+        "Ezt gondold végig": "Egy egész előadáson át figyelnéd, hogy a hátsó sorban is érthető maradjon minden szó?"
+      }
+    },
+    "pt-170": {
+      "scene": "A színész kilép a díszlet árnyékából. A próbán ahhoz igazítod a fényváltást, ahogyan mozog, hogy az arca végig látható maradjon.",
+      "routes": {
+        "A": "pt-177",
+        "B": "pt-169"
+      },
+      "name": "Színpadvilágosító",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megtervezed, honnan, milyen színnel és mikor világítson egy lámpa. A próbán a színész valódi mozgásához igazítod a váltásokat.",
+        "Milyen egy munkanap?": "A színész kilép a díszlet árnyékából. A próbán ahhoz igazítod a fényváltást, ahogyan mozog, hogy az arca végig látható maradjon.",
+        "Ezt gondold végig": "Élveznéd sokadszor is végigpróbálni ugyanazt a néhány másodperces fényváltást?"
+      }
+    },
+    "pt-171": {
+      "scene": "A plakát első nyomatán más a kék, mint a jóváhagyott mintán. Mielőtt a teljes sorozatot kinyomtatnák, összeveted a próbanyomatot a mintával.",
+      "routes": {
+        "A": "pt-054",
+        "B": "pt-166"
+      },
+      "name": "Nyomdai gépkezelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Beállítod a gépet, és a próbanyomatot összeveted a mintával. Nyomtatás közben is figyeled, pontosan találkoznak-e a színek.",
+        "Milyen egy munkanap?": "A plakát első nyomatán más a kék, mint a jóváhagyott mintán. Mielőtt a teljes sorozatot kinyomtatnák, összeveted a próbanyomatot a mintával.",
+        "Ezt gondold végig": "Tetszene egy nagy példányszámú kiadvány minőségét az első ívtől az utolsóig követni?"
+      }
+    },
+    "pt-172": {
+      "scene": "A szülőknek szóló tájékoztatóban románul is érthetően kell visszaadnod a „fogadóóra” jelentését. Olyan kifejezést keresel, amely ebbe a mondatba illik.",
+      "routes": {
+        "A": "pt-156",
+        "B": "pt-173"
+      },
+      "name": "Fordító",
+      "recommendation": {
+        "Mit tanulnál meg?": "Először megérted, kinek és milyen célból szól a szöveg. Ezután keresed meg azt a kifejezést, amelyik a másik nyelven is természetesen hangzik.",
+        "Milyen egy munkanap?": "A szülőknek szóló tájékoztatóban románul is érthetően kell visszaadnod a „fogadóóra” jelentését. Olyan kifejezést keresel, amely ebbe a mondatba illik.",
+        "Ezt gondold végig": "Szívesen dolgoznál hosszabban egyetlen mondaton, ha a szó szerinti változat félrevezető?"
+      }
+    },
+    "pt-173": {
+      "scene": "Két vendég különböző nyelven beszél. Néhány mondatonként átadod az egyik mondandóját a másiknak. Amikor az egyikük tréfál, a tréfa hangulatát is visszaadod.",
+      "routes": {
+        "A": "pt-135",
+        "B": "pt-172"
+      },
+      "name": "Tolmács",
+      "recommendation": {
+        "Mit tanulnál meg?": "Valaki beszél, te pedig rövid időn belül továbbadod a gondolatát a másik nyelven. A mondandó mellett a hangsúlyára és a szándékára is figyelsz.",
+        "Milyen egy munkanap?": "Két vendég különböző nyelven beszél. Néhány mondatonként átadod az egyik mondandóját a másiknak. Amikor az egyikük tréfál, a tréfa hangulatát is visszaadod.",
+        "Ezt gondold végig": "Élveznéd a nyelvi munkát akkor is, ha ritkán jut idő egy-egy szón hosszan gondolkodni?"
+      }
+    },
+    "pt-174": {
+      "scene": "A falunapon történtekről többféle hír kering. Megkérdezel két résztvevőt, és azokat a részleteket írod meg, amelyeket sikerült ellenőrizned.",
+      "routes": {
+        "A": "pt-163",
+        "B": "pt-175"
+      },
+      "name": "Újságíró",
+      "recommendation": {
+        "Mit tanulnál meg?": "Kérdezel, meghallgatsz több embert, és ellenőrzöd, mit lehet biztosan tudni. Úgy írsz az eseményről, hogy az olvasó lássa, mi tény és mi vélemény.",
+        "Milyen egy munkanap?": "A falunapon történtekről többféle hír kering. Megkérdezel két résztvevőt, és azokat a részleteket írod meg, amelyeket sikerült ellenőrizned.",
+        "Ezt gondold végig": "Visszahívnál még egy embert ellenőrzésért akkor is, ha közeledik a leadás?"
+      }
+    },
+    "pt-175": {
+      "scene": "A vásár idejére máshová kerül a buszmegálló. Két mondatban írod meg a tudnivalókat úgy, hogy a siető utas is odataláljon.",
+      "routes": {
+        "A": "pt-079",
+        "B": "pt-174"
+      },
+      "name": "Szövegíró",
+      "recommendation": {
+        "Mit tanulnál meg?": "Tudnod kell, ki fogja olvasni a szöveget, és miért. Írsz, húzol, más nyitómondatot próbálsz, amíg az olvasó elsőre érti, amit mondani szeretnél.",
+        "Milyen egy munkanap?": "A vásár idejére máshová kerül a buszmegálló. Két mondatban írod meg a tudnivalókat úgy, hogy a siető utas is odataláljon.",
+        "Ezt gondold végig": "Szívesen írnál ugyanarról háromféle nyitómondatot egyetlen használható kedvéért?"
+      }
+    },
+    "pt-176": {
+      "scene": "Máskor kezdődik az iskolai nyílt nap, mint eredetileg tervezték. Egyeztetsz mindenkivel, aki a családokat értesíti, hogy ugyanazt az időpontot adjátok meg.",
+      "routes": {
+        "A": "pt-153",
+        "B": "pt-175"
+      },
+      "name": "Kommunikációs asszisztens",
+      "recommendation": {
+        "Mit tanulnál meg?": "Programhíreket és közleményeket készítesz elő. Ha változik egy időpont, végignézed, hogy a plakáton, a honlapon és az értesítésben is a jó adat szerepeljen.",
+        "Milyen egy munkanap?": "Máskor kezdődik az iskolai nyílt nap, mint eredetileg tervezték. Egyeztetsz mindenkivel, aki a családokat értesíti, hogy ugyanazt az időpontot adjátok meg.",
+        "Ezt gondold végig": "Érdekelne összehangolni a háttérben több ember üzenetét, mielőtt a közönség olvassa?"
+      }
+    },
+    "pt-177": {
+      "scene": "A filmben még beszél a szereplő, de a felirat már eltűnt. Újranézed a jelenetet, és az elhangzó mondathoz igazítod a felirat időzítését.",
+      "routes": {
+        "A": "pt-170",
+        "B": "pt-172"
+      },
+      "name": "Feliratozó",
+      "recommendation": {
+        "Mit tanulnál meg?": "A beszédből rövid, olvasható sorokat készítesz. Úgy időzíted őket, hogy a nézőnek a felirat mellett a képre is maradjon ideje.",
+        "Milyen egy munkanap?": "A filmben még beszél a szereplő, de a felirat már eltűnt. Újranézed a jelenetet, és az elhangzó mondathoz igazítod a felirat időzítését.",
+        "Ezt gondold végig": "Szívesen rövidítenél egy jó mondaton azért, hogy a néző el is tudja olvasni?"
+      }
+    },
+    "pt-178": {
+      "scene": "A vendég olyan frizurát kér, amelyet reggel maga is rendbe tud hozni. Megnézed, milyen a haja, és megbeszélitek, mennyi időt tud rá szánni.",
+      "routes": {
+        "A": "pt-069",
+        "B": "pt-181"
+      },
+      "name": "Fodrász",
+      "recommendation": {
+        "Mit tanulnál meg?": "Meghallgatod, milyen frizurát szeretne a vendég, és megnézed, hogyan áll természetesen a haja. Olyan fazont kerestek, amellyel otthon is boldogul.",
+        "Milyen egy munkanap?": "A vendég olyan frizurát kér, amelyet reggel maga is rendbe tud hozni. Megnézed, milyen a haja, és megbeszélitek, mennyi időt tud rá szánni.",
+        "Ezt gondold végig": "A vendéggel való egyeztetést is szeretnéd, amikor az elképzelése és a haja adottságai eltérnek?"
+      }
+    },
+    "pt-179": {
+      "scene": "A vendég most először változtatna a szakálla formáján. A tükör előtt együtt nézitek meg, mennyit rövidíts rajta, és hol őrizd meg a vonalát.",
+      "routes": {
+        "A": "pt-202",
+        "B": "pt-181"
+      },
+      "name": "Borbély",
+      "recommendation": {
+        "Mit tanulnál meg?": "Rövid frizurák átmeneteit és szakállformákat gyakorolsz. A vendéggel együtt találjátok ki, mi illik az arcához és a szokásaihoz.",
+        "Milyen egy munkanap?": "A vendég most először változtatna a szakálla formáján. A tükör előtt együtt nézitek meg, mennyit rövidíts rajta, és hol őrizd meg a vonalát.",
+        "Ezt gondold végig": "Érdekelne apró különbségeket kialakítani két első látásra hasonló fazon között?"
+      }
+    },
+    "pt-180": {
+      "scene": "A vendéged most jár először arckezelésen. Meghallgatod, mit szeretne, és elmondod neki, mi fog történni a kezelésen.",
+      "routes": {
+        "A": "pt-091",
+        "B": "pt-181"
+      },
+      "name": "Kozmetikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megnézed a vendég bőrét, megbeszéled vele, mit szeretne, és ehhez választasz ápolást. Közben ügyelsz a higiéniára és a vendég kényelmére.",
+        "Milyen egy munkanap?": "A vendéged most jár először arckezelésen. Meghallgatod, mit szeretne, és elmondod neki, mi fog történni a kezelésen.",
+        "Ezt gondold végig": "Tudnál kényes kérdésekről tapintatosan beszélgetni, miközben közel dolgozol valaki arcához?"
+      }
+    },
+    "pt-181": {
+      "scene": "A vendég vékony, egyenletes vonalat szeretne a körmére. Mindegyik körmén ugyanazt a mintát rajzolod meg a kis felületen.",
+      "routes": {
+        "A": "pt-200",
+        "B": "pt-180"
+      },
+      "name": "Manikűrös",
+      "recommendation": {
+        "Mit tanulnál meg?": "Kezet és körmöt ápolsz, formát alakítasz ki. Két vendég között éppúgy a feladatod az eszközök gondos előkészítése, mint maga a díszítés.",
+        "Milyen egy munkanap?": "A vendég vékony, egyenletes vonalat szeretne a körmére. Mindegyik körmén ugyanazt a mintát rajzolod meg a kis felületen.",
+        "Ezt gondold végig": "Élveznéd az aprólékos munkát, ha egy-egy mintát mind a tíz körmön ugyanolyan gonddal kell elkészíteni?"
+      }
+    },
+    "pt-182": {
+      "scene": "Egy kezdő kiesik a ritmusból a csoportos gyakorlat közben. Rövidebb részekre bontod a mozdulatsort, és együtt próbáljátok újra.",
+      "routes": {
+        "A": "pt-089",
+        "B": "pt-106"
+      },
+      "name": "Fitneszoktató",
+      "recommendation": {
+        "Mit tanulnál meg?": "Bemutatod a gyakorlatot, aztán a résztvevők mozgását figyeled. Egyiküknek könnyítesz rajta, a másiknak már nagyobb terhelést adhatsz.",
+        "Milyen egy munkanap?": "Egy kezdő kiesik a ritmusból a csoportos gyakorlat közben. Rövidebb részekre bontod a mozdulatsort, és együtt próbáljátok újra.",
+        "Ezt gondold végig": "Szívesen vezetnéd mások edzését olyan napon is, amikor te magad egészen máshogy edzenél?"
+      }
+    },
+    "pt-183": {
+      "scene": "A kabát ujja hosszú, a gombsornak viszont a helyén kell maradnia. A próba után kiméred, mennyivel kell rövidebbre venned, és ehhez igazítod az ujját.",
+      "routes": {
+        "A": "pt-092",
+        "B": "pt-202"
+      },
+      "name": "Szabó",
+      "recommendation": {
+        "Mit tanulnál meg?": "Méretet veszel, szabásmintát készítesz, próbán pedig megnézed, hogyan áll a ruha a viselőjén, amikor leül vagy megmozdul.",
+        "Milyen egy munkanap?": "A kabát ujja hosszú, a gombsornak viszont a helyén kell maradnia. A próba után kiméred, mennyivel kell rövidebbre venned, és ehhez igazítod az ujját.",
+        "Ezt gondold végig": "Élveznéd a próbák közti bontást és újraöltést is, amíg a ruha valóban jól áll?"
+      }
+    },
+    "pt-184": {
+      "scene": "Egy kedvenc cipő sarka féloldalasan elkopott. A párjával együtt megnézed, hogyan javíthatnád meg úgy, hogy újra egyformán álljanak.",
+      "routes": {
+        "A": "pt-006",
+        "B": "pt-201"
+      },
+      "name": "Cipész",
+      "recommendation": {
+        "Mit tanulnál meg?": "A talp, a felsőrész és a varrás állapotából ítéled meg, mit lehet megmenteni. Olyan javítást keresel, amely után kényelmesen hordható marad a cipő.",
+        "Milyen egy munkanap?": "Egy kedvenc cipő sarka féloldalasan elkopott. A párjával együtt megnézed, hogyan javíthatnád meg úgy, hogy újra egyformán álljanak.",
+        "Ezt gondold végig": "Érdekelne eldönteni egy kopott cipőről, mi menthető meg belőle úgy, hogy újra kényelmes legyen?"
+      }
+    },
+    "pt-185": {
+      "scene": "Kis asztalra kérnek csokrot. A két ember szeretné látni egymást az asztal fölött, ezért a kéznél lévő ágakból alacsony csokrot állítasz össze.",
+      "routes": {
+        "A": "pt-186",
+        "B": "pt-109"
+      },
+      "name": "Virágkötő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megismered, melyik virág meddig marad szép, milyen a tartása, és mivel illik össze. A csokrot az alkalomhoz és a megrendelő keretéhez igazítod.",
+        "Milyen egy munkanap?": "Kis asztalra kérnek csokrot. A két ember szeretné látni egymást az asztal fölött, ezért a kéznél lévő ágakból alacsony csokrot állítasz össze.",
+        "Ezt gondold végig": "Szívesen találnál ki más összeállítást, ha a kért virág éppen nincs jó állapotban?"
+      }
+    },
+    "pt-186": {
+      "scene": "A megrendelő vastag kesztyűben is meg szeretné fogni a bögrét. Agyagból kétféle fület formázol, és megkéred, próbálja ki mindkettőt.",
+      "routes": {
+        "A": "pt-014",
+        "B": "pt-187"
+      },
+      "name": "Keramikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Formázod, szárítod, mázazod és égeted az agyagot. A kész tárgyon látod meg, mit érdemes a következő darabon másképp csinálnod.",
+        "Milyen egy munkanap?": "A megrendelő vastag kesztyűben is meg szeretné fogni a bögrét. Agyagból kétféle fület formázol, és megkéred, próbálja ki mindkettőt.",
+        "Ezt gondold végig": "Tudnál újrakezdeni egy tárgyat, ha csak az égetés után derül ki, mi nem sikerült?"
+      }
+    },
+    "pt-187": {
+      "scene": "A medál széle beleakad a sálba. Kis kéziszerszámmal simára dolgozod, majd egy darab textilen kipróbálod, belekap-e még.",
+      "routes": {
+        "A": "pt-006",
+        "B": "pt-185"
+      },
+      "name": "Ékszerkészítő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Apró fémrészeket alakítasz és illesztesz össze. Az ékszer szépsége mellett arra is ügyelsz, hogy kényelmes legyen hordani, és jól záródjon a kapcsa.",
+        "Milyen egy munkanap?": "A medál széle beleakad a sálba. Kis kéziszerszámmal simára dolgozod, majd egy darab textilen kipróbálod, belekap-e még.",
+        "Ezt gondold végig": "Lekötne egy kapocs finom igazítása ugyanúgy, mint maga a dísz megtervezése?"
+      }
+    },
+    "pt-188": {
+      "scene": "A hegedű egy bizonyos hangnál zörög. A zenész eljátssza neked azt a hangot, te pedig a műhelyben megkeresed a zörgés okát.",
+      "routes": {
+        "A": "pt-051",
+        "B": "pt-167"
+      },
+      "name": "Hangszerjavító",
+      "recommendation": {
+        "Mit tanulnál meg?": "Meghallgatod a hangszert, majd a szerkezetében keresed meg azt, amit a zenész játék közben hall. Javítás után újra megszólaltatjátok.",
+        "Milyen egy munkanap?": "A hegedű egy bizonyos hangnál zörög. A zenész eljátssza neked azt a hangot, te pedig a műhelyben megkeresed a zörgés okát.",
+        "Ezt gondold végig": "Érdekelne egy zavaró mellékhangot addig keresni, amíg a zenész újra szabadon játszhat?"
+      }
+    },
+    "pt-189": {
+      "scene": "Két réten ugyanannyi időt töltötök, mégis más rovarokat láttok. Úgy rendezed a feljegyzéseket, hogy a két rét megfigyeléseit össze lehessen hasonlítani.",
+      "routes": {
+        "A": "pt-112",
+        "B": "pt-195"
+      },
+      "name": "Biológus",
+      "recommendation": {
+        "Mit tanulnál meg?": "A kérdésedhez választasz megfigyelési módot. Ugyanolyan gondosan jegyzed fel a hétköznapi esetet is, mint azt, amelyik rögtön felkeltette a figyelmedet.",
+        "Milyen egy munkanap?": "Két réten ugyanannyi időt töltötök, mégis más rovarokat láttok. Úgy rendezed a feljegyzéseket, hogy a két rét megfigyeléseit össze lehessen hasonlítani.",
+        "Ezt gondold végig": "Egy érdekes megfigyelés után lenne kedved sok kevésbé feltűnő esetet is megvizsgálni?"
+      }
+    },
+    "pt-190": {
+      "scene": "Két kőzetminta ugyanarról a helyről származik, a rétegeik mégis eltérnek. Nagyítóval megnézed a szerkezetüket, majd összeveted a látottakat a lelőhely rajzával.",
+      "routes": {
+        "A": "pt-048",
+        "B": "pt-038"
+      },
+      "name": "Geológus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Terepen kőzeteket és rétegeket vizsgálsz. Amit ott látsz, abból próbálod megérteni, hogyan alakult ki a mai táj.",
+        "Milyen egy munkanap?": "Két kőzetminta ugyanarról a helyről származik, a rétegeik mégis eltérnek. Nagyítóval megnézed a szerkezetüket, majd összeveted a látottakat a lelőhely rajzával.",
+        "Ezt gondold végig": "Érdekelne egy táj történetét olyan jelekből kibontani, amelyek mellett mások elsétálnak?"
+      }
+    },
+    "pt-191": {
+      "scene": "Zápor után a patak egyik mérőpontján gyorsabban emelkedik a víz. A vízállást mutató görbéket a környék térképével veted össze.",
+      "routes": {
+        "A": "pt-080",
+        "B": "pt-050"
+      },
+      "name": "Hidrológus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Vízállást, csapadékot és terepi méréseket nézel együtt. Ezekből követed, honnan hová jut a víz, és miért változik a mennyisége.",
+        "Milyen egy munkanap?": "Zápor után a patak egyik mérőpontján gyorsabban emelkedik a víz. A vízállást mutató görbéket a környék térképével veted össze.",
+        "Ezt gondold végig": "Szívesen állítanád egymás mellé sok év méréseit egyetlen áradás megértéséhez?"
+      }
+    },
+    "pt-192": {
+      "scene": "Két közeli állomáson eltérő széladatokat mértek. A korábbi mérések görbéit és a környék domborzatát vizsgálod, hogy magyarázatot találj a különbségre.",
+      "routes": {
+        "A": "pt-041",
+        "B": "pt-050"
+      },
+      "name": "Meteorológus",
+      "recommendation": {
+        "Mit tanulnál meg?": "A méréseket összeveted az előrejelzési modellekkel. Azt is el kell mondanod, melyik változásban vagy elég biztos, és hol fér még bele több lehetőség.",
+        "Milyen egy munkanap?": "Két közeli állomáson eltérő széladatokat mértek. A korábbi mérések görbéit és a környék domborzatát vizsgálod, hogy magyarázatot találj a különbségre.",
+        "Ezt gondold végig": "Élveznéd újragondolni a reggeli előrejelzést, ha délre mást mutatnak az adatok?"
+      }
+    },
+    "pt-193": {
+      "scene": "Más növényeket látsz a kaszált sávban, mint ott, ahol nem kaszáltak. Mindkét helyen azonos méretű terület növényeit hasonlítod össze.",
+      "routes": {
+        "A": "pt-112",
+        "B": "pt-119"
+      },
+      "name": "Ökológus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Élőlényeket és környezetüket figyeled meg. Úgy tervezed a felmérést, hogy más helyen vagy más időpontban is össze lehessen vetni, mit találtál.",
+        "Milyen egy munkanap?": "Más növényeket látsz a kaszált sávban, mint ott, ahol nem kaszáltak. Mindkét helyen azonos méretű terület növényeit hasonlítod össze.",
+        "Ezt gondold végig": "Egyetlen faj mellett az is érdekelne, mi változik körülötte, ha eltűnik egy sövény vagy kiszárad egy rét?"
+      }
+    },
+    "pt-194": {
+      "scene": "A csoport két hasonló ingánál eltérő lengésidőt mér. A következő próbához megtervezed, melyik feltételt tartsátok mindkét ingánál egyformán.",
+      "routes": {
+        "A": "pt-128",
+        "B": "pt-016"
+      },
+      "name": "Fizikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Egy jelenségre magyarázatot keresel, és kiszámolod, mit kellene látnod, ha igazad van. Utána méréssel is próbára teszed az elképzelést.",
+        "Milyen egy munkanap?": "A csoport két hasonló ingánál eltérő lengésidőt mér. A következő próbához megtervezed, melyik feltételt tartsátok mindkét ingánál egyformán.",
+        "Ezt gondold végig": "Egy váratlan mérési eredmény inkább kíváncsivá tenne egy újabb próbára?"
+      }
+    },
+    "pt-195": {
+      "scene": "Tanuláshoz készült mikroszkópos képeket nézel végig. Összehasonlítod az apró alakzatokat, és képenként felírod, miről lehet megkülönböztetni őket.",
+      "routes": {
+        "A": "pt-015",
+        "B": "pt-189"
+      },
+      "name": "Mikrobiológus",
+      "recommendation": {
+        "Mit tanulnál meg?": "Mintákat hasonlítasz össze mikroszkóppal és laboreredmények alapján. Pontosan leírod, amit megfigyeltél, hogy később is ellenőrizhető legyen.",
+        "Milyen egy munkanap?": "Tanuláshoz készült mikroszkópos képeket nézel végig. Összehasonlítod az apró alakzatokat, és képenként felírod, miről lehet megkülönböztetni őket.",
+        "Ezt gondold végig": "Szívesen foglalkoznál olyan élővilággal, amelynek nyomait többnyire csak műszerrel láthatod?"
+      }
+    },
+    "pt-196": {
+      "scene": "Kétféle anyag közül választhattok a hátizsák csatjához. Megnézed, mekkora terhelést bírnak, mennyibe kerülnek, és hogyan használják majd a csatot.",
+      "routes": {
+        "A": "pt-042",
+        "B": "pt-194"
+      },
+      "name": "Anyagmérnök",
+      "recommendation": {
+        "Mit tanulnál meg?": "Végiggondolod, mekkora terhet, milyen hőt vagy kopást kell majd elviselnie a darabnak. Ehhez választasz anyagot, majd vizsgálattal összeveted a lehetőségeket.",
+        "Milyen egy munkanap?": "Kétféle anyag közül választhattok a hátizsák csatjához. Megnézed, mekkora terhelést bírnak, mennyibe kerülnek, és hogyan használják majd a csatot.",
+        "Ezt gondold végig": "Érdekelne, miért repedt meg az egyik darab, miközben a látszólag hasonló másik ép maradt?"
+      }
+    },
+    "pt-197": {
+      "scene": "Két beszállító más-más anyagból készült szűrőt ajánl az üzemnek. A meglévő üzemi jelentésekből összehasonlítod, melyiket milyen gyakran kell cserélni, és mennyi hulladék keletkezik.",
+      "routes": {
+        "A": "pt-147",
+        "B": "pt-131"
+      },
+      "name": "Biotechnológiai mérnök",
+      "recommendation": {
+        "Mit tanulnál meg?": "Egy erjesztéssel készülő élelmiszernél például azt követed, hogyan változik az alapanyag. Az üzemben arra keresel megoldást, hogy a következő adag is ugyanolyan minőségű legyen.",
+        "Milyen egy munkanap?": "Két beszállító más-más anyagból készült szűrőt ajánl az üzemnek. A meglévő üzemi jelentésekből összehasonlítod, melyiket milyen gyakran kell cserélni, és mennyi hulladék keletkezik.",
+        "Ezt gondold végig": "A biológia mellett az üzemi mérések és a gyártás szervezése is érdekel?"
+      }
+    },
+    "pt-198": {
+      "scene": "Egymás után varrod fel a táskák fülét. Figyeled, hol fut a varrat, és félreteszed azt a darabot, amelyiken elcsúszott.",
+      "routes": {
+        "A": "pt-007",
+        "B": "pt-202"
+      },
+      "name": "Ipari varrógépkezelő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Különböző anyagokon gyakorolsz egy varrásműveletet. Sorozatban is figyelsz arra, hogy az öltések egyenletesek legyenek, és a következő kolléga jól illeszkedő darabot kapjon.",
+        "Milyen egy munkanap?": "Egymás után varrod fel a táskák fülét. Figyeled, hol fut a varrat, és félreteszed azt a darabot, amelyiken elcsúszott.",
+        "Ezt gondold végig": "Tetszene ugyanazt a részletet sok darabon olyan biztos kézzel elkészíteni, hogy mind jól illeszkedjen?"
+      }
+    },
+    "pt-199": {
+      "scene": "A szövet szélén néhány soronként ott marad egy hurok. Megnézed a mintadarabot és a beállításokat, hogy kiderítsd, mikor jelenik meg a hurok.",
+      "routes": {
+        "A": "pt-009",
+        "B": "pt-200"
+      },
+      "name": "Textilipari technikus",
+      "recommendation": {
+        "Mit tanulnál meg?": "A fonalat, a gép beállítását és a kész kelmét együtt vizsgálod. Ezekből tudod kideríteni, hol keresd egy visszatérő anyaghiba okát.",
+        "Milyen egy munkanap?": "A szövet szélén néhány soronként ott marad egy hurok. Megnézed a mintadarabot és a beállításokat, hogy kiderítsd, mikor jelenik meg a hurok.",
+        "Ezt gondold végig": "Érdekelne egy apró anyaghiba nyomán végigkövetni, mi történt a gépen?"
+      }
+    },
+    "pt-200": {
+      "scene": "A sál mintájában három szín követi egymást. Végig figyeled a szálak sorrendjét, hogy a minta a sál teljes hosszán folytatódjon.",
+      "routes": {
+        "A": "pt-030",
+        "B": "pt-199"
+      },
+      "name": "Szövő",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megtanulod, hogyan alakul ki a minta a hosszanti és a keresztben futó szálakból. Ha elszakad egy szál, még időben észre kell venned.",
+        "Milyen egy munkanap?": "A sál mintájában három szín követi egymást. Végig figyeled a szálak sorrendjét, hogy a minta a sál teljes hosszán folytatódjon.",
+        "Ezt gondold végig": "Élveznéd, ahogy egy előre kigondolt minta sok ismétlődő mozdulatból lassan kibontakozik?"
+      }
+    },
+    "pt-201": {
+      "scene": "Egyetlen darab bőrből két egyforma pántot kell kiszabnod. Addig igazítod a papírmintát, amíg mindkét pántnak jut hely.",
+      "routes": {
+        "A": "pt-029",
+        "B": "pt-184"
+      },
+      "name": "Bőrdíszműves",
+      "recommendation": {
+        "Mit tanulnál meg?": "Kiszabod a bőrt, eldolgozod a széleket. Egy táskánál már a varrás előtt végiggondolod, hol húzza majd a fület a súly.",
+        "Milyen egy munkanap?": "Egyetlen darab bőrből két egyforma pántot kell kiszabnod. Addig igazítod a papírmintát, amíg mindkét pántnak jut hely.",
+        "Ezt gondold végig": "Egy táska külseje mellett az is érdekelne, hogyan bírja majd a füle a mindennapos használatot?"
+      }
+    },
+    "pt-202": {
+      "scene": "Az iskolai előadás szereplőjének olyan ruha kell, amelyben könnyen mozog. Felpróbálja a mintadarabot, te pedig aszerint igazítasz az ujj szabásán, amit a próbán elmond.",
+      "routes": {
+        "A": "pt-186",
+        "B": "pt-198"
+      },
+      "name": "Ruhatervező",
+      "recommendation": {
+        "Mit tanulnál meg?": "A vázlathoz anyagot és szabást választasz. A próbadarabon már azt is látod, hogyan esik a ruha, amikor a viselője megmozdul.",
+        "Milyen egy munkanap?": "Az iskolai előadás szereplőjének olyan ruha kell, amelyben könnyen mozog. Felpróbálja a mintadarabot, te pedig aszerint igazítasz az ujj szabásán, amit a próbán elmond.",
+        "Ezt gondold végig": "Szívesen alakítanál az eredeti ötleteden, ha viselve másképp esik az anyag, mint a rajzon?"
+      }
+    },
+    "pt-203": {
+      "scene": "A jelentkezési oldalon mindenki a mentés gombját keresi. Kétféle képernyővázlatot készítesz, és megfigyeled, melyiken találják meg hamarabb.",
+      "routes": {
+        "A": "pt-166",
+        "B": "pt-204"
+      },
+      "name": "Felhasználóifelület-tervező",
+      "recommendation": {
+        "Mit tanulnál meg?": "Kitalálod, hol legyen a gomb, mi legyen ráírva, és mit lásson a használó, miután megnyomta. Kis képernyőn is érthetőnek kell maradnia.",
+        "Milyen egy munkanap?": "A jelentkezési oldalon mindenki a mentés gombját keresi. Kétféle képernyővázlatot készítesz, és megfigyeled, melyiken találják meg hamarabb.",
+        "Ezt gondold végig": "Érdekelne egy gomb helyén és szövegén addig dolgozni, amíg a használó magától eligazodik?"
+      }
+    },
+    "pt-204": {
+      "scene": "Három diák ugyanannál a lépésnél akad el az online órarend használatakor. Figyeled, hogyan próbálkoznak, majd leírod, hol vált számukra nehezen követhetővé az oldal.",
+      "routes": {
+        "A": "pt-076",
+        "B": "pt-203"
+      },
+      "name": "Felhasználóiélmény-tervező",
+      "recommendation": {
+        "Mit tanulnál meg?": "Megfigyeled, hogyan használ valaki egy oldalt vagy alkalmazást. Ahol elakad, más megoldást próbálsz ki vele, és figyeled, könnyebben boldogul-e.",
+        "Milyen egy munkanap?": "Három diák ugyanannál a lépésnél akad el az online órarend használatakor. Figyeled, hogyan próbálkoznak, majd leírod, hol vált számukra nehezen követhetővé az oldal.",
+        "Ezt gondold végig": "Kíváncsi maradnál arra is, miért nem működik másnak egy neked magától értetődő megoldás?"
+      }
+    },
+    "pt-205": {
+      "scene": "A könyvbemutató képe és szövege már elkészült, közben megváltozott a dátum. Egyezteted a közzétételt, hogy minden felületen a javított időpont jelenjen meg.",
+      "routes": {
+        "A": "pt-176",
+        "B": "pt-166"
+      },
+      "name": "Online marketingasszisztens",
+      "recommendation": {
+        "Mit tanulnál meg?": "Részt veszel a kampány előkészítésében, utána pedig megnézed, kikhez jutott el az üzenet, és mit tettek azok, akik látták.",
+        "Milyen egy munkanap?": "A könyvbemutató képe és szövege már elkészült, közben megváltozott a dátum. Egyezteted a közzétételt, hogy minden felületen a javított időpont jelenjen meg.",
+        "Ezt gondold végig": "A bejegyzés elkészítése után is érdekelne, mit csináltak ténylegesen az olvasók?"
+      }
+    },
+    "pt-206": {
+      "scene": "A rajzolt figurád nehéz bőröndöt emel. Képkockánként alakítod a mozdulatát, hogy a néző a figura mozgásából is érezze, mennyit nyom a bőrönd.",
+      "routes": {
+        "A": "pt-170",
+        "B": "pt-168"
+      },
+      "name": "Animátor",
+      "recommendation": {
+        "Mit tanulnál meg?": "A testtartással, a mozdulat sebességével és két kép közti apró változással adsz életet a figurának.",
+        "Milyen egy munkanap?": "A rajzolt figurád nehéz bőröndöt emel. Képkockánként alakítod a mozdulatát, hogy a néző a figura mozgásából is érezze, mennyit nyom a bőrönd.",
+        "Ezt gondold végig": "Lenne kedved egy alig egy másodperces mozdulatot újra és újra lejátszani, amíg súlya lesz?"
+      }
+    },
+    "pt-207": {
+      "scene": "Nagy képernyőn könnyű olvasni az étlapot, telefonon szétesik az elrendezése. Úgy tervezed át, hogy mindkét méretben használható legyen.",
+      "routes": {
+        "A": "pt-166",
+        "B": "pt-204"
+      },
+      "name": "Webdesigner",
+      "recommendation": {
+        "Mit tanulnál meg?": "Elrendezed a címet, a képeket és a szöveget. A kész oldalt többféle kijelzőn megnézed, hogy telefonon is könnyen lehessen olvasni.",
+        "Milyen egy munkanap?": "Nagy képernyőn könnyű olvasni az étlapot, telefonon szétesik az elrendezése. Úgy tervezed át, hogy mindkét méretben használható legyen.",
+        "Ezt gondold végig": "Lenne kedved újra elővenni egy asztali gépen már jól működő oldalt, ha a telefonon szétesik az étlap?"
+      }
+    }
+  },
+  "teacherPaths": {
+    "chosen": "Szívesen megmutatnád egy sulisnak, hogyan számoljon korongokkal. A műhelyben egy kezdőnek is segítenél a tolómérővel. Amikor a kettő közül választhattál, a korongos számolás mellett döntöttél.",
+    "tied": "Szívesen leülnél a sulissal számolni. Annak az ovisnak is segítenél bekapcsolódni, aki egyelőre csak figyeli a többiek játékát. Amikor ez a két feladat került egymás mellé, mindkettőt megtartottad."
+  }
+}

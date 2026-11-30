@@ -8,6 +8,7 @@
 
 </style>
 <link rel="stylesheet" href="./opening.css">
+<link rel="stylesheet" href="./play.css">
 <script type="module" src="./cover-deck.mjs"></script>
 <header class="landing-header">
   <div class="landing-header-inner">
@@ -45,97 +46,35 @@
     <span>v0.1 · Fejlesztés alatt</span>
   </footer>
 </section>
-<article id="play" hidden><div id="count" class="meta"></div><progress id="progress" max="36" value="0" aria-label="Megválaszolt helyzetek"></progress><h1 id="phase" tabindex="-1"></h1><p id="scene" class="scene"></p><p id="previous"></p><p id="condition" class="context"></p><label>Mi dönt nálad? <small>(elhagyható)</small><input id="reason" list="reasons" maxlength="160" placeholder="Például: közös munka"></label><datalist id="reasons"></datalist><div class="actions" id="choices"><button data-choice="no">← Kihagynám</button><button data-choice="depends">Attól függ</button><button class="primary" data-choice="yes">Jöhet →</button></div><button class="link" id="back">Előző helyzet</button></article>
-<section id="result" hidden><h1 tabindex="-1" id="resultTitle">Melyik munkát próbálnád ki?</h1><p id="tally"></p><div id="patterns"></div><h2>A lapjaid mögötti szakmák</h2><p>Nyisd meg az érdekes szakmákat. Melyiknél kérdeznél rá egy igazi munkanapra?</p><div id="reveal"></div><button id="again">Új menet</button></section>
+<article id="play" hidden>
+  <div id="count" class="meta"></div>
+  <h1 id="phase" tabindex="-1"></h1>
+  <p id="prompt"></p>
+  <div id="table" class="decision-deck" hidden>
+    <div id="under-card" class="decision-card under-card" aria-hidden="true"></div>
+    <div id="active-card" class="decision-card" aria-live="polite"></div>
+  </div>
+  <div id="choices" class="actions">
+    <button data-choice="no"></button>
+    <button data-choice="depends"></button>
+    <button class="primary" data-choice="yes"></button>
+  </div>
+  <div id="round-notes" hidden></div>
+  <button id="continue" class="primary" hidden>Tovább →</button>
+</article>
+<section id="result" hidden>
+  <h1 tabindex="-1" id="resultTitle">A pályák, amelyek szóba jöhetnek</h1>
+  <div id="reveal"></div>
+  <div id="result-actions" class="actions">
+    <button id="think">Még gondolkodom</button>
+    <button id="again">Új menet</button>
+  </div>
+  <div id="reflection" hidden>
+    <label for="reflection-note">Minek járnál utána, mielőtt választasz?</label>
+    <textarea id="reflection-note" rows="3"></textarea>
+  </div>
+  <p id="result-status" role="status"></p>
+</section>
 </main>
-<script type="module">
-const el = id => document.getElementById(id);
-const textNode = (tag, text) => {
-  const node = document.createElement(tag);
-  node.textContent = text;
-  return node;
-};
-const titles = {discover:'Beállnál erre a napra?', compare:'Más közegben is érdekel?', change:'Így is vállalnád?'};
-let catalog, engine, jobs, round, answers, index;
-function start() {
-  round = engine.newGame(catalog);
-  answers = [];
-  index = 0;
-  el('intro').hidden = el('result').hidden = true;
-  el('play').hidden = false;
-  showCard();
-}
-function showCard() {
-  const card = engine.playerCard(round[index]);
-  el('count').textContent = card.turn + '. helyzet / ' + round.length;
-  el('progress').value = index;
-  el('phase').textContent = titles[card.phase];
-  el('scene').textContent = card.scene;
-  el('previous').textContent = '';
-  if (card.baseTurn) {
-    const original = round[card.baseTurn - 1];
-    el('previous').textContent = 'A ' + card.baseTurn + '. lapon: ' + original.condition +
-      ' Akkor ezt választottad: ' + catalog.choices[answers[card.baseTurn - 1].choice] + '.';
-  }
-  el('condition').textContent = card.condition || '';
-  el('reason').value = answers[index]?.reasonKey || '';
-  el('back').hidden = index === 0;
-  el('reasons').replaceChildren(...[...new Set(answers.map(a => a.reasonKey).filter(Boolean))].map(value => {
-    const option = document.createElement('option');
-    option.value = value;
-    return option;
-  }));
-  el('phase').focus();
-}
-function finish() {
-  el('play').hidden = true;
-  el('result').hidden = false;
-  el('tally').textContent = Object.entries(catalog.choices).map(([key,label]) =>
-    label + ': ' + answers.filter(a => a.choice === key).length).join(' · ');
-  el('patterns').replaceChildren();
-  for (const group of engine.evidence(catalog, round, answers)) {
-    const box = document.createElement('div');
-    box.append(textNode('p', catalog.activities[group.activity] + ' · ' + catalog.choices[group.choice] +
-      ' · „' + group.reasonKey + '” (' + group.turns.join(', ') + '. lap). Valóban ez kötötte össze a döntéseidet?'));
-    for (const reply of ['Igen','Részben','Más volt az ok']) {
-      const button = textNode('button',reply);
-      button.onclick = () => box.replaceChildren(textNode('p', catalog.activities[group.activity] + ' – a válaszod: ' + reply));
-      box.append(button);
-    }
-    el('patterns').append(box);
-  }
-  el('reveal').replaceChildren();
-  round.slice(0,30).forEach((card,i) => {
-    const job = jobs.get(card.occupationId);
-    const details = document.createElement('details');
-    details.append(textNode('summary',card.turn + '. ' + job.reveal.hu + ' · ' + catalog.choices[answers[i].choice]),
-      textNode('p',card.scene),textNode('p','Román keresőkifejezés: ' + job.reveal.roSearch));
-    if (answers[i].reasonKey) details.append(textNode('p','Az indokod: ' + answers[i].reasonKey));
-    const follow = round.find(x => x.baseTurn === card.turn);
-    if (follow) details.append(textNode('p',follow.condition + ' A válaszod: ' + catalog.choices[answers[follow.turn-1].choice] + '.'));
-    el('reveal').append(details);
-  });
-  el('resultTitle').focus();
-}
-el('choices').onclick = event => {
-  const choice = event.target.closest('button')?.dataset.choice;
-  if (!choice) return;
-  answers[index] = {turn:index+1,choice,reasonKey:el('reason').value.trim()};
-  index++;
-  if (index === round.length) finish(); else showCard();
-};
-el('back').onclick = () => { if(index > 0){index--; showCard();} };
-el('start').onclick = el('again').onclick = start;
-try {
-  const [module,response] = await Promise.all([import('./game.mjs'),fetch('./occupations.hu-RO.json')]);
-  if (!response.ok) throw Error();
-  engine = module;
-  catalog = await response.json();
-  jobs = new Map(catalog.occupations.map(job => [job.id,job]));
-  el('status').textContent = '';
-  el('start').disabled = false;
-} catch {
-  el('status').textContent = 'A játékfájlok betöltése sikertelen. Frissítsd az oldalt, és próbáld újra.';
-}
-</script>
+<script type="module" src="./play.mjs"></script>
 </html>
